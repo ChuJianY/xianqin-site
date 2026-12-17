@@ -6,55 +6,88 @@
 :root{--ink:#1f2328;--muted:#6b7280;--line:#e7e2d8;--accent:#8a5a44;--bg:#fbf9f5}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.8 "Songti SC","Noto Serif CJK SC",Georgia,serif}
-header{padding:72px 24px 40px;text-align:center;border-bottom:1px solid var(--line)}
-header .seal{display:inline-block;border:2px solid var(--accent);color:var(--accent);border-radius:6px;padding:4px 10px;font-size:13px;letter-spacing:.2em;margin-bottom:18px}
-header h1{font-size:40px;margin:0 0 12px;letter-spacing:.04em}
+header{padding:64px 24px 34px;text-align:center;border-bottom:1px solid var(--line)}
+header .seal{display:inline-block;border:2px solid var(--accent);color:var(--accent);border-radius:6px;padding:4px 10px;font-size:13px;letter-spacing:.2em;margin-bottom:16px}
+header h1{font-size:40px;margin:0 0 10px;letter-spacing:.04em}
 header p{color:var(--muted);margin:0;font-size:15px}
-main{max-width:1000px;margin:0 auto;padding:44px 22px 80px}
+header .toc{display:inline-block;margin-top:20px;padding:9px 20px;border:1px solid var(--accent);border-radius:22px;color:var(--accent);text-decoration:none;font-size:15px}
+header .toc:hover{background:var(--accent);color:#fff}
+main{max-width:1000px;margin:0 auto;padding:40px 22px 80px}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
 .card{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px 22px 18px;text-decoration:none;color:var(--ink);transition:.15s}
 .card:hover{border-color:var(--accent);transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.07)}
+.card.soon{opacity:.55}
 .card .k{font-size:12.5px;color:var(--accent);letter-spacing:.1em;margin-bottom:6px}
 .card h2{font-size:21px;margin:0 0 6px;line-height:1.4}
 .card p{margin:0 0 14px;color:var(--muted);font-size:14px}
+.card p a{color:var(--accent)}
 .card .go{font-size:14.5px;color:var(--accent)}
 .note{margin-top:38px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;line-height:2}
 .note a{color:var(--accent)}
 footer{text-align:center;color:var(--muted);font-size:13px;padding:0 20px 60px}
-@media(max-width:520px){header{padding:48px 18px 30px}header h1{font-size:31px}}
+@media(max-width:520px){header{padding:44px 18px 26px}header h1{font-size:30px}}
 </style></head><body>
 <header>
   <div class="seal">先秦史</div>
   <h1>先秦史·十二卷</h1>
-  <p>纪 · 志 · 表 · 传 · 考 · 图　｜　页面即时生成，点击即读</p>
+  <p>纪 · 志 · 表 · 传 · 考 · 图　｜　点击即读</p>
+  <a class="toc" href="目录.html">查看全书目录 →</a>
 </header>
 <main>
   <div class="grid">
     <a class="card" href="卷一-传说与考古.html">
   <div class="k">卷一</div>
-  <h2>卷一-传说与考古</h2>
+  <h2>传说与考古</h2>
   <p>14 章 · 71 千字 · 24 表 · 14 图</p>
   <span class="go">开始阅读 →</span></a><a class="card" href="卷二-商.html">
   <div class="k">卷二</div>
-  <h2>卷二-商</h2>
+  <h2>商</h2>
   <p>12 章 · 39 千字 · 13 表 · 12 图</p>
-  <span class="go">开始阅读 →</span></a><a class="card" href="卷五-春秋上.html">
+  <span class="go">开始阅读 →</span></a><div class="card soon">
+  <div class="k">卷三</div>
+  <h2>西周</h2>
+  <p>待写 · 见<a href="目录.html">全书目录</a></p>
+  <span class="go">即将上线</span></div><div class="card soon">
+  <div class="k">卷四</div>
+  <h2>西周</h2>
+  <p>待写 · 见<a href="目录.html">全书目录</a></p>
+  <span class="go">即将上线</span></div><a class="card" href="卷五-春秋上.html">
   <div class="k">卷五</div>
-  <h2>卷五-春秋上</h2>
+  <h2>春秋上</h2>
   <p>10 章 · 42 千字 · 8 表 · 4 图</p>
   <span class="go">开始阅读 →</span></a><a class="card" href="卷六-春秋下.html">
   <div class="k">卷六</div>
-  <h2>卷六-春秋下</h2>
+  <h2>春秋下</h2>
   <p>15 章 · 57 千字 · 31 表 · 15 图</p>
-  <span class="go">开始阅读 →</span></a><a class="card" href="卷十-志上.html">
+  <span class="go">开始阅读 →</span></a><div class="card soon">
+  <div class="k">卷七</div>
+  <h2>战国</h2>
+  <p>待写 · 见<a href="目录.html">全书目录</a></p>
+  <span class="go">即将上线</span></div><div class="card soon">
+  <div class="k">卷八</div>
+  <h2>战国</h2>
+  <p>待写 · 见<a href="目录.html">全书目录</a></p>
+  <span class="go">即将上线</span></div><div class="card soon">
+  <div class="k">卷九</div>
+  <h2>战国</h2>
+  <p>待写 · 见<a href="目录.html">全书目录</a></p>
+  <span class="go">即将上线</span></div><a class="card" href="卷十-志上.html">
   <div class="k">卷十</div>
-  <h2>卷十-志上</h2>
+  <h2>志上</h2>
   <p>1 章 · 2 千字 · 0 表 · 0 图</p>
-  <span class="go">开始阅读 →</span></a>
+  <span class="go">开始阅读 →</span></a><div class="card soon">
+  <div class="k">卷十一</div>
+  <h2>志</h2>
+  <p>待写 · 见<a href="目录.html">全书目录</a></p>
+  <span class="go">即将上线</span></div><div class="card soon">
+  <div class="k">卷十二</div>
+  <h2>考异与索引</h2>
+  <p>待写 · 见<a href="目录.html">全书目录</a></p>
+  <span class="go">即将上线</span></div>
   </div>
   <div class="note">
-    说明：本页由仓库内 Markdown 自动生成，每卷一章一页、图表内嵌，手机与电脑均可直读；正稿修订后重新生成即更新。
-    源文件与考异卡见 <a href="https://github.com/ChuJianY/XinQin-history">GitHub 仓库</a>。
+    已上线各卷为可读初稿：手机点左上 ☰ 开目录，注号可跳注文，`Ctrl+P` 可整卷打印为 PDF。
+    源稿与史料长编在私有仓库维护，本页每次部署自动重建。见 <a href="https://github.com/ChuJianY/xianqin-site">站点仓库</a>。
   </div>
 </main>
 <footer>卷次按写作进度陆续上线</footer>

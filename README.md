@@ -1,19 +1,285 @@
 # 先秦史 · 十二卷（在线阅读）
 
-**站点：<https://chujiany.github.io/xianqin-site/>**
+**站点：<https://chujiany.github.io/xianqin-site/>**　｜　**全书目录：<https://chujiany.github.io/xianqin-site/%E7%9B%AE%E5%BD%95.html>**
 
 本仓库只存放排版后的阅读页（由源稿 Markdown 自动生成），正文一有修订即重新生成。
 源稿、史料长编（`records/`）、考异卡（`kaoyi/`）与脚本在私有仓库 `ChuJianY/XinQin-history` 维护。
 
-## 卷目
+## 卷目进度
 
-| 卷 | 章数 | 字数 | 表 | 图 | 入口 |
-|---|---|---|---|---|---|
-| 卷一-传说与考古 | 14 | 71 千字 | 24 | 14 | [阅读](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html) |
-| 卷二-商 | 12 | 39 千字 | 13 | 12 | [阅读](https://chujiany.github.io/xianqin-site/卷二-商.html) |
-| 卷五-春秋上 | 10 | 42 千字 | 8 | 4 | [阅读](https://chujiany.github.io/xianqin-site/卷五-春秋上.html) |
-| 卷六-春秋下 | 15 | 57 千字 | 31 | 15 | [阅读](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) |
-| 卷十-志上 | 1 | 2 千字 | 0 | 0 | [阅读](https://chujiany.github.io/xianqin-site/卷十-志上.html) |
+| 卷 | 章数 | 字数 |
+|---|---|---|
+| [卷一 传说与考古](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html) | 14 | 71 千字 |
+| [卷二 商](https://chujiany.github.io/xianqin-site/卷二-商.html) | 12 | 39 千字 |
+| 卷三 西周 | — | 待写 |
+| 卷四 西周 | — | 待写 |
+| [卷五 春秋](https://chujiany.github.io/xianqin-site/卷五-春秋上.html) | 10 | 42 千字 |
+| [卷六 春秋](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) | 15 | 57 千字 |
+| 卷七 战国 | — | 待写 |
+| 卷八 战国 | — | 待写 |
+| 卷九 战国 | — | 待写 |
+| [卷十 志](https://chujiany.github.io/xianqin-site/卷十-志上.html) | 1 | 2 千字 |
+| 卷十一 志 | — | 待写 |
+| 卷十二 考异与索引 | — | 待写 |
+
+## 全书目录
+
+### 卷一 传说与考古（14 章已上线）
+**编一 文献中的五帝：记忆的层累**
+1. [从《五帝德》《帝系姓》到《史记·五帝本纪》](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch1)
+2. [尧舜禅让说的四次改写](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch2)
+3. [洪水传说与治水叙事](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch3)
+**编二 考古学的"前商"**
+4. [陶寺：观象台、王墓与"尧都"说](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch4)
+5. [石峁：石城、头骨坑与北方政体](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch5)
+6. [二里头：宫城、青铜与"夏"的命名](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch6)
+7. [区域互动：龙山至二里头时期的技术与资源流动](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch7)
+**编三 夏：文献追述与考古对应**
+8. [《夏本纪》的史料来源与结构](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch8)
+9. [夏世系与"后羿代夏"](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch9)
+10. [二里头文化分期与"夏商分界"](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch10)
+11. [《禹贡》的成书与天下观](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch11)
+**编四 传说的生成机制**
+12. [神话历史化与历史神话化](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch12)
+13. ["黄帝"作为认同符号](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch13)
+14. [传说时代的写作原则](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch14)
+
+### 卷二 商（12 章已上线）
+**编一 甲骨文所见王世与政事**
+1. [甲骨断代与商王世系](https://chujiany.github.io/xianqin-site/卷二-商.html#ch1)
+2. [武丁时期的战争与方国](https://chujiany.github.io/xianqin-site/卷二-商.html#ch2)
+3. [祭祀、占卜与王权](https://chujiany.github.io/xianqin-site/卷二-商.html#ch3)
+4. [商末：帝辛与"纣恶"的层累](https://chujiany.github.io/xianqin-site/卷二-商.html#ch4)
+**编二 社会与礼制**
+5. [族与"多子族"](https://chujiany.github.io/xianqin-site/卷二-商.html#ch5)
+6. [人牲、人殉与考古证据的限度](https://chujiany.github.io/xianqin-site/卷二-商.html#ch6)
+7. [青铜礼器组合与等级](https://chujiany.github.io/xianqin-site/卷二-商.html#ch7)
+8. [商代的文字与书写](https://chujiany.github.io/xianqin-site/卷二-商.html#ch8)
+**编三 都邑与考古**
+9. [郑州商城与偃师商城](https://chujiany.github.io/xianqin-site/卷二-商.html#ch9)
+10. [洹北商城与殷墟的形成](https://chujiany.github.io/xianqin-site/卷二-商.html#ch10)
+11. [殷墟布局：宫殿、王陵、族邑](https://chujiany.github.io/xianqin-site/卷二-商.html#ch11)
+12. [商代的资源网络：铜、玉、盐、龟甲](https://chujiany.github.io/xianqin-site/卷二-商.html#ch12)
+**编四 商周之变**
+13. 周原与先周文化
+14. 牧野之战：一日之事的三种叙述
+15. 殷遗民与"商礼"的延续
+
+### 卷三 西周（待写）
+**编一 克商与建政**
+1. 武王克商的年代与"翦商"过程
+2. 三监与武庚之叛：周公东征
+3. 洛邑的营建与"成周"
+4. 分封的考古学观察
+**编二 封建与册命**
+5. 册命金文的结构与礼仪
+6. 封建的层级：王—诸侯—卿大夫
+7. 世官与世禄
+8. 诸侯国的"建国"：晋、齐、鲁、燕
+**编三 成康之治与制度**
+9. "成康之治"的史料基础
+10. 井田与土地制度：金文与文献对读
+11. 司法与契约：琱生簋、散氏盘
+12. 军制与"西六师""成周八师"
+**编四 土地、人民与统治技术**
+13. 籍田、籍民与人口控制
+14. 巡狩、朝觐与王畿
+15. 西周国家的"边界"
+
+### 卷四 西周（待写）
+**编一 中期衰变**
+1. 昭王南征与"王道微缺"
+2. 穆王的远行与《穆天子传》的性质
+3. 共懿孝夷：金文所见王权下移
+**编二 共和与中兴**
+4. 国人暴动与"共和行政"两说
+5. 宣王中兴：伐猃狁、淮夷与"料民"
+6. 宣王晚期的失利
+7. 幽王与褒姒
+**编三 东迁**
+8. 犬戎之祸与平王东迁
+9. 携王与"二王并立"
+10. 秦、晋、郑、卫的"勤王"
+**编四 制度崩解**
+11. 王畿的萎缩与王室经济
+12. 礼制的"下移"：考古所见
+13. 西周的遗产
+
+### 卷五 春秋（10 章已上线）
+**编一 东迁与秩序重组**
+1. [平王东迁后的国际体系](https://chujiany.github.io/xianqin-site/卷五-春秋上.html#ch1)
+2. [郑庄公与"小霸"](https://chujiany.github.io/xianqin-site/卷五-春秋上.html#ch2)
+3. [王室衰微的制度表现](https://chujiany.github.io/xianqin-site/卷五-春秋上.html#ch3)
+**编二 齐桓公**
+4. [齐的内政与管仲改革](https://chujiany.github.io/xianqin-site/卷五-春秋上.html#ch4)
+5. [尊王攘夷：北杏、召陵、葵丘](https://chujiany.github.io/xianqin-site/卷五-春秋上.html#ch5)
+6. [齐桓霸业的遗产](https://chujiany.github.io/xianqin-site/卷五-春秋上.html#ch6)
+7. [晋的崛起：曲沃代翼到献公](https://chujiany.github.io/xianqin-site/卷五-春秋上.html#ch7)
+8. [**晋文公本纪**：出亡十九年至卒](https://chujiany.github.io/xianqin-site/卷五-春秋上.html#ch8)
+9. [**城濮之战**](https://chujiany.github.io/xianqin-site/卷五-春秋上.html#ch9)
+10. [践土受命与河阳之狩](https://chujiany.github.io/xianqin-site/卷五-春秋上.html#ch10)
+11. 晋文公的遗产：三军、卿族与"谲而不正"
+12. **秦晋由盟而仇：殽函之战**
+13. 楚的北进与城濮之后
+14. 秦穆公与"霸西戎"
+**编五 霸主政治的机制**
+15. 会盟、盟誓与"载书"
+16. 朝聘与贡赋
+17. 霸主与天子：权力的形式
+
+### 卷六 春秋（15 章已上线）
+**编一 晋楚争霸**
+1. [楚庄王与问鼎](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch1)
+2. [邲之战与晋的挫折](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch2)
+3. [鞌之战与齐的复位](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch3)
+**编二 弭兵**
+4. [第一次弭兵（宋西门之盟）](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch4)
+5. [向戌弭兵](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch5)
+6. [盟誓体系与"国际法"](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch6)
+**编三 卿族与改制**
+7. [晋六卿的形成](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch7)
+8. [鲁三桓与"初税亩"](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch8)
+9. [郑子产铸刑书](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch9)
+10. [楚的县制与地方治理](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch10)
+**编四 孔子时代与礼崩**
+11. [孔子与鲁国政治](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch11)
+12. [礼崩乐坏：文献与考古](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch12)
+13. [士的兴起](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch13)
+**编五 吴越**
+14. [吴的崛起与柏举之战](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch14)
+15. [越灭吴与春秋之终](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch15)
+
+### 卷七 战国（待写）
+**编一 分晋代齐**
+1. 三家分晋的进程
+2. 田氏代齐
+3. 新兴国家的合法性建构
+4. 战国初期的国际格局
+**编二 变法**
+5. 魏文侯与李悝
+6. 楚悼王与吴起
+7. 秦孝公与商鞅
+8. 变法比较：法与吏
+**编三 魏齐争雄**
+9. 魏的霸权与桂陵、马陵
+10. 齐威宣之世
+11. 徐州相王与"王"的普及
+**编四 制度**
+12. 郡县与封君
+13. 官僚制：玺、符、节
+14. 军功爵与授田
+
+### 卷八 战国（待写）
+**编一 合纵连横**
+1. 秦的东进与河西
+2. 合纵：从公孙衍到苏秦
+3. 连横与"横成则秦帝"
+4. 纵横家的史料问题
+**编二 秦并巴蜀与楚**
+5. 灭巴蜀与"得蜀则得楚"
+6. 楚的衰弱：怀王、顷襄
+7. 鄢郢之路
+**编三 赵武灵王与北方**
+8. 胡服骑射
+9. 赵的扩张与"沙丘之乱"
+10. 北方族群与长城之前
+**编四 战争形态**
+11. 从车战到步骑
+12. 长平之战：规模与后勤
+13. 兵器、城防与工程
+
+### 卷九 战国（待写）
+**编一 人传**
+1. 孔子
+2. 墨子与墨家团体
+3. 老子与《老子》
+4. 孟子
+5. 庄子
+6. 荀子
+7. 韩非与法家
+8. 孙子与兵家
+9. 邹衍与阴阳家
+10. 吕不韦与《吕氏春秋》
+**编二 书传**
+11. 《论语》
+12. 《墨子》
+13. 《老子》
+14. 《孟子》
+15. 《庄子》
+16. 《荀子》
+17. 《韩非子》
+18. 《孙子兵法》
+**编三 学派与制度**
+19. 稷下学宫
+20. 士的流动与游说
+21. 学派与国策的互动
+22. 诸子文献的成书与辨伪（方法论章）
+
+### 卷十 志（1 章已上线）
+1. [观象与历法](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch1)
+2. 星占与天官
+3. 五行与时间秩序
+4. 出土日书与历谱
+5. 九州与天下观
+6. 道路、津渡与传舍
+7. 山川祭祀
+8. 地图与测量
+9. 戎狄夷蛮的分类问题
+10. 北方族群
+11. 西方与西南
+12. 东南与百越
+13. 王权与君权
+14. 官僚与文书
+15. 封君与郡县
+16. 爵制与身份
+17. 兵种与编制
+18. 兵器与装备
+19. 城防与工程
+20. 战争后勤
+21. 刑书与成文法
+22. 诉讼与司法
+23. 刑罚体系
+24. 契约与民事
+
+### 卷十一 志（待写）
+1. 农业与技术
+2. 赋税与力役
+3. 商业与货币
+4. 青铜
+5. 铁器与冶铸
+6. 纺织、漆器、陶瓷
+7. 祭祀
+8. 丧葬
+9. 朝聘燕飨
+10. 礼器与用鼎
+11. 宗法
+12. 婚姻
+13. 家庭与人口
+14. 衣
+15. 食
+16. 住与行
+17. 文字
+18. 书籍形态
+19. 档案与文书
+20. 学术谱系
+21. 经学之前
+22. 数术方技
+23. 诗与乐
+24. 绘画与工艺
+25. 建筑
+26. 医
+27. 数术
+28. 气候
+29. 动植物与资源
+30. 前 221 年前的"外部世界"
+
+### 卷十二 考异与索引（待写）
+1. 年代考
+2. 地理考
+3. 辨伪考
+4. 异文考
+5. 未决问题清单
+6. 索引
 
 ## 读法
 
