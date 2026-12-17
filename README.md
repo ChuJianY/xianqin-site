@@ -10,8 +10,8 @@
 | 卷 | 章数 | 字数 |
 |---|---|---|
 | [卷一 传说与考古](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html) | 14 | 71 千字 |
-| [卷二 商](https://chujiany.github.io/xianqin-site/卷二-商.html) | 12 | 39 千字 |
-| 卷三 西周 | — | 待写 |
+| [卷二 商](https://chujiany.github.io/xianqin-site/卷二-商.html) | 15 | 46 千字 |
+| [卷三 西周](https://chujiany.github.io/xianqin-site/卷三-西周上.html) | 15 | 45 千字 |
 | 卷四 西周 | — | 待写 |
 | [卷五 春秋](https://chujiany.github.io/xianqin-site/卷五-春秋上.html) | 10 | 42 千字 |
 | [卷六 春秋](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) | 15 | 57 千字 |
@@ -44,7 +44,7 @@
 13. ["黄帝"作为认同符号](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch13)
 14. [传说时代的写作原则](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html#ch14)
 
-### 卷二 商（12 章已上线）
+### 卷二 商（15 章已上线）
 **编一 甲骨文所见王世与政事**
 1. [甲骨断代与商王世系](https://chujiany.github.io/xianqin-site/卷二-商.html#ch1)
 2. [武丁时期的战争与方国](https://chujiany.github.io/xianqin-site/卷二-商.html#ch2)
@@ -61,30 +61,30 @@
 11. [殷墟布局：宫殿、王陵、族邑](https://chujiany.github.io/xianqin-site/卷二-商.html#ch11)
 12. [商代的资源网络：铜、玉、盐、龟甲](https://chujiany.github.io/xianqin-site/卷二-商.html#ch12)
 **编四 商周之变**
-13. 周原与先周文化
-14. 牧野之战：一日之事的三种叙述
-15. 殷遗民与"商礼"的延续
+13. [周原与先周文化](https://chujiany.github.io/xianqin-site/卷二-商.html#ch13)
+14. [牧野之战：一日之事的三种叙述](https://chujiany.github.io/xianqin-site/卷二-商.html#ch14)
+15. [殷遗民与"商礼"的延续](https://chujiany.github.io/xianqin-site/卷二-商.html#ch15)
 
-### 卷三 西周（待写）
+### 卷三 西周（15 章已上线）
 **编一 克商与建政**
-1. 武王克商的年代与"翦商"过程
-2. 三监与武庚之叛：周公东征
-3. 洛邑的营建与"成周"
-4. 分封的考古学观察
+1. [武王克商的年代与"翦商"过程](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch1)
+2. [三监与武庚之叛：周公东征](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch2)
+3. [洛邑的营建与"成周"](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch3)
+4. [分封的考古学观察](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch4)
 **编二 封建与册命**
-5. 册命金文的结构与礼仪
-6. 封建的层级：王—诸侯—卿大夫
-7. 世官与世禄
-8. 诸侯国的"建国"：晋、齐、鲁、燕
+5. [册命金文的结构与礼仪](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch5)
+6. [封建的层级：王—诸侯—卿大夫](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch6)
+7. [世官与世禄](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch7)
+8. [诸侯国的"建国"：晋、齐、鲁、燕](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch8)
 **编三 成康之治与制度**
-9. "成康之治"的史料基础
-10. 井田与土地制度：金文与文献对读
-11. 司法与契约：琱生簋、散氏盘
-12. 军制与"西六师""成周八师"
+9. ["成康之治"的史料基础](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch9)
+10. [井田与土地制度：金文与文献对读](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch10)
+11. [司法与契约：琱生簋、散氏盘](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch11)
+12. [军制与"西六师""成周八师"](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch12)
 **编四 土地、人民与统治技术**
-13. 籍田、籍民与人口控制
-14. 巡狩、朝觐与王畿
-15. 西周国家的"边界"
+13. [籍田、籍民与人口控制](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch13)
+14. [巡狩、朝觐与王畿](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch14)
+15. [西周国家的"边界"](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch15)
 
 ### 卷四 西周（待写）
 **编一 中期衰变**
