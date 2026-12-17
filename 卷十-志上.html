@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>卷十-志上 · 阅读版</title>
+<style>
+:root{--ink:#1f2328;--muted:#6b7280;--line:#e5e7eb;--accent:#8a5a44;--bg:#fbf9f5}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "Songti SC","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;overflow-wrap:break-word}
+body.drawer-open{overflow:hidden}
+a{color:var(--accent)}
+#bar{position:fixed;z-index:30;top:0;left:0;right:0;height:52px;display:none;align-items:center;gap:10px;padding:0 14px;background:#f3eee5;border-bottom:1px solid var(--line)}
+#bar .t{font-size:15px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#menu{border:1px solid var(--line);background:#fff;border-radius:7px;padding:5px 11px;font-size:18px;line-height:1;cursor:pointer}
+.wrap{display:flex;min-height:100vh}
+aside{width:300px;flex:0 0 300px;background:#f3eee5;border-right:1px solid var(--line);padding:26px 16px;position:sticky;top:0;height:100vh;overflow:auto}
+aside h1{font-size:18px;margin:0 0 3px;line-height:1.4}
+aside .sub{color:var(--muted);font-size:12.5px;margin-bottom:14px}
+#q{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:7px;font:15px/1.4 inherit;margin:6px 0 14px;background:#fff;color:var(--ink)}
+nav a{display:flex;gap:9px;padding:9px 10px;border-radius:7px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.45}
+nav a span{color:var(--muted);flex:0 0 22px;font-variant-numeric:tabular-nums}
+nav a:hover{background:#e9e1d3}
+nav a.on{background:var(--accent);color:#fff}
+nav a.on span{color:#f6e7da}
+main{flex:1;min-width:0;max-width:840px;margin:0 auto;padding:48px 46px 90px}
+.chapter{display:none}
+.chapter.on{display:block;animation:fade .16s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+h1{font-size:29px;line-height:1.4;margin:0 0 26px;padding-bottom:14px;border-bottom:2px solid var(--accent)}
+h2{font-size:20px;margin:32px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+h2.tabhead{font-size:15px;color:var(--muted);border:0;padding:0;margin:26px 0 6px;letter-spacing:.04em}
+h4{font-size:16.5px;margin:22px 0 8px}
+p{margin:0 0 15px;text-align:justify}
+blockquote{margin:16px 0;padding:9px 15px;background:#f1ece3;border-left:3px solid #c9b79f;font-size:15.5px}
+code{background:#efe9de;padding:1px 4px;border-radius:3px;font-size:.88em}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0 18px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:#fff}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#efe9de;font-weight:600}
+tr:nth-child(even) td{background:#fcfaf6}
+figure.fig{margin:24px 0;text-align:center}
+figure.fig img{max-width:100%;height:auto;border:1px solid var(--line);background:#fff;padding:8px;border-radius:5px}
+figcaption{margin:8px 0 0;font-size:13.5px;color:var(--muted)}
+.fignote{font-size:13.5px;color:var(--muted);margin:6px 0 0}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:11.5px;padding:0 1px}
+p.note{font-size:14px;color:#444;background:#f4f0e8;border-radius:5px;padding:7px 11px;margin:7px 0;text-align:left;scroll-margin-top:70px}
+p.note.hl{background:#f7e3c8}
+span.nnum{display:inline-block;min-width:18px;color:var(--accent);font-weight:600}
+ul.todo{list-style:none;padding-left:0;font-size:15px}
+ul.todo li{margin:5px 0;color:#444}
+ul.todo li.done{color:#888;text-decoration:line-through}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:44px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+.pager a{padding:9px 14px;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:#fff;color:var(--ink)}
+.pager a.dis{opacity:.35;pointer-events:none}
+@media(max-width:880px){
+  #bar{display:flex}
+  .wrap{display:block}
+  aside{position:fixed;z-index:25;top:52px;left:0;bottom:0;width:86%;max-width:330px;border-right:1px solid var(--line);transform:translateX(-102%);transition:transform .2s;height:auto}
+  body.drawer-open aside{transform:none;box-shadow:0 0 30px rgba(0,0,0,.25)}
+  main{padding:74px 18px 70px;max-width:none}
+  h1{font-size:24px}
+  h2{font-size:18.5px}
+  body{font-size:17.5px}
+  table{font-size:13.5px}
+  th,td{padding:7px 8px}
+}
+@media print{aside,#bar,.pager{display:none}main{max-width:none;padding:0}.chapter{display:block!important}}
+</style></head><body>
+<div id="bar"><button id="menu" aria-label="目录">☰</button><div class="t">卷十-志上　<span id="cur"></span></div></div>
+<div class="wrap">
+<aside>
+<h1>卷十-志上</h1>
+<div class="sub">点章即读 · 点注号跳注 · 共 1 章 · 离线单文件</div>
+<input id="q" placeholder="筛选章名…">
+<nav id="nav"><a href="#ch1" data-n="1" data-t="志第三 军制"><span>01</span>志第三 军制</a></nav>
+</aside>
+<main id="main"><article class="chapter" id="ch1"><h1>志第三 军制</h1>
+<blockquote>志体与纪体分工：<strong>纪</strong>记一役之胜负，<strong>志</strong>记一制之沿革。凡"某年某战"入纪，凡"军有几、乘有几卒、赋出于何"入志。同一事不得两见；纪中详者，志中只标"见卷五某章"。</blockquote>
+<h2>导言</h2>
+<p>军制者，四事而已：人之编（军、师、旅、卒、伍）、器之配（车、马、甲、兵）、赋之出（丘、州、田）、令之行（将佐、旗鼓、赏罚）。四事之中，唯"令"最不易考——条文不传，可据者唯事例。</p>
+<p>本志立一戒：<strong>凡以《周礼》《司马法》说春秋军制者，皆当作"制之一种可能"，不作通制。</strong>二书成于战国，其整齐之数（五人为伍、五伍为两、四两为卒、五卒为旅、五旅为师、五师为军，万二千五百人）是建构，非实录。以建构证实录，是志体最易失守处。</p>
+<h2>一 乘与卒：两种数字</h2>
+<p>春秋兵车之制，一乘所隶卒数，有三十人与七十五人两说。</p>
+<p>七十五人之说出《司马法》佚文：一乘甲士三人、步卒七十二人。杜预注城濮"晋车七百乘"，即用此数，得五万二千五百人<sup class="fn"><a href="#fn-1-1">1</a></sup>。三十人之说，则据春秋前中期战例与若干金文、简牍之间接推计，谓一乘甲士十人、步卒二十人上下。</p>
+<p>两说皆非共时证据。然《左传》自身留有一处反证：城濮战后献楚俘，"驷介百乘，徒兵千"<sup class="fn"><a href="#fn-1-1">1</a></sup>。百乘而徒兵千，是一乘十徒。此数为献俘之数，非编制之数，不足以定一乘之卒；然足以证"一乘七十五人"非当时通制——若通制如此，百乘当有徒七千二百，献俘不应只千。</p>
+<p>故本志之处理：<strong>乘数存原文，人数不折算。</strong>凡见"某车若干乘"，即书若干乘；必欲言人，则并列两说，各注来源，不裁断。此非回避，是承认材料只到此为止（参见 KY-0632-02）。</p>
+<h2>二 军数：三军、五军与不成军者</h2>
+<p>《周礼·夏官·司马》："凡制军，万有二千五百人为军。王六军，大国三军，次国二军，小国一军。"<sup class="fn"><a href="#fn-1-2">2</a></sup>◇ 此语常被引为春秋军制之纲，实不可从。</p>
+<ul class="items"><li><strong>晋</strong>：僖二十七年（前 633）蒐于被庐，作三军，中军、上军、下军，各设将佐<sup class="fn"><a href="#fn-1-3">3</a></sup>◆。僖三十一年（前 629）蒐于清原，作五军以御狄，增新上军、新下军<sup class="fn"><a href="#fn-1-4">4</a></sup>◆。其后新军旋罢，复为三军，罢之年月不详◇。</li><li><strong>齐</strong>：《国语·齐语》记管仲作三军，桓公自将中军，国子、高子各将一军，"三军，故有中军之鼓，有国子之鼓，有高子之鼓"<sup class="fn"><a href="#fn-1-5">5</a></sup>◆。</li><li><strong>楚</strong>：不以"军"为常名。城濮之役，楚有左、右师，而子玉以"若敖之六卒"将中军，又有西广、东宫之君卒<sup class="fn"><a href="#fn-1-3">3</a></sup>。若敖六卒是宗族之私兵，西广、东宫是君之亲兵——楚之兵力结构，是"王卒＋世族之卒"，非三军之制。</li><li><strong>秦</strong>：无详。《左传》所记秦师，唯言"秦师"、"秦伯伐晋"之属，不言军数。</li></ul>
+<p>按：三军是春秋大国之通制，然"通"者，晋、齐、鲁之谓；楚、秦各有其结构。以三军概春秋，犹以《周礼》概天下。</p>
+<h2>三 将佐、车乘与军令</h2>
+<p>一军之长官曰将，副曰佐。晋之中军将为执政，故"将中军"者即国政之所出：郤縠、先轸、赵盾、郤克、栾书、韩厥、赵武、韩起，皆以中军将执晋政。此制之确立，正在城濮前后。</p>
+<p>战车三人：御者居中执辔，射者在左执弓，右在右持戈以备格斗。君之车则异——君居左，御者中，右居右，故有"左并辔，右援枹而鼓"之文（成二年鞌之战）<sup class="fn"><a href="#fn-1-6">6</a></sup>◇。此非小事：车之坐次即军令之所出，主帅之车一动，全军之目随之。</p>
+<p>军令之器三：鼓以进，金以退，旗以指示。"师之耳目，在吾旗鼓"<sup class="fn"><a href="#fn-1-6">6</a></sup>◆。中军之鼓为全军之节，故城濮之战，楚子玉"以若敖之六卒将中军"，而晋先犯其右、夹攻其左，始终不与之正当中军——不是不敢，是不必：破其两翼，中军虽全，亦无所施。</p>
+<h2>四 兵役与军赋：由人转田</h2>
+<p>春秋前期，兵出国人。国中之士服兵役，野人不与。此制之前提是"国人"为一有限之团体，故军数有限，战亦有限。</p>
+<p>此制之坏，见于三事，皆有明确系年：</p>
+<div class="tw"><table><thead><tr>
+<th>年</th><th>国</th><th>事</th><th>性质</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>前 645</td><td>晋</td><td>韩原败后"作州兵"</td><td>兵源下移，释有争议◇</td></tr>
+<tr><td>前 590</td><td>鲁</td><td>"作丘甲"</td><td>军赋按丘征发◆</td></tr>
+<tr><td>前 538</td><td>郑</td><td>子产"作丘赋"</td><td>军赋按丘征发◆</td></tr>
+<tr><td>前 483</td><td>鲁</td><td>"用田赋"</td><td>军赋按田征发◆</td></tr>
+</tbody></table></div>
+<p>三事之共趋：军赋之征，由"人"转为"土"。作丘甲、作丘赋，是以丘为单位出甲、出赋；用田赋，则以田亩为率。此变之果，是兵役之基础由身份转为财产，战国"编户齐民"之兵制，其源在此。</p>
+<p>"作州兵"一条最可疑。州为野人所居抑或国中之地，旧注两说；若州为野，则前 645 年晋已以野人当兵，未免过早。本志存其事而标◇，不据以立论（参见 KY-0632-02 之处理原则）。</p>
+<h2>五 兵器与马具</h2>
+<p>城濮之晋车，"韅、靷、鞅、靽"四者皆马具：韅在腹，靷在胸，鞅在颈，靽在足<sup class="fn"><a href="#fn-1-3">3</a></sup>。四字并举，见一车四马之具已各有专名，其制非草创。</p>
+<p>兵器以青铜为主：戈为勾兵，矛为刺兵，戟合两者为一，弓矢为远兵。甲胄称"介"，四马披甲曰"驷介"——城濮献俘"驷介百乘"，是马与士皆甲。铁兵之见于考古者，迟至春秋末（长沙楚墓一类），不涉城濮之世◆。</p>
+<p>《考工记》所记兵器形制与工官，成书战国，可作"工艺之可能"，不可作"春秋之实制"<sup class="fn"><a href="#fn-1-7">7</a></sup>◇。</p>
+<h2>六 赏罚</h2>
+<p>军法条文不传，所可见者唯事例，而事例皆与礼相纠葛。</p>
+<p>城濮前，魏犨、颠颉爇僖负羁氏，魏犨伤胸。晋文公欲杀之而爱其材，使问且视之；魏犨束胸见使，"距跃三百，曲踊三百"，乃舍之；杀颠颉以徇于师<sup class="fn"><a href="#fn-1-3">3</a></sup>△。一事而两断：材可赦，罪不可赦，故赦其身而戮其同罪者。此非和事，是"刑不避贵、赏不遗贱"之权。</p>
+<p>前 627 年，先轸以"免胄入狄师"自罚其"无礼于君"<sup class="fn"><a href="#fn-1-8">8</a></sup>◆。以一军之帅而自致于死，非军法所令，是礼所驱。故春秋之军法，其执行常假手于礼：法之所不能尽者，礼补之。</p>
+<h2>表一 晋、齐、楚军制比较（前 632 前后）</h2>
+<div class="tw"><table><thead><tr>
+<th>项</th><th>晋</th><th>齐</th><th>楚</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>常备军数</td><td>三军（前 633），后增五军（前 629）</td><td>三军</td><td>无"军"名，王卒＋世族卒</td></tr>
+<tr><td>最高统帅</td><td>中军将（执政）</td><td>桓公自将中军</td><td>令尹（子玉）／莫敖</td></tr>
+<tr><td>君之亲兵</td><td>公族（中军公族）</td><td>中军之鼓</td><td>西广、东宫</td></tr>
+<tr><td>世族私兵</td><td>有（公族、世卿之族）</td><td>有（国、高）</td><td>强（若敖六卒）</td></tr>
+<tr><td>兵役基础</td><td>国人→州兵（前 645）</td><td>国、鄙分制</td><td>世族与县邑</td></tr>
+</tbody></table></div>
+<h2>图一 春秋兵车乘员与马具示意（待绘）</h2>
+<ul class="items"><li>三视图：侧视（三人坐次）＋俯视（四马、韅靷鞅靽位置）＋正视（甲士、徒兵行列）</li><li>图例：①御 ②射 ③右 ④韅 ⑤靷 ⑥鞅 ⑦靽</li><li>图说：不超过一五〇字，须标"据《左传》僖二十八年及考古复原，形制有推定"</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号／出处</th><th>事</th><th>落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0632-02</td><td>一乘卒数与七百乘之折人</td><td>§一、§二</td></tr>
+<tr><td>待立 KY</td><td>《周礼》军数与春秋实制之关系</td><td>§二</td></tr>
+<tr><td>待立 KY</td><td>"作州兵"之州为国内抑或野</td><td>§四</td></tr>
+<tr><td>待立 KY</td><td>车战三人坐次与君车之异</td><td>§三</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>志不重纪</strong>。城濮之战的过程，本志只取"先犯右、夹攻左、不当中军"一句以见阵法，余皆见卷五第一章。</p>
+<p>二，<strong>建构与实录分列</strong>。《周礼》《司马法》《考工记》一律标◇或△，不作定论；凡与《左传》冲突者，以《左传》为断，冲突本身入考异。</p>
+<p>三，<strong>数字不换算</strong>。乘数、人数、年数皆存原文；必欲换算，两说并列，各注来源。</p>
+<p>四，<strong>本志未立之目</strong>：舟师（楚、吴、越）、攻城器械、军市、驿传，材料不足，俟后补。</p>
+<p>---</p>
+<h2>注</h2>
+<p class="note" id="fn-1-1"><span class="nnum">1</span> 《左传》僖公二十八年。杨伯峻《春秋左传注》（修订本），中华书局 2018。</p>
+<p class="note" id="fn-1-2"><span class="nnum">2</span> 《周礼·夏官·司马》。孙诒让《周礼正义》，中华书局 1987。</p>
+<p class="note" id="fn-1-3"><span class="nnum">3</span> 《左传》僖公二十七年、二十八年。同 <sup class="fn"><a href="#fn-1-1">1</a></sup>。</p>
+<p class="note" id="fn-1-4"><span class="nnum">4</span> 《左传》僖公三十一年。同 <sup class="fn"><a href="#fn-1-1">1</a></sup>。</p>
+<p class="note" id="fn-1-5"><span class="nnum">5</span> 《国语·齐语》。徐元诰《国语集解》，中华书局 2002。</p>
+<p class="note" id="fn-1-6"><span class="nnum">6</span> 《左传》成公二年。同 <sup class="fn"><a href="#fn-1-1">1</a></sup>。</p>
+<p class="note" id="fn-1-7"><span class="nnum">7</span> 《周礼·冬官·考工记》。同 <sup class="fn"><a href="#fn-1-2">2</a></sup>。</p>
+<p class="note" id="fn-1-8"><span class="nnum">8</span> 《左传》僖公三十三年。同 <sup class="fn"><a href="#fn-1-1">1</a></sup>。</p><div class="pager"><a href="#ch1">← 上一章</a><a href="#ch1">下一章 →</a></div></article></main>
+</div>
+<script>
+const links=[...document.querySelectorAll('#nav a')];
+const arts=[...document.querySelectorAll('.chapter')];
+const titles=[...document.querySelectorAll('#nav a')].map(a=>a.dataset.t);
+function show(n){
+  arts.forEach(a=>a.classList.toggle('on',a.id==='ch'+n));
+  links.forEach(a=>a.classList.toggle('on',a.dataset.n===n));
+  document.title=titles[n-1]+' · 卷十-志上';
+  const p=document.querySelectorAll('.pager a');
+  p.forEach(x=>x.classList.remove('dis'));
+  if(+n<=1)p[0].classList.add('dis');
+  if(+n>=arts.length)p[1].classList.add('dis');
+  document.getElementById('cur').textContent=n+' / '+arts.length;
+  window.scrollTo({top:0});
+  document.body.classList.remove('drawer-open');
+}
+function route(){
+  const m=location.hash.match(/^#ch(\d+)$/);
+  show(m?m[1]:'1');
+}
+links.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();location.hash='#ch'+a.dataset.n;route();}));
+document.querySelectorAll('.pager a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();location.hash=a.getAttribute('href');route();}));
+window.addEventListener('hashchange',route);
+document.querySelectorAll('sup.fn a').forEach(a=>a.addEventListener('click',e=>{
+  e.preventDefault();
+  const t=document.querySelector(a.getAttribute('href'));
+  if(!t)return;
+  t.scrollIntoView({behavior:'smooth',block:'center'});
+  t.classList.add('hl');setTimeout(()=>t.classList.remove('hl'),1600);
+}));
+document.getElementById('q').addEventListener('input',e=>{
+  const k=e.target.value.trim();
+  links.forEach(a=>a.style.display=!k||a.textContent.includes(k)?'flex':'none');
+});
+document.getElementById('menu').addEventListener('click',()=>document.body.classList.toggle('drawer-open'));
+document.getElementById('main').addEventListener('click',e=>{if(e.target===document.getElementById('main'))document.body.classList.remove('drawer-open');});
+route();
+</script></body></html>

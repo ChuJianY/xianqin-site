@@ -1,0 +1,1812 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>卷六-春秋下 · 阅读版</title>
+<style>
+:root{--ink:#1f2328;--muted:#6b7280;--line:#e5e7eb;--accent:#8a5a44;--bg:#fbf9f5}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "Songti SC","Noto Serif CJK SC","Source Han Serif SC",Georgia,serif;overflow-wrap:break-word}
+body.drawer-open{overflow:hidden}
+a{color:var(--accent)}
+#bar{position:fixed;z-index:30;top:0;left:0;right:0;height:52px;display:none;align-items:center;gap:10px;padding:0 14px;background:#f3eee5;border-bottom:1px solid var(--line)}
+#bar .t{font-size:15px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#menu{border:1px solid var(--line);background:#fff;border-radius:7px;padding:5px 11px;font-size:18px;line-height:1;cursor:pointer}
+.wrap{display:flex;min-height:100vh}
+aside{width:300px;flex:0 0 300px;background:#f3eee5;border-right:1px solid var(--line);padding:26px 16px;position:sticky;top:0;height:100vh;overflow:auto}
+aside h1{font-size:18px;margin:0 0 3px;line-height:1.4}
+aside .sub{color:var(--muted);font-size:12.5px;margin-bottom:14px}
+#q{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:7px;font:15px/1.4 inherit;margin:6px 0 14px;background:#fff;color:var(--ink)}
+nav a{display:flex;gap:9px;padding:9px 10px;border-radius:7px;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.45}
+nav a span{color:var(--muted);flex:0 0 22px;font-variant-numeric:tabular-nums}
+nav a:hover{background:#e9e1d3}
+nav a.on{background:var(--accent);color:#fff}
+nav a.on span{color:#f6e7da}
+main{flex:1;min-width:0;max-width:840px;margin:0 auto;padding:48px 46px 90px}
+.chapter{display:none}
+.chapter.on{display:block;animation:fade .16s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+h1{font-size:29px;line-height:1.4;margin:0 0 26px;padding-bottom:14px;border-bottom:2px solid var(--accent)}
+h2{font-size:20px;margin:32px 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+h2.tabhead{font-size:15px;color:var(--muted);border:0;padding:0;margin:26px 0 6px;letter-spacing:.04em}
+h4{font-size:16.5px;margin:22px 0 8px}
+p{margin:0 0 15px;text-align:justify}
+blockquote{margin:16px 0;padding:9px 15px;background:#f1ece3;border-left:3px solid #c9b79f;font-size:15.5px}
+code{background:#efe9de;padding:1px 4px;border-radius:3px;font-size:.88em}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:14px 0 18px}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:#fff}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#efe9de;font-weight:600}
+tr:nth-child(even) td{background:#fcfaf6}
+figure.fig{margin:24px 0;text-align:center}
+figure.fig img{max-width:100%;height:auto;border:1px solid var(--line);background:#fff;padding:8px;border-radius:5px}
+figcaption{margin:8px 0 0;font-size:13.5px;color:var(--muted)}
+.fignote{font-size:13.5px;color:var(--muted);margin:6px 0 0}
+sup.fn a{color:var(--accent);text-decoration:none;font-size:11.5px;padding:0 1px}
+p.note{font-size:14px;color:#444;background:#f4f0e8;border-radius:5px;padding:7px 11px;margin:7px 0;text-align:left;scroll-margin-top:70px}
+p.note.hl{background:#f7e3c8}
+span.nnum{display:inline-block;min-width:18px;color:var(--accent);font-weight:600}
+ul.todo{list-style:none;padding-left:0;font-size:15px}
+ul.todo li{margin:5px 0;color:#444}
+ul.todo li.done{color:#888;text-decoration:line-through}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:44px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+.pager a{padding:9px 14px;border:1px solid var(--line);border-radius:8px;text-decoration:none;background:#fff;color:var(--ink)}
+.pager a.dis{opacity:.35;pointer-events:none}
+@media(max-width:880px){
+  #bar{display:flex}
+  .wrap{display:block}
+  aside{position:fixed;z-index:25;top:52px;left:0;bottom:0;width:86%;max-width:330px;border-right:1px solid var(--line);transform:translateX(-102%);transition:transform .2s;height:auto}
+  body.drawer-open aside{transform:none;box-shadow:0 0 30px rgba(0,0,0,.25)}
+  main{padding:74px 18px 70px;max-width:none}
+  h1{font-size:24px}
+  h2{font-size:18.5px}
+  body{font-size:17.5px}
+  table{font-size:13.5px}
+  th,td{padding:7px 8px}
+}
+@media print{aside,#bar,.pager{display:none}main{max-width:none;padding:0}.chapter{display:block!important}}
+</style></head><body>
+<div id="bar"><button id="menu" aria-label="目录">☰</button><div class="t">卷六-春秋下　<span id="cur"></span></div></div>
+<div class="wrap">
+<aside>
+<h1>卷六-春秋下</h1>
+<div class="sub">点章即读 · 点注号跳注 · 共 15 章 · 离线单文件</div>
+<input id="q" placeholder="筛选章名…">
+<nav id="nav"><a href="#ch1" data-n="1" data-t="第 1 章 楚庄王与问鼎：楚的合法性诉求"><span>01</span>第 1 章 楚庄王与问鼎：楚的合法性诉求</a><a href="#ch2" data-n="2" data-t="第 2 章 邲（bì）之战与晋的挫折：卿族内斗如何败军"><span>02</span>第 2 章 邲（bì）之战与晋的挫折：卿族内斗如何败军</a><a href="#ch3" data-n="3" data-t="第 3 章 鞌（ān）之战与齐的复位"><span>03</span>第 3 章 鞌（ān）之战与齐的复位</a><a href="#ch4" data-n="4" data-t="第 4 章 第一次弭（mǐ）兵（宋西门之盟）"><span>04</span>第 4 章 第一次弭（mǐ）兵（宋西门之盟）</a><a href="#ch5" data-n="5" data-t="第 5 章 向戌弭（mǐ）兵"><span>05</span>第 5 章 向戌弭（mǐ）兵</a><a href="#ch6" data-n="6" data-t="第 6 章 盟誓体系与"国际法""><span>06</span>第 6 章 盟誓体系与"国际法"</a><a href="#ch7" data-n="7" data-t="第 7 章 晋六卿的形成"><span>07</span>第 7 章 晋六卿的形成</a><a href="#ch8" data-n="8" data-t="第 8 章 鲁三桓与"初税亩""><span>08</span>第 8 章 鲁三桓与"初税亩"</a><a href="#ch9" data-n="9" data-t="第 9 章 郑子产铸刑书"><span>09</span>第 9 章 郑子产铸刑书</a><a href="#ch10" data-n="10" data-t="第 10 章 楚的县制与地方治理"><span>10</span>第 10 章 楚的县制与地方治理</a><a href="#ch11" data-n="11" data-t="第 11 章 孔子与鲁国政治"><span>11</span>第 11 章 孔子与鲁国政治</a><a href="#ch12" data-n="12" data-t="第 12 章 礼崩乐坏：文献与考古"><span>12</span>第 12 章 礼崩乐坏：文献与考古</a><a href="#ch13" data-n="13" data-t="第 13 章 士的兴起"><span>13</span>第 13 章 士的兴起</a><a href="#ch14" data-n="14" data-t="第 14 章 吴的崛起与柏举之战"><span>14</span>第 14 章 吴的崛起与柏举之战</a><a href="#ch15" data-n="15" data-t="第 15 章 越灭吴与春秋之终"><span>15</span>第 15 章 越灭吴与春秋之终</a></nav>
+</aside>
+<main id="main"><article class="chapter" id="ch1"><h1>第 1 章 楚庄王与问鼎：楚的合法性诉求</h1>
+<h2>导言</h2>
+<p>前 606 年春，楚子伐陆浑之戎，遂至于雒，观兵于周疆。周定王使王孙满劳之，楚子问鼎之大小轻重。王孙满对曰："在德不在鼎。"<sup class="fn"><a href="#fn-1-1">1</a></sup> 这一问一答，是春秋史上最著名的一次外交对峙，也是最常被成语化的一次：后世读"问鼎"，多作"觊觎王权"解，而于其何以发生、何以止于此，言之甚略。</p>
+<p>本章问三事。其一，楚之"问"发生在什么政治条件之下：庄王初立时的内乱、灭庸之胜、若敖氏之灭，如何一步步把楚之王权推到足以"观兵周疆"？其二，"问鼎"是一次有计划的取周之谋，还是一次以军事示威为底的外交试探？其三，若楚之诉求不是"取周"而是"入中国"，则"霸"与"王"之间，究竟还有多少空间？</p>
+<h2>一 从商臣之弑到庄王之立</h2>
+<p>前 626 年冬，楚太子商臣以宫甲围成王，王缢，商臣自立，是为穆王（卷五·第十三章§五）。穆王在位十二年，前 614 年卒，子侣立，是为庄王<sup class="fn"><a href="#fn-1-2">2</a></sup>。庄王即位之年，楚之内政未宁：穆王之世，潘崇以弑君之师为太师，掌环列之尹，王权与近习共治；庄王以年少嗣位，公子燮、斗克（子仪）乘间作乱。</p>
+<p>《左传》文十四年记其事：庄王立，子孔、潘崇将袭群舒，使公子燮与子仪守，而伐舒蓼（liǎo）；二子作乱，城郢，使贼杀子孔，不克而还；八月，二子挟楚子出，将如商密，庐戢梨及叔麇诱而杀之<sup class="fn"><a href="#fn-1-3">3</a></sup>。此事之详今不可尽知，然有三点可注意。<strong>其一，乱者是"守"者，不是"将"者。</strong>子孔、潘崇出征，二子留守而作乱，是楚之"内官"与"外师"分离所生之隙。<strong>其二，乱者挟君以出。</strong>"以楚子出"四字，说明庄王此时不过十余岁，其人身即政争的质押。<strong>其三，平乱者非王，而是庐戢梨、叔麇等地方之师。</strong>楚之王权，在庄王初年并不自动生效，须借地方之力以自固。</p>
+<p>此一背景，是理解"三年不言"传说的前提。</p>
+<h2>二 "三年不言"：一种追述的构造</h2>
+<p>《史记·楚世家》记庄王即位三年，不出号令，日夜为乐，令国中曰"有敢谏者死无赦"。伍举以"有鸟在于阜，三年不蜚不鸣"为隐，王曰"三年不蜚，蜚将冲天；三年不鸣，鸣将惊人"。苏从继谏，王乃听政，"所诛者数百人，所进者数百人"<sup class="fn"><a href="#fn-1-4">4</a></sup>。</p>
+<p>此一故事，又见于《韩非子·喻老》，文字小异；《吕氏春秋·重言》亦有之。三书皆战国末至汉初之作，其共同的情节结构——荒主、隐谏、一鸣惊人——是战国寓言常用的政治故事，而非编年实录。以史料分级言之，《史记》此条为 L4，《韩非子》为 L3，皆不得与《左传》文十四年的编年记载并列（见《史料分级表》）。</p>
+<p>然则此故事是否全无史料价值？不然。它至少透露两点。<strong>其一，庄王初年确有"王令不行"之实。</strong>《左传》所记二子作乱、挟君出郢，正与此相应；"三年不言"是后人对这一段王权不振的概括，而非实有三年之隐。<strong>其二，庄王亲政之后确有大规模的人事更张。</strong>"所诛数百、所进数百"之数不可信，而"诛""进"并举，与《左传》所记灭若敖氏、用蔿（wěi）氏（孙叔敖）相合。</p>
+<p>故本章取《左传》为骨，以《史记》《韩非子》为"形象层"：它们所记的，是战国人对"明君"的想象，而不是庄王三年的日谱。凡此故事，只可用于说明"庄王亲政"这一转折在后世的形象，不可用于定年、定事。</p>
+<h2>三 灭庸：王权重构的第一战</h2>
+<p>前 611 年，楚大饥。戎伐其西南，至于阜山，师于大林；又伐其东南，至于阳丘。庸人帅群蛮以叛楚，麇人率百濮聚于选，将伐楚。申、息之北门不启，楚人谋徙于阪高<sup class="fn"><a href="#fn-1-5">5</a></sup>。</p>
+<p>这是庄王亲政后的第一次大危机，也是第一次机会。楚大夫蔿贾曰："不可。我能往，寇亦能往，不如伐庸。"其理由有二：麇与百濮之所以来，是"谓我饥不能师"；若楚出师，彼必惧而归，百濮离居，各走其邑，无人能集。楚乃出师，旬有五日，百濮果罢。自庐以往，振廪同食——"振廪同食"四字，是军粮与民食合一的非常之制，见楚之动员已及于仓廪。</p>
+<p>战事之曲折，在于楚师先"败"而后胜。楚使庐戢梨侵庸，及庸方城，庸人逐之，囚子扬窗；三宿而逸，言"庸师众，群蛮聚焉，不如复大师，且起王卒，合而后进"。师叔不同意，主张"姑又与之遇以骄之"："彼骄我怒，而后可克，先君蚡冒所以服陉隰（xí）也。"楚又与之遇，七遇皆北，唯裨、鯈、鱼人实逐之。庸人曰"楚不足与战矣"，遂不设备。楚子乘驿会师于临品，分为二队，子越自石溪，子贝自仞，以伐庸；秦人、巴人从楚师，群蛮从楚子盟，遂灭庸<sup class="fn"><a href="#fn-1-5">5</a></sup>。</p>
+<p>此战之意义，有三层。<strong>其一，它是"王卒"的第一次集结。</strong>师叔所谓"起王卒，合而后进"，说明此前的楚师以申、息之县兵与地方之师为主，王卒须另行征发；灭庸之后，王卒成为楚军的核心。<strong>其二，它是"骄敌"之术的样本。</strong>七遇皆北，非真败，是诱敌；此术与城濮之晋"退避三舍"同型，而楚人用之，说明楚之战术并不止于蛮力。<strong>其三，它是楚之联盟的第一次重组。</strong>秦、巴从楚，群蛮从盟，楚以"伐庸"为名，把西、南两方的势力纳入自己的战线。此后楚之北进，后方已定。</p>
+<p>灭庸之年，庄王约二十岁。一个刚刚经历过"挟君出郢"的君主，在两年之内完成了王卒的集结、西盟的建立与庸国的吞并——这与其说是"三年不言"后的顿悟，不如说是前 613 年以来王权逐步恢复的结果。</p>
+<h2>四 问鼎：观兵周疆</h2>
+<p>前 606 年春，楚子伐陆浑之戎，遂至于雒，观兵于周疆。陆浑之戎居于伊洛之间，是周之近畿的异族；楚伐之，师行至于雒水，则已入周之郊畿。"观兵"者，陈兵以示之，非战也。周定王不能禁，使王孙满劳之——"劳"是礼，也是无可奈何。</p>
+<p>楚子问鼎之大小轻重。王孙满对曰：</p>
+<blockquote>在德不在鼎。昔夏之方有德也，远方图物，贡金九牧，铸鼎象物，百物而为之备，使民知神、奸。故民入川泽山林，不逢不若。螭魅罔两，莫能逢之。用能协于上下，以承天休。桀有昏德，鼎迁于商，载祀六百。商纣暴虐，鼎迁于周。德之休明，虽小，重也；其奸回昏乱，虽大，轻也。天祚明德，有所厎止。成王定鼎于郏（jiá）鄏，卜世三十，卜年七百，天所命也。周德虽衰，天命未改。鼎之轻重，未可问也。<sup class="fn"><a href="#fn-1-1">1</a></sup></blockquote>
+<p>此对之辞，可分三层读。</p>
+<p><strong>第一层，鼎是德的器物化。</strong>"在德不在鼎"，把"鼎之轻重"的问题从器物转回德。这一转，是外交辞令的经典：对方问的是"你能不能拿走"，答的是"你配不配拿"。</p>
+<p><strong>第二层，鼎的迁移有一个道德的谱系。</strong>夏有德而铸鼎，桀昏德而鼎迁于商，纣暴虐而鼎迁于周。这个谱系里，鼎的每一次迁移都对应一次"德"的转移；周之鼎，是周之德的凭证。王孙满由此推出：周德虽衰，尚未到"迁"的程度。</p>
+<p><strong>第三层，楚不在此谱系之内。</strong>这是全篇最要紧而最不明说的一层。夏、商、周三代相承，楚是"蛮夷"，是"僭王"——楚之先熊渠尝言"我蛮夷也，不与中国之号谥"<sup class="fn"><a href="#fn-1-6">6</a></sup>，而楚之君自称王已数世。一个自称王的蛮夷之君，来问周之鼎，问的就不是"鼎有多重"，而是"你这个谱系还算不算数"。</p>
+<p>王孙满答"卜世三十，卜年七百"，而以"天命未改"作结。这句话的实质，是把周之合法性从"力"转到"命"：周已不能以力保鼎，只能以命保鼎。而"命"是不可验的，故"未可问"——不是不许问，是问了也无从答。</p>
+<p>楚子不复问。传文只此一句，而这一句最堪玩味。楚之兵已在周疆，若欲取鼎，此时最便；而楚子止于问。<strong>问鼎不是取鼎，是一次试探</strong>◇：试探周之底线，也试探中原诸侯的反应。试探的结果，是周以"德"拒之，诸侯无一人起而应楚——楚若此时取鼎，所得者鼎，所失者诸侯。</p>
+<p>同年夏，楚人侵郑，郑即晋故也；晋侯伐郑，及郔，郑及晋平<sup class="fn"><a href="#fn-1-7">7</a></sup>。楚之兵锋随即转向郑，而不留于洛邑。这一转向，比任何言辞都更能说明问鼎的性质：楚要的是郑，不是鼎。</p>
+<h2>五 皋浒：若敖氏之灭</h2>
+<p>前 605 年秋，楚之若敖氏叛。若敖氏者，斗氏之族，自子文（斗谷於菟）为令尹以来，世执楚政。子文之弟子良生子越椒（斗越椒），子文以为"熊虎之状而豺狼之声"，请杀之，子良不可。子文将死，聚其族曰："椒也知政，乃速行矣，无及于难。"且泣曰："鬼犹求食，若敖氏之鬼不其馁而！"<sup class="fn"><a href="#fn-1-8">8</a></sup></p>
+<p>子文死后，斗般为令尹，子越为司马；蔿贾为工正，谮（zèn）子扬（斗般）而杀之，子越为令尹，蔿贾为司马。子越又恶蔿贾，囚伯嬴（yíng）于轑阳而杀之，遂处烝（zhēng）野，以若敖氏之族攻王。王以三王之子为质，弗纳；师于漳澨（shì）。秋七月戊戌，战于皋浒。伯棼（越椒）射王，汰辀及鼓跗，著于丁宁；又射，汰辀以贯笠毂。师惧而退。王使巡师曰："吾先君文王克息，获三矢焉，伯棼窃其二，尽于是矣。"鼓而进之，遂灭若敖氏<sup class="fn"><a href="#fn-1-8">8</a></sup>。</p>
+<p>此战之细节，有两点可注意。<strong>其一，斗越椒之射，是"射王"而非"射师"。</strong>矢贯王车之鼓跗、笠毂，则矢及王身之近；楚师之惧，是惧王之中矢。<strong>其二，王以"三矢"之说巡师，是心理战。</strong>"伯棼窃其二，尽于是矣"——无论其事之真伪，此语一出，则士卒知敌之利器已尽，故"鼓而进之"。这是春秋战阵上"以言为兵"的显例。</p>
+<p>若敖氏之灭，是楚政的一大转折。子文之世，斗氏以令尹之位与王共政；子越之世，斗氏以族攻王而族灭。此后楚之令尹，出于王族（子重、子反），而不出于世族。<strong>楚之王权，由"与世族共治"变为"王族专权"</strong>◇。此一变，与晋之"政在私门"适成反面：晋之卿族愈强，楚之世族愈弱。</p>
+<p>然王族专权亦有其弊。子重、子反皆庄王之弟，庄王之后，楚之令尹不出王族兄弟之间，王位继承的争斗遂取代世族之争。前 589 年子重之救齐、前 575 年子反之败于鄢（yān）陵，皆王族执政之例。楚之集权，集于王之一身；王之身后，则集于兄弟。此制之效与弊，第十章别论。</p>
+<h2>六 庄王的内政：孙叔敖与"荆尸"</h2>
+<p>若敖氏灭后，楚之令尹始用蔿氏。约前 601 年，孙叔敖（蔿敖）为令尹<sup class="fn"><a href="#fn-1-9">9</a></sup>。其人其事，材料分为两层：一层是《左传》宣十二的"蔿敖为宰，择楚国之令典"，一层是《史记·循吏列传》与《吕氏春秋》的"三月为相而国大治"。前者为 L2，后者为 L3—L4 的循吏故事。<strong>读孙叔敖，须把"制度"与"形象"分开</strong>◇。</p>
+<p>制度一层，可考者三事。</p>
+<p><strong>其一，"荆尸"之军阵。</strong>宣十二年邲战之前，传曰"荆尸而举"。"荆尸"是楚军既有的阵法之名，旧注释为楚武王始创之陈；"举"是动员。楚在出师之前先"举"此阵，说明楚之军事动员已有固定的程序与编制，而非临时征发。<strong>楚军的强，不在兵多，而在"举"有定式</strong>◇。</p>
+<p><strong>其二，"两广"之值夜。</strong>邲战之中，楚王乘左广以逐赵旃，右广初驾，日中而说；许偃御右广，养由基为右。旧法："王乘左广以逐赵旃，右广从之；日中而说，左广亦如之。"<sup class="fn"><a href="#fn-1-10">10</a></sup> 左右两广轮值，是王亲军的值班制度：王车不空，而士卒不疲。此制之细，见于战阵之间，非后人所能造。</p>
+<p><strong>其三，"商农工贾不败其业"。</strong>《史记·循吏列传》记孙叔敖为相，"施教导民，上下和合，世俗盛美，政缓禁止，吏无奸邪，盗贼不起"；又记其"三月为楚相"而"民皆乐其生"<sup class="fn"><a href="#fn-1-11">11</a></sup>。此语为汉人所记，不可作庄王时之实录；然其中"四民不败其业"一语，与《左传》宣十二"荆尸"所见的动员能力相合：<strong>一个能反复动员的国家，其农工商贾必先有定业</strong>◇。</p>
+<p>孙叔敖其人的身份，尚有异说。《左传》宣十一"令尹蔿艾猎城沂"，旧注或以蔿艾猎即孙叔敖，或以之为其兄；《史记·循吏列传》则以为"楚之处士"，起于海滨。<strong>同一个人，在《左传》里是蔿氏之族，在《史记》里是"处士"</strong>◇：前者是世族政治的实，后者是战国以降"举于版筑之间"的想象。二说不能强合，本章两存之。</p>
+<h2>七 附论：楚的"王"号与"蛮夷"身份</h2>
+<p>"问鼎"之所以成为事件，根子在楚的"王"号。周之制度，天子称王，诸侯称公侯伯子男；楚之君自称王，是制度的公开破格。此一破格，非始于庄王。</p>
+<p>楚之称王，传统上溯至熊渠（西周中晚期），其言"我蛮夷也，不与中国之号谥"，乃立其三子为王；后惧周厉王之伐，去王号。至熊通（楚武王），前 704 年伐随，请周室尊其号，周不许，熊通怒曰"吾先鬻熊，文王之师也……蛮夷皆率服，而王不加位，我自尊耳"，遂自立为武王<sup class="fn"><a href="#fn-1-12">12</a></sup>。<strong>楚之"王"，是"请而不许，遂自取"的结果</strong>◇：它不是对周制的否认，而是对周制"不给位"的报复。</p>
+<p>此后楚君世称王，而中原之记载仍称"楚子"。这一"名""实"分裂，维持了数百年，且被双方默认：周与诸侯在盟会中以"楚子"列楚，楚君在国内自称王；楚不要求中原改称，中原亦不责楚去号。<strong>这是一种"互不追究"的默契</strong>◇。</p>
+<p>此默契之证据，在齐桓公的召陵之师。前 656 年，齐以诸侯之师侵蔡、伐楚，其责楚之辞，只有两条："尔贡包茅不入，王祭不共"与"昭王南征而不复"；楚之答，只承"包茅"一条，而于"昭王不复"诿之"问诸水滨"<sup class="fn"><a href="#fn-1-13">13</a></sup>。<strong>齐桓责楚，不责其僭王</strong>◇：僭王是"名"，包茅是"贡"；霸主所争在贡赋与秩序，不在名号。此一选择，说明春秋的"国际社会"对"王"号的容忍，有其实利的边界。</p>
+<p>吴、越继楚而称王：吴寿梦于前 585 年称王，越之君亦自称王。<strong>"王"号从"周之专有"变为"边缘大国的通例"</strong>◇，其过程与楚之先例直接相关。至战国，诸侯相王，则"王"号彻底贬值；而"帝"号之议随之而起。此是后话，然其起点在前 704 年的"我自尊耳"。</p>
+<div class="tw"><table><thead><tr>
+<th>国</th><th>称王之人</th><th>年</th><th>依据</th><th>周之反应</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>楚</td><td>熊渠</td><td>约前 9 世纪</td><td>《史记·楚世家》</td><td>去王号（畏厉王）</td></tr>
+<tr><td>楚</td><td>熊通（武王）</td><td>前 704</td><td>《史记·楚世家》</td><td>无（请而不许）</td></tr>
+<tr><td>吴</td><td>寿梦</td><td>前 585</td><td>《史记·吴太伯世家》</td><td>无</td></tr>
+<tr><td>越</td><td>允常以下</td><td>春秋晚期</td><td>《史记·越王句践世家》</td><td>无</td></tr>
+</tbody></table></div>
+<p>来源：据《史记》卷四十《楚世家》、卷三十一《吴太伯世家》、卷四十一《越王句践世家》；《左传》僖四年。按：熊渠称王之年不可确考；吴、越称王之始年，诸书互异，表中取通行说。</p>
+<h2>八 庄王的两种形象：《左传》与《史记》</h2>
+<p>《左传》里的庄王，是"礼"的君主：问鼎而止于辞（§四）、胜邲而不筑京观（§六）、灭若敖氏而以"三矢"安军心（§五）。他的"德"由言辞见——对王孙满、对潘党、对军中，都是"说"出来的。</p>
+<p>《史记·楚世家》给的却是另一个出场：即位三年，不出号令，日夜为乐，伍举以"三年不蜚不鸣"为隐，而后"一鸣惊人"，"所诛数百、所进数百"<sup class="fn"><a href="#fn-1-4">4</a></sup>。这里的好，由"变"见——荒而能明，是一个"明君"的叙事弧。</p>
+<p>两书之别，不只是详略。<strong>《左传》记"他做了什么"，《史记》记"后人希望他是什么"</strong>◇。战国寓言（《韩非子·喻老》《吕氏春秋·重言》）取后者的骨架，去其编年，只留"不飞不鸣"的隐语——于是庄王成了一个"寓言人物"<sup class="fn"><a href="#fn-1-14">14</a></sup>。</p>
+<p>读法由此而定：凡关涉年代、制度、战事，取《左传》；凡关涉"明君"形象如何被构造、如何流变，取《史记》以下。二者不可互换，也不必强合——强合则两失。</p>
+<h2>九 结论</h2>
+<p>回到本章的三问。</p>
+<p>其一，问鼎的政治条件，是庄王初年以来王权的逐步恢复：前 613 年平二子之乱，前 611 年灭庸而集王卒、盟秦巴，前 606 年观兵周疆。这三步，一步比一步外扩，而每一步都以"王卒"为底。没有灭庸，就没有问鼎。</p>
+<p>其二，问鼎不是取周之谋，而是一次试探。楚之兵至洛而止，问鼎而不再问，随即转向郑；周以"德"拒之，诸侯不应。楚所得者，是"楚可以至于周疆"这一事实的宣示；所不得者，是取代周的法理。以"问鼎"为"欲取周"的成语，是后世的读法，非春秋之实。</p>
+<p>其三，楚的合法性诉求，是双重的：对内，以王权压世族（皋浒之灭）；对外，以武力与礼制语言并用，争"入中国"的资格。楚不问"我能否为天子"，而问"鼎之轻重"——这是一个不便明言的问题：楚要的不是周的王位，而是与晋对等的霸权，以及被中原承认的"大国"身份。问鼎之后九年，邲（bì）之战（前 597）见楚之军力；而楚始终不能把军力转化为持久的霸权。此中关节，在下一章。</p>
+<p>其四，本章补论的两事——孙叔敖的内政与楚的"王"号——是"问鼎"的背景，也是"问鼎"的限度。孙叔敖之政，使楚有"举"国之力；而"王"号之实，使楚有"入中国"之名分上的缺口。<strong>楚有其实而无其名，故问鼎；问鼎不得其名，故止于问</strong>◇。</p>
+<h2 class="tabhead">表 楚庄王前期大事（前 626—前 597）</h2>
+<div class="tw"><table><thead><tr>
+<th>年</th><th>事</th><th>材料</th><th>级别／状态</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>前 626</td><td>商臣弑成王，自立为穆王</td><td>《经》《传》文元年</td><td>L2 ◆</td></tr>
+<tr><td>前 614</td><td>穆王卒，庄王侣立</td><td>《史记·楚世家》</td><td>L4 ◇</td></tr>
+<tr><td>前 613</td><td>公子燮、斗克作乱，挟君出郢，庐戢梨杀之</td><td>《传》文十四</td><td>L2 ◆</td></tr>
+<tr><td>前 611</td><td>楚大饥，庸、麇、百濮叛；楚灭庸，秦、巴从，群蛮盟</td><td>《传》文十六</td><td>L2 ◆</td></tr>
+<tr><td>前 606</td><td>伐陆浑之戎，观兵周疆，问鼎；王孙满对</td><td>《经》《传》宣三</td><td>L2 ◆（问鼎之辞 △）</td></tr>
+<tr><td>前 605</td><td>斗越椒以若敖氏攻王，战于皋浒，族灭</td><td>《传》宣四</td><td>L2 △（孤证）</td></tr>
+<tr><td>前 601 前后</td><td>孙叔敖（蔿敖）为令尹（约）</td><td>《传》宣十一、十二</td><td>L2 ◇</td></tr>
+<tr><td>前 597</td><td>邲之战，晋师败绩</td><td>《经》《传》宣十二</td><td>L2 ◆</td></tr>
+</tbody></table></div>
+<p>来源：据《春秋》《左传》文公、宣公年间及《史记·楚世家》。孙叔敖为令尹之年无明文，表中为约计，说见第二章。</p>
+<h2 class="tabhead">表 九鼎记载对照</h2>
+<div class="tw"><table><thead><tr>
+<th>书</th><th>铸者</th><th>鼎数</th><th>迁周</th><th>性质</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>《左传》宣三</td><td>"夏之方有德"时，不指其人</td><td>九牧贡金，未言九鼎之数</td><td>成王定鼎于郏鄏</td><td>L2，外交辞令</td></tr>
+<tr><td>《史记·楚世家》</td><td>承《左传》</td><td>承《左传》</td><td>承《左传》</td><td>L4，同源转述</td></tr>
+<tr><td>《史记·封禅书》</td><td>禹</td><td>九鼎</td><td>—</td><td>L4，汉人追述</td></tr>
+<tr><td>《墨子·耕柱》</td><td>夏后开（启）</td><td>九鼎</td><td>夏→殷→周</td><td>L3，战国传说</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》宣三年、《史记》卷二十八《封禅书》、卷四十《楚世家》、《墨子·耕柱》。异说与按断见 KY-0606-01。表中"九鼎"之数，唯《史记》《墨子》明言；《左传》只言"贡金九牧"，未言鼎数，此一差别最要。</p>
+<figure class="fig">
+<img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjYyMCIgdmlld0JveD0iMCAwIDEwMDAgNjIwIiBmb250LWZhbWlseT0iTWljcm9zb2Z0IFlhSGVpLCBTaW1IZWksIHNhbnMtc2VyaWYiPg0KPHRpdGxlPuWbviAxLTEg5qWa5bqE546L5YyX6L+b6Lev57q/5LiO6Zeu6byO5LmL5ZywPC90aXRsZT4NCjxyZWN0IHdpZHRoPSIxMDAwIiBoZWlnaHQ9IjYyMCIgZmlsbD0iI2ZmZmZmZiIvPg0KPHRleHQgeD0iNDAiIHk9IjQwIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzFhMWExYSI+5Zu+IDEtMSDmpZrluoTnjovljJfov5vot6/nur/kuI7pl67pvI7kuYvlnLA8L3RleHQ+DQo8dGV4dCB4PSI0MCIgeT0iNjQiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IiM2NjY2NjYiPuaNruOAiuW3puS8oOOAi+aWh+WNgeWbm+OAgeaWh+WNgeWFreOAgeWuo+S4ieOAgeWuo+WNgeS6jO+8m+ekuuaEj++8jOS4jeaMieavlOS+izwvdGV4dD4NCiAgPGRlZnM+DQogICAgPG1hcmtlciBpZD0iYSIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI5IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+DQogICAgICA8cGF0aCBkPSJNMCwwIEwxMCw1IEwwLDEwIHoiIGZpbGw9IiMyYzNlNTAiLz4NCiAgICA8L21hcmtlcj4NCiAgICA8bWFya2VyIGlkPSJhZyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI5IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+DQogICAgICA8cGF0aCBkPSJNMCwwIEwxMCw1IEwwLDEwIHoiIGZpbGw9IiM4YThhOGEiLz4NCiAgICA8L21hcmtlcj4NCiAgICA8bWFya2VyIGlkPSJhciIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI5IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNiIgbWFya2VySGVpZ2h0PSI2IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+DQogICAgICA8cGF0aCBkPSJNMCwwIEwxMCw1IEwwLDEwIHoiIGZpbGw9IiNhOTMyMjYiLz4NCiAgICA8L21hcmtlcj4NCiAgPC9kZWZzPg0KPHJlY3QgeD0iNjkwIiB5PSIxMTIiIHdpZHRoPSIyNzAiIGhlaWdodD0iNjYiIGZpbGw9IiNlY2VjZWMiLz4NCjx0ZXh0IHg9IjcwMCIgeT0iMTM2IiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiM1NTU1NTUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiPueOi+eVv++8iOaZi+OAgemDkeS5i+mXtO+8iTwvdGV4dD4NCjx0ZXh0IHg9IjcwMCIgeT0iMTU4IiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiM1NTU1NTUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiPumbkumCkcK35oiQ5ZGoPC90ZXh0Pg0KPHJlY3QgeD0iNDMwIiB5PSIxMjciIHdpZHRoPSIxNDAiIGhlaWdodD0iNDYiIHJ4PSIzIiBmaWxsPSIjZjdmOWZiIiBzdHJva2U9IiMzNDQ5NWUiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHRleHQgeD0iNTAwIiB5PSIxNDgiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYTFhMWEiIGZvbnQtd2VpZ2h0PSJib2xkIj7pm5I8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSIxNjUiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM1NTU1NTUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiPumXrum8juS5i+WcsDwvdGV4dD4NCjxyZWN0IHg9IjQzMCIgeT0iMjEzIiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjQ2IiByeD0iMyIgZmlsbD0iI2Y3ZjlmYiIgc3Ryb2tlPSIjMzQ0OTVlIiBzdHJva2Utd2lkdGg9IjEuMiIvPjx0ZXh0IHg9IjUwMCIgeT0iMjM0IiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWExYTFhIiBmb250LXdlaWdodD0iYm9sZCI+6YORPC90ZXh0Pjx0ZXh0IHg9IjUwMCIgeT0iMjUxIiBmb250LXNpemU9IjExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjNTU1NTU1IiBmb250LXdlaWdodD0ibm9ybWFsIj7liY0gNTk3IOebnzwvdGV4dD4NCjxyZWN0IHg9IjQzMCIgeT0iMjk5IiB3aWR0aD0iMTQwIiBoZWlnaHQ9IjQ2IiByeD0iMyIgZmlsbD0iI2Y3ZjlmYiIgc3Ryb2tlPSIjMzQ0OTVlIiBzdHJva2Utd2lkdGg9IjEuMiIvPjx0ZXh0IHg9IjUwMCIgeT0iMzIwIiBmb250LXNpemU9IjE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjMWExYTFhIiBmb250LXdlaWdodD0iYm9sZCI+55SzPC90ZXh0Pjx0ZXh0IHg9IjUwMCIgeT0iMzM3IiBmb250LXNpemU9IjExIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmaWxsPSIjNTU1NTU1IiBmb250LXdlaWdodD0ibm9ybWFsIj7mpZrkuYvljJfpl6g8L3RleHQ+DQo8cmVjdCB4PSI0MzAiIHk9IjM4MSIgd2lkdGg9IjE0MCIgaGVpZ2h0PSI0NiIgcng9IjMiIGZpbGw9IiNmN2Y5ZmIiIHN0cm9rZT0iIzM0NDk1ZSIgc3Ryb2tlLXdpZHRoPSIxLjIiLz48dGV4dCB4PSI1MDAiIHk9IjQwMiIgZm9udC1zaXplPSIxNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzFhMWExYSIgZm9udC13ZWlnaHQ9ImJvbGQiPuaBrzwvdGV4dD48dGV4dCB4PSI1MDAiIHk9IjQxOSIgZm9udC1zaXplPSIxMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzU1NTU1NSIgZm9udC13ZWlnaHQ9Im5vcm1hbCI+5qWa5LmL5YyX5aKDPC90ZXh0Pg0KPHJlY3QgeD0iNDMwIiB5PSI0NjMiIHdpZHRoPSIxNDAiIGhlaWdodD0iNDYiIHJ4PSIzIiBmaWxsPSIjZjdmOWZiIiBzdHJva2U9IiMzNDQ5NWUiIHN0cm9rZS13aWR0aD0iMS4yIi8+PHRleHQgeD0iNTAwIiB5PSI0ODQiIGZvbnQtc2l6ZT0iMTQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYTFhMWEiIGZvbnQtd2VpZ2h0PSJib2xkIj7pg6I8L3RleHQ+PHRleHQgeD0iNTAwIiB5PSI1MDEiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM1NTU1NTUiIGZvbnQtd2VpZ2h0PSJub3JtYWwiPualmumDvTwvdGV4dD4NCjxwYXRoIGQ9Ik01MDAgNDY0IEw1MDAgNDI3IiBzdHJva2U9IiMyYzNlNTAiIHN0cm9rZS13aWR0aD0iMS42IiBmaWxsPSJub25lIiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+DQo8cGF0aCBkPSJNNTAwIDM4MiBMNTAwIDM0NSIgc3Ryb2tlPSIjMmMzZTUwIiBzdHJva2Utd2lkdGg9IjEuNiIgZmlsbD0ibm9uZSIgbWFya2VyLWVuZD0idXJsKCNhKSIvPg0KPHBhdGggZD0iTTUwMCAzMDAgTDUwMCAyNTkiIHN0cm9rZT0iIzJjM2U1MCIgc3Ryb2tlLXdpZHRoPSIxLjYiIGZpbGw9Im5vbmUiIG1hcmtlci1lbmQ9InVybCgjYSkiLz4NCjxwYXRoIGQ9Ik01MDAgMjE0IEw1MDAgMTczIiBzdHJva2U9IiMyYzNlNTAiIHN0cm9rZS13aWR0aD0iMS42IiBmaWxsPSJub25lIiBtYXJrZXItZW5kPSJ1cmwoI2EpIi8+DQo8cGF0aCBkPSJNNjI3IDI1NCBMNjQ1IDI1NCBMNjM2IDI0MSB6IiBmaWxsPSIjYTkzMjI2Ii8+DQo8dGV4dCB4PSI2NTIiIHk9IjI0NCIgZm9udC1zaXplPSIxMyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMWExYTFhIiBmb250LXdlaWdodD0iYm9sZCI+6YKyPC90ZXh0Pg0KPHRleHQgeD0iNjUyIiB5PSIyNjIiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzU1NTU1NSIgZm9udC13ZWlnaHQ9Im5vcm1hbCI+5YmNIDU5NyDmmYvotKU8L3RleHQ+DQo8cGF0aCBkPSJNMzYzIDQwOCBMMzgxIDQwOCBMMzcyIDM5NSB6IiBmaWxsPSIjYTkzMjI2Ii8+DQo8dGV4dCB4PSIzNDAiIHk9IjQzNiIgZm9udC1zaXplPSIxMyIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMWExYTFhIiBmb250LXdlaWdodD0iYm9sZCI+55qL5rWSPC90ZXh0Pg0KPHRleHQgeD0iMzMwIiB5PSI0NTQiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzU1NTU1NSIgZm9udC13ZWlnaHQ9Im5vcm1hbCI+5YmNIDYwNSDnga3oi6XmlZY8L3RleHQ+DQo8cGF0aCBkPSJNMjkxIDU0NCBMMzA5IDU0NCBMMzAwIDUzMSB6IiBmaWxsPSIjYTkzMjI2Ii8+DQo8dGV4dCB4PSIyMzIiIHk9IjU0OCIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMWExYTFhIiBmb250LXdlaWdodD0ibm9ybWFsIj7lurjvvIjliY0gNjExIOeBre+8iTwvdGV4dD4NCjxwYXRoIGQ9Ik01MDAgNTAwIEw0MDAgNTQwIiBzdHJva2U9IiM4YThhOGEiIHN0cm9rZS13aWR0aD0iMS42IiBmaWxsPSJub25lIiBzdHJva2UtZGFzaGFycmF5PSI3IDUiIG1hcmtlci1lbmQ9InVybCgjYWcpIi8+DQo8ZWxsaXBzZSBjeD0iMTkwIiBjeT0iMjAwIiByeD0iMTEwIiByeT0iNjIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzhhOGE4YSIgc3Ryb2tlLXdpZHRoPSIxLjQiIHN0cm9rZS1kYXNoYXJyYXk9IjcgNSIvPg0KPHRleHQgeD0iMTkwIiB5PSIxOTAiIGZvbnQtc2l6ZT0iMTMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiMxYTFhMWEiIGZvbnQtd2VpZ2h0PSJib2xkIj7pmYbmtZHkuYvmiI48L3RleHQ+DQo8dGV4dCB4PSIxOTAiIHk9IjIxMCIgZm9udC1zaXplPSIxMSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZmlsbD0iIzU1NTU1NSIgZm9udC13ZWlnaHQ9Im5vcm1hbCI+5YmNIDYwNiDmtLvliqjljLo8L3RleHQ+DQo8cGF0aCBkPSJNMzMwIDIwMCBMNDI1IDIwMCIgc3Ryb2tlPSIjOGE4YThhIiBzdHJva2Utd2lkdGg9IjEuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWRhc2hhcnJheT0iNyA1IiBtYXJrZXItZW5kPSJ1cmwoI2FnKSIvPg0KPHRleHQgeD0iMzc4IiB5PSIxODgiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiM3Nzc3NzciIGZvbnQtd2VpZ2h0PSJub3JtYWwiPuinguWFtTwvdGV4dD4NCjxsaW5lIHgxPSI0MCIgeTE9IjUyOCIgeDI9IjY2IiB5Mj0iNTI4IiBzdHJva2U9IiMyYzNlNTAiIHN0cm9rZS13aWR0aD0iMiIvPjx0ZXh0IHg9IjcyIiB5PSI1MzIiIGZvbnQtc2l6ZT0iMTIiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzMzMzMzMyIgZm9udC13ZWlnaHQ9Im5vcm1hbCI+5Lyg5piO6L29PC90ZXh0PjxsaW5lIHgxPSIxMzUiIHkxPSI1MjgiIHgyPSIxNjEiIHkyPSI1MjgiIHN0cm9rZT0iIzhhOGE4YSIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtZGFzaGFycmF5PSI3IDUiLz48dGV4dCB4PSIxNjciIHk9IjUzMiIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMzMzMzMzIiBmb250LXdlaWdodD0ibm9ybWFsIj7mjqjlrpo8L3RleHQ+PHBhdGggZD0iTTIyNSA1MzEgTDIzOSA1MzEgTDIzMiA1MjEgeiIgZmlsbD0iI2E5MzIyNiIvPjx0ZXh0IHg9IjI1MSIgeT0iNTMyIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMzMzMzMzMiIGZvbnQtd2VpZ2h0PSJub3JtYWwiPuaImOS6izwvdGV4dD48Y2lyY2xlIGN4PSIzMTUiIGN5PSI1MjgiIHI9IjciIGZpbGw9IiNmZmZmZmYiIHN0cm9rZT0iIzJjM2U1MCIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48dGV4dCB4PSIzMzQiIHk9IjUzMiIgZm9udC1zaXplPSIxMiIgdGV4dC1hbmNob3I9InN0YXJ0IiBmaWxsPSIjMzMzMzMzIiBmb250LXdlaWdodD0ibm9ybWFsIj7kvJrnm5/vvI/pl67pvI48L3RleHQ+PHJlY3QgeD0iNDIzIiB5PSI1MjEiIHdpZHRoPSIyNiIgaGVpZ2h0PSIxMiIgZmlsbD0iI2VjZWNlYyIvPjx0ZXh0IHg9IjQ1NSIgeT0iNTMyIiBmb250LXNpemU9IjEyIiB0ZXh0LWFuY2hvcj0ic3RhcnQiIGZpbGw9IiMzMzMzMzMiIGZvbnQtd2VpZ2h0PSJub3JtYWwiPueOi+eVvzwvdGV4dD4NCjx0ZXh0IHg9IjQwIiB5PSI1ODgiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzc3Nzc3NyIgZm9udC13ZWlnaHQ9Im5vcm1hbCI+5Zu+6K+077ya6YOi5LmL5LuK5Zyw44CB55qL5rWS5LiO6YKy5LmL5Zyw5pyb55qG5pyJ5byC6K+077yM5Zu+5Lit5Y+W6YCa6KGM6K+05bm25rOo4oCc5b6F6ICD4oCd44CCPC90ZXh0Pjx0ZXh0IHg9IjQwIiB5PSI2MDQiIGZvbnQtc2l6ZT0iMTEiIHRleHQtYW5jaG9yPSJzdGFydCIgZmlsbD0iIzc3Nzc3NyIgZm9udC13ZWlnaHQ9Im5vcm1hbCI+6ZmG5rWR5LmL5oiO5bGF5Zyw6ZqP5pe25Luj56e75Yqo77yM5Zu+5Lit5Y+q56S65YmNIDYwNiDlubTkuIDnur/vvIzpnZ7lm7rlrprnlobln5/jgII8L3RleHQ+DQo8L3N2Zz4NCg==" alt="图 1-1">
+<figcaption><b>图 1-1</b>　楚庄王北进路线与问鼎之地</figcaption>
+<p class="fignote">- 成图：<code>图/图1-1.svg</code>（SVG 初稿）。 - 底图：今湖北荆州—河南南阳—洛阳—郑州一线，比例尺不适用。 - 要素：郢—申—息—雒—郑之线；灭庸（今湖北竹山一带）、皋浒（漳澨附近）、邲（荥阳东北）三点；陆浑之戎活动区示意。 - 图例：实线示传明载之进军方向，虚线示推定；战场以▲、会盟以○、王畿以灰色带。 - 图说：不超过一五〇字。须说明：郢之位置、皋浒与邲之地望皆有异说，图中取通行说并注"待考"；陆浑之戎的居地随时间移动，图中只示前 606 年一线。</p>
+</figure>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0606-01</td><td>九鼎与"问鼎"</td><td>§四、表 1-2</td></tr>
+<tr><td>待立 KY</td><td>"三年不言"的史料性质与年代</td><td>§二</td></tr>
+<tr><td>待立 KY</td><td>皋浒之地望</td><td>§五、图 1-1</td></tr>
+<tr><td>待立 KY</td><td>庄王即位之年与年岁</td><td>§一、§三</td></tr>
+<tr><td>待立 KY</td><td>孙叔敖其人：蔿氏之族抑或"处士"</td><td>§六</td></tr>
+<tr><td>待立 KY</td><td>楚称王之年与"僭王"的礼制容忍</td><td>§七、表 1-3</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以《左传》文十四、文十六、宣三、宣四为骨；《史记·楚世家》与《韩非子·喻老》的"三年不言"故事，只作形象层，不作编年证据。问鼎之辞为传文所独，标△；其"卜世三十、卜年七百"是预言性数字，不作实数。</p>
+<p>二，<strong>数字与单位处理</strong>。"所诛数百、所进数百"不取；"七遇皆北"之"七"为约数，不作七战之实数；"三矢"之说为军中权辞，不作兵器统计。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，庄王即位之年与年岁，传无明文，据《史记》推为前 613 年，而《史记》本身晚出，标◇。其二，皋浒之地望，旧注多谓在漳澨附近，今地不能确指。其三，若敖氏灭后，斗氏之余是否尽绝，材料不足；前 597 年楚之令尹孙叔敖出蔿氏，其与蔿贾之关系亦待考。</p>
+<p>四，<strong>附论的处理</strong>。§六"孙叔敖"分"制度"与"形象"两层，制度取《左传》，形象取《史记·循吏列传》，二者不混；§七"王号"以《史记·楚世家》熊通语为骨，齐桓不责僭王一事据《左传》僖四，为"名实分裂"之实证。表 1-3 只列可考之称王，不列传说。</p>
+<h2>注</h2>
+<p class="note" id="fn-1-1"><span class="nnum">1</span> 《左传》宣公三年。杨伯峻《春秋左传注》（修订本），中华书局 2018。下引《左传》同此本，页码待补。长编见 EV-0606-002。</p>
+<p class="note" id="fn-1-2"><span class="nnum">2</span> 《史记》卷四十《楚世家》："穆王十二年，卒。子庄王侣立。"中华书局 2013 年修订本。庄王名，一说"旅"，异说待考。</p>
+<p class="note" id="fn-1-3"><span class="nnum">3</span> 《左传》文公十四年。长编见 EV-0626-002（穆王立）之前后；前 613 年长编待补。</p>
+<p class="note" id="fn-1-4"><span class="nnum">4</span> 《史记》卷四十《楚世家》。同 <sup class="fn"><a href="#fn-1-2">2</a></sup>。此条与《韩非子·喻老》、《吕氏春秋·重言》同型，属 L3—L4 的追述。</p>
+<p class="note" id="fn-1-5"><span class="nnum">5</span> 《左传》文公十六年。同 <sup class="fn"><a href="#fn-1-1">1</a></sup>。前 611 年长编待补。</p>
+<p class="note" id="fn-1-6"><span class="nnum">6</span> 《史记》卷四十《楚世家》熊渠语："我蛮夷也，不与中国之号谥。"同 <sup class="fn"><a href="#fn-1-2">2</a></sup>。</p>
+<p class="note" id="fn-1-7"><span class="nnum">7</span> 《左传》宣公三年。同 <sup class="fn"><a href="#fn-1-1">1</a></sup>。长编见 EV-0606-003。</p>
+<p class="note" id="fn-1-8"><span class="nnum">8</span> 《左传》宣公四年。同 <sup class="fn"><a href="#fn-1-1">1</a></sup>。长编见 EV-0605-001；异说与史料性质见 KY-0606-01 及本章§五。</p>
+<p class="note" id="fn-1-9"><span class="nnum">9</span> 《左传》宣公十二年"蔿敖为宰，择楚国之令典"。同 <sup class="fn"><a href="#fn-1-1">1</a></sup>。孙叔敖为令尹之年，传无明文，约在前 601 年前后，表 1-1 已标◇。</p>
+<p class="note" id="fn-1-10"><span class="nnum">10</span> 《左传》宣公十二年"楚子为乘广三十乘，分为左右"及"右广初驾"一节。同 <sup class="fn"><a href="#fn-1-1">1</a></sup>。</p>
+<p class="note" id="fn-1-11"><span class="nnum">11</span> 《史记》卷一百一十九《循吏列传》孙叔敖条。中华书局 2013 年修订本。此条为 L4，只作形象层。</p>
+<p class="note" id="fn-1-12"><span class="nnum">12</span> 《史记》卷四十《楚世家》熊通语。同 <sup class="fn"><a href="#fn-1-2">2</a></sup>。请周尊号事，又见《左传》桓六年"楚武王侵随"一节。</p>
+<p class="note" id="fn-1-13"><span class="nnum">13</span> 《左传》僖公四年。同 <sup class="fn"><a href="#fn-1-1">1</a></sup>。</p>
+<p class="note" id="fn-1-14"><span class="nnum">14</span> 《韩非子·喻老》《吕氏春秋·重言》并见"三年不鸣"故事，文字与《史记·楚世家》互有异同；三书皆战国末至汉初之作，不作编年证据。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 补前 613、前 611 两年长编（庄王初立、灭庸），回填注<sup class="fn"><a href="#fn-1-3">3</a></sup>、<sup class="fn"><a href="#fn-1-5">5</a></sup>及表 1-1。</li>
+<li class="">☐ 图 1-1 绘制；须先定郢、皋浒、邲三地之地望表述。</li>
+<li class="">☐ 待立 KY：三年不言的史料性质、皋浒地望、庄王年岁。</li>
+<li class="">☐ 表 1-1"孙叔敖为令尹"为约计（◇），待《楚世家》与《左传》宣十一、十二互校后改定。</li>
+<li class="">☐ 与卷五·第十三章§五"商臣弑君"条交叉核对，避免重复叙事。</li>
+<li class="">☐ §六 孙叔敖"处士"说与"蔿氏"说并列，定稿时择一为主、一为异说。</li>
+<li class="">☐ §七 表 1-3 之吴、越称王年，须核《吴太伯世家》《越王句践世家》原文后改定。</li>
+</ul><div class="pager"><a href="#ch1">← 上一章</a><a href="#ch2">下一章 →</a></div></article><article class="chapter" id="ch2"><h1>第 2 章 邲（bì）之战与晋的挫折：卿族内斗如何败军</h1>
+<h2>导言</h2>
+<p>前 597 年夏六月乙卯，晋荀林父帅师与楚子战于邲，晋师败绩<sup class="fn"><a href="#fn-2-1">1</a></sup>。这是城濮（前 632）之后晋楚最大的一次正面交锋，也是春秋战争史上最奇怪的一次失败：晋之三军并未全军崩溃，上军且"不败"；楚之胜亦未追击至河北，庄王随即祀河而还。胜负既分，而两国之势皆未大改。</p>
+<p>本章问三事。其一，邲之败，是一将违命之失，还是晋之军制——三军各属于卿、元帅不能专命——的必然结果？其二，楚之胜，胜在庄王的战略，还是胜在晋之自败？其三，若胜者不能追、败者不为衰，则邲之战在晋楚争霸的长程中，究竟改变了什么？</p>
+<h2>一 围郑三月：郑的两属与楚的战略</h2>
+<p>前 597 年春，楚子围郑。旬有七日，郑人卜行成，不吉；卜临于大宫、且巷出车，吉。国人大临，守陴（pí）者皆哭。楚子退师，郑人修城；楚复围之，三月，克之，入自皇门，至于逵路<sup class="fn"><a href="#fn-2-2">2</a></sup>。</p>
+<p>郑伯肉袒牵羊以逆，辞曰："孤不天，不能事君，使君怀怒以及敝邑，孤之罪也。敢不唯命是听。"请"俘诸江南以实海滨"，或"翦以赐诸侯，使臣妾之"，皆唯命；又请"惠顾前好，徼福于厉、宣、桓、武，不泯其社稷，使改事君，夷于九县"<sup class="fn"><a href="#fn-2-2">2</a></sup>。左右请勿许，"得国无赦"；楚子曰："其君能下人，必能信用其民矣，庸可几乎？"退三十里而许之平。潘尪入盟，子良出质<sup class="fn"><a href="#fn-2-2">2</a></sup>。</p>
+<p>此一段，有三层意义。<strong>其一，"肉袒牵羊"是降服之礼的完整形态。</strong>袒而牵羊，是以罪人之姿自处；"唯命是听"与"夷于九县"，是把郑从"与国"降为"县"的候选。<strong>其二，楚之许平，是"服而不灭"。</strong>楚若灭郑，则晋、齐、宋、鲁皆惧，合而抗楚；楚若服郑，则郑为楚之东道，楚之兵锋可以常至。<strong>其三，"退三十里"是礼，也是算。</strong>退师而后盟，使郑得以"改事君"自解，楚得其实而不居其名。</p>
+<p>郑之处境，是春秋小国最典型者：前 606 年楚侵郑而郑及晋平（第一章§四），前 597 年春郑降楚，夏晋师救郑而郑已平。郑之叛服，不取决于其好恶，而取决于晋楚之兵至与不至。<strong>楚之围郑三月，不是为了郑，而是为了引晋师渡河</strong>◇：郑降则晋必救，晋救则楚可以逸待劳。</p>
+<h2>二 河上：元帅不能制其属</h2>
+<p>晋师救郑，及河，闻郑既及楚平，荀林父（桓子）欲还，曰："无及于郑而剿民，焉用之？楚归而动，不后。"随武子（士会）曰"善"，因论用师"观衅而动"，并历数楚之德、刑、政、事、典、礼之不易犯<sup class="fn"><a href="#fn-2-3">3</a></sup>。先縠（彘（zhì）子）曰："成师以出，闻敌强而退，非夫也！命为军帅，而卒以非夫，唯群子能，我弗为也。"以中军佐济河<sup class="fn"><a href="#fn-2-3">3</a></sup>。</p>
+<p>这是邲之战的第一幕，也是全章的枢纽。荀林父是元帅，先縠（hú）是副将；副将不听命而先济，元帅不能止。知庄子曰"此师殆哉"；韩献子（韩厥）则谓荀林父："彘子以偏师陷，子罪大矣。子为元帅，师不用命，谁之罪也？失属亡师，为罪已重，不如进也。事之不捷，恶有所分。与其专罪，六人同之，不犹愈乎？"师遂济<sup class="fn"><a href="#fn-2-3">3</a></sup>。</p>
+<p>韩厥此谋，最可见晋之军制的实情。他给元帅算的不是胜负，是责任：若偏师陷而元帅退，则罪在元帅一人；若全军俱进，则败则"六人同之"。<strong>晋之三军，不是一支军队的三个部分，而是六个卿的六支私属的联合</strong>◇。元帅之令，只在六卿愿意合作时有效；一卿决意独进，元帅只有两个选择——要么以军法斩之（他做不到），要么随之而进（他做了后者）。</p>
+<p>晋之军制，其来有自。城濮之前，晋文公作三军，以郤（xì）縠、狐偃等为将佐，而文公亲在军中，故令行禁止（卷五·第十一章）。邲之时，晋景公不在军，六卿各有所图：先縠欲立功，赵括、赵同欲战，栾书持重，士会主退。<strong>君在军与君不在军，是晋之军权的一道分水岭。</strong>城濮之胜与邲之败，其异不在兵之众寡，而在"令"之有无。</p>
+<h2>三 楚之备：二广、"无日不讨"与"先人"</h2>
+<p>晋师既济，次于敖、鄗之间。郑皇戌使如晋师，请战，曰"楚师骤胜而骄，其师老矣，而不设备"<sup class="fn"><a href="#fn-2-3">3</a></sup>。栾书驳之，历数楚之六事：自克庸以来，其君"无日不讨国人而训之"于民生之不易、祸至之无日；在军，"无日不讨军实而申儆之"于胜之不可保；训之以若敖、蚡冒"筚路蓝缕以启山林"；箴之曰"民生在勤，勤则不匮"；其君之戎分为二广，"广有一卒，卒偏之两"，右广初驾，数及日中，左则受之，以缓服之；内官序当其夜，以待不虞<sup class="fn"><a href="#fn-2-3">3</a></sup>。末言"我曲楚直"，"楚不可从"。</p>
+<p>栾书此论，是春秋军制的重要材料，其要有三。</p>
+<p><strong>其一，"二广"是王卒的轮值之制。</strong>楚王亲兵分为左、右二广，每广三十乘（一说十五乘），右广鸡鸣而驾、日中而卸，左广继之、日入而卸；内官分班守夜。此制之效，在于王卒可以昼夜不息，而士卒不至疲敝。前 597 年楚子乘左广以逐赵旃（zhān），即此制之实例<sup class="fn"><a href="#fn-2-4">4</a></sup>。</p>
+<p><strong>其二，"无日不讨"是政训合一的动员。</strong>楚之军政，不是战时的临时征发，而是平日的反复训诫：以"民生之不易"戒骄，以"胜之不可保"戒怠，以先君"筚路蓝缕"戒奢。此与晋之"六卿各恤其族"正相反：楚之训及于国人，晋之恩及于私家。</p>
+<p><strong>其三，"先人"是楚之战术原则。</strong>传载孙叔敖之言："宁我薄人，无人薄我。"又引《军志》"先人有夺人之心"<sup class="fn"><a href="#fn-2-5">5</a></sup>。所谓"先人"，不是先发制人的战略，而是战场上的主动权：宁可我先迫敌，不使敌迫我。邲之战，楚之胜即在此一着。</p>
+<p>栾书之论，出于敌国之口，未必尽实；然其言楚之制，与《左传》他处所记楚之县制、王卒相合，故可取为旁证，而不可以其"不可谓骄""不可谓无备"之辞径作楚人自述。</p>
+<h2>四 邲：从致师到争舟</h2>
+<p>战前的外交，已近于儿戏。楚使求成于晋，晋人许之，"盟有日矣"；楚又使致师——许伯御、乐伯射、摄叔为右，三人各行其所闻之"致师"之礼而还<sup class="fn"><a href="#fn-2-5">5</a></sup>。晋之魏锜（厨武子）求公族未得，赵旃求卿未得，皆怒而欲败晋师：魏锜请使，往而请战；赵旃请使，夜至楚军，"席于军门之外，使其徒入之"<sup class="fn"><a href="#fn-2-5">5</a></sup>。</p>
+<p>赵旃之夜入，是邲战的导火线。楚王乘左广逐赵旃，赵旃弃车走林，屈荡搏之，得其甲裳。潘党望见晋师之尘，驰告"晋师至矣"；楚人恐王深入晋军，遂出陈。孙叔敖曰："进之！宁我薄人，无人薄我。"楚师疾进，"车驰卒奔，乘晋军"<sup class="fn"><a href="#fn-2-5">5</a></sup>。</p>
+<p>晋师此时，正在"盟有日矣"的松懈之中。荀林父不知所为，鼓于军中曰："先济者有赏！"中军、下军争舟，舟中之指可掬<sup class="fn"><a href="#fn-2-5">5</a></sup>。上军则未动：士会设七覆于敖前，闻楚师至，曰"楚师方壮，若萃于我，吾师必尽，不如收而去之。分谤生民，不亦可乎"，殿其卒而退，故上军不败<sup class="fn"><a href="#fn-2-5">5</a></sup>。</p>
+<p>此战之实况，可以三点括之。<strong>其一，晋之败在中军、下军，不在全军。</strong>"舟中之指可掬"是溃兵争渡之状，而上军完整而退（KY-0597-02）。<strong>其二，晋之败在"无备"，不在"无勇"。</strong>楚之进，出于仓卒间的决断；晋之溃，出于"盟有日"的松懈与元帅的失据。<strong>其三，楚之胜在"先人"，不在"众寡"。</strong>传不言楚兵多于晋，只言"疾进"与"乘"；以少击众而胜，正在主动权。</p>
+<p>乱军之中，尚有一幕可见晋之政：楚熊负羁囚知罃，其父知庄子（荀首）以其族反之，下军之士多从之；每射，抽矢纳于厨子之房，不肯苟射，曰"不以人子，吾子其可得乎"；遂射连尹襄老，获其尸，射公子谷臣，囚之，"以二者还"<sup class="fn"><a href="#fn-2-5">5</a></sup>。<strong>在败军之中，晋之大夫以私族救其子，而"下军之士多从之"</strong>——此即晋之军制的另一面：军即族，族即军。</p>
+<h2>五 附论：致师之礼——战阵中的"仪"</h2>
+<p>邲之战的前哨，有一场不足百字的"致师"，最见春秋战争的性质。</p>
+<p>楚之许伯御、乐伯为右，摄叔为右，三人单车赴晋师挑战。临行，三人各举"致师"之礼：许伯曰"吾闻致师者，御靡旌摩垒而还"——御者要斜挥旌旗掠过敌垒而后返；乐伯曰"吾闻致师者，左射以菆，代御执辔，御下两马，掉鞅而还"——车左要射敌以利矢，代御执辔，让御者下车整理马鞅；摄叔曰"吾闻致师者，右入垒，折馘，执俘而还"——车右要冲入敌垒，割取死者左耳、生俘一人而还。"皆行其所闻而复"<sup class="fn"><a href="#fn-2-8">8</a></sup>。</p>
+<p>这一段所以值得细读，在于它把"战"与"礼"编在同一套动作里：<strong>致师不是偷袭，而是一场按礼表演的挑衅</strong>◇。三人各做一件"礼"所规定的事，做完即还；晋人逐之，乐伯"左射以菆"，一箭毙马，一箭却敌，"晋人惧而退"。晋之鲍癸止其军，曰"其左善射，其右有辞，君子也"<sup class="fn"><a href="#fn-2-9">9</a></sup>——放走的理由，不是追不上，而是对方合礼。</p>
+<p><strong>春秋的战场，有一套双方都认的"仪"</strong>◇：挑战有挑战的规矩，追杀有追杀的分寸。此仪在邲之后犹存（鞌之战、鄢陵之战皆见），至战国而尽废。<strong>"礼崩"不是某一日之事，而是这套"仪"一层一层被剥掉的过程</strong>◇。读邲之战，若只读"晋败楚胜"，便读不出它的时代。</p>
+<h2>六 止戈为武：战后的自我节制</h2>
+<p>邲战之后，潘党请筑武军、收晋尸以为京观，曰"臣闻克敌必示子孙，以无忘武功"。楚子曰："非尔所知也。夫文，止戈为武。"<sup class="fn"><a href="#fn-2-6">6</a></sup> 以下历举《颂》《武》之诗，言武有七德——禁暴、戢兵、保大、定功、安民、和众、丰财——而"我无一焉"；又言"今我使二国暴骨，暴矣；观兵以威诸侯，兵不戢矣"，"所违民欲犹多，民何安焉"；末言"古者明王伐不敬，取其鲸鲵而封之，以为大戮，于是乎有京观，以惩淫慝（tè）。今罪无所，而民皆尽忠以死君命，又可以为京观乎？"乃祀于河，作先君宫，告成事而还<sup class="fn"><a href="#fn-2-6">6</a></sup>。</p>
+<p>此论之要，不在"止戈"二字的字义，而在它所建立的战争伦理。<strong>其一，胜而不示。</strong>京观是"示子孙以无忘武功"，庄王不取，是拒绝把胜利转化为世代的骄傲。<strong>其二，胜而认罪。</strong>"我使二国暴骨"，是把战争的代价归之于己，而不是归之于敌。<strong>其三，胜而有限。</strong>"犹有晋在，焉得定功"——庄王明知晋不可灭，故不以"定功"自居。</p>
+<p>此三者，与第一章的"问鼎"合观，可见楚庄王的两面：问鼎是试探周之底线，止戈是表明楚不取周而代之。<strong>楚要的是"与中国对等"，不是"取代中国"</strong>◇。此一自我定位，是楚之霸业能得诸侯一时之从、而不能得天下之久的原因，也是春秋"霸"与"王"之间那道始终未被跨越的界线。</p>
+<p>晋之反应，则相反。晋师归，荀林父请死，晋侯欲许之；士贞子谏曰："林父之事君也，进思尽忠，退思补过，社稷之卫也，若之何杀之？夫其败也，如日月之食焉，何损于明？"晋侯使复其位<sup class="fn"><a href="#fn-2-7">7</a></sup>。<strong>晋不杀败将，楚则一败而杀令尹</strong>（卷五·第十三章§三）。两国之政，于此又见一斑：晋以"分谤"存大臣，楚以"王命"制大臣；晋之败在分，而其存亦在分；楚之胜在专，而其危亦在专。</p>
+<h2>七 邲后三年：晋的复起与"两强"之局</h2>
+<p>邲之败，是战役之败，不是霸权之失。晋之复起，有三个证据。</p>
+<p><strong>其一，问责轻而军心不散。</strong>败归，荀林父请死，晋侯欲许，士贞子以"日月之食"谏而止（§六）；先縠之罪，直到前 596 年才以"讨邲之败与清之师"清算，尽灭其族<sup class="fn"><a href="#fn-2-10">10</a></sup>。<strong>败将不即诛，是晋之"分谤"政治的延续</strong>◇：责任摊在六卿，故六卿犹能合。</p>
+<p><strong>其二，盟主资格未失。</strong>前 597 年冬，晋即与宋、卫、曹、邾盟于清丘，以"讨贰"为名收拾东方<sup class="fn"><a href="#fn-2-10">10</a></sup>；此后数年，鲁、卫仍赴晋之盟、听晋之令。<strong>小国从晋，不是信其强，是别无第二选择</strong>◇——楚远而晋近，从楚则晋兵立至。</p>
+<p><strong>其三，楚的收缩给了晋时间。</strong>前 591 年庄王卒，楚共王年少，令尹子重、子反争政；楚之兵锋由"北进"转为"守成"。晋遂得以专力于东方，前 589 年鞌之战败齐，即此空隙中的一击（第三章）。</p>
+<p>然晋之复起，不能复城濮之旧。<strong>邲之后，晋楚由"一霸"变为"两强"</strong>◇：晋不能灭楚，楚亦不能服晋；郑、宋、鲁、卫诸国在两强之间反复，弭兵之议由此而起（第四、五章）。邲之战真正改变的，不是谁强谁弱，而是"霸"从此只能是"共霸"。</p>
+<h2>八 结论</h2>
+<p>回到本章的三问。</p>
+<p>其一，邲之败，根在军制。先縠之违命是触发，不是原因；韩厥"六人同之"之谋，说明晋之军权本不统一。元帅既不能斩一卿，则只能随之而进；六卿既各有所图，则战前已无胜算。城濮之胜与邲之败，其异在君之在军与否，而不在兵之强弱。</p>
+<p>其二，楚之胜，胜在"先人"与"有备"，而晋之自败亦半之。楚之围郑三月，本为引晋；晋之济河，本为"分谤"。楚以逸待劳，晋以疑致败。若谓庄王有一举灭晋之谋，则传无其事；楚之所求，仍是服郑而止。</p>
+<p>其三，邲之战所改变的，不是晋楚之力，而是两国之"政"的可见度。晋之卿族政治，自此暴露于天下；楚之王权政治，亦自此见其效率与危险。此后晋楚之争，转入拉锯与弭（mǐ）兵（第四、五章），而晋之六卿、楚之县制，皆在邲之后加速演变（第七、十章）。</p>
+<h2>表 2-1 邲之战晋军序列</h2>
+<div class="tw"><table><thead><tr>
+<th>军</th><th>将</th><th>佐</th><th>大夫</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>中军</td><td>荀林父（桓子）</td><td>先縠（彘子）</td><td>赵括、赵婴齐</td><td>《传》宣十二</td></tr>
+<tr><td>上军</td><td>士会（随武子）</td><td>郤克（献子）</td><td>巩朔、韩穿</td><td>同上</td></tr>
+<tr><td>下军</td><td>赵朔（庄子）</td><td>栾书（武子）</td><td>荀首（知庄子）、赵同</td><td>同上</td></tr>
+<tr><td>司马</td><td>韩厥（献子）</td><td>—</td><td>—</td><td>同上</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》宣公十二年。按：三军将佐即六卿，军职与政职合一；"大夫"为军中之佐贰，亦皆卿族之子弟。此表见晋之"军即族"之制，与楚之"王卒—县兵—世族私属"三合结构（卷五·第十三章§四）相对。</p>
+<h2>表 2-2 邲之战前后晋楚郑关系</h2>
+<div class="tw"><table><thead><tr>
+<th>年</th><th>事</th><th>结果</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>前 606</td><td>楚侵郑，晋伐郑，郑及晋平</td><td>郑两属</td><td>《经》《传》宣三</td></tr>
+<tr><td>前 597 春</td><td>楚围郑三月，郑降</td><td>潘尪入盟，子良出质</td><td>《传》宣十二</td></tr>
+<tr><td>前 597 夏</td><td>晋救郑，战于邲</td><td>晋师败绩</td><td>《经》《传》宣十二</td></tr>
+<tr><td>前 597 冬</td><td>晋、宋、卫、曹盟于清丘</td><td>晋复收诸侯</td><td>《经》宣十二</td></tr>
+<tr><td>前 596</td><td>晋杀先縠，尽灭其族</td><td>邲败之责始有所归</td><td>《传》宣十三</td></tr>
+<tr><td>前 595—前 594</td><td>楚围宋，宋及楚平</td><td>楚之霸业至宋而极</td><td>《传》宣十四、十五</td></tr>
+</tbody></table></div>
+<p>来源：据《春秋》《左传》宣公年间。按：前 596 年先縠之死，传明言"讨邲之败与清之师"，是邲败的责任在两年之后才被清算；此与楚之"战败即杀令尹"（前 632 子玉）不同，见两国问责机制之异。</p>
+<h2>图 2-1 邲之战战场</h2>
+<ul class="items"><li>成图：<code>图/图2-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：今河南荥阳—郑州—原阳一线，比例尺不适用。</li><li>要素：敖、鄗二山；邲水；黄河渡口；楚师自郔北进之路；晋师自河上东进之路；上军"七覆于敖前"之位置示意。</li><li>图例：实线示传明载之行军，虚线示推定；战场以▲、渡口以▽、伏兵以×。</li><li>图说：不超过一五〇字。须说明：邲之地望有荥阳东北、原阳一带诸说，图中取荥阳说并注"待考"；敖、鄗二山之今地亦未定。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0597-01</td><td>邲之败因：违命、军制，抑或敌强</td><td>§二、§七</td></tr>
+<tr><td>KY-0597-02</td><td>"舟中之指可掬"与晋师伤亡</td><td>§四、表 2-1</td></tr>
+<tr><td>待立 KY</td><td>楚"二广"之制与兵车数</td><td>§三</td></tr>
+<tr><td>待立 KY</td><td>邲之地望</td><td>§四、图 2-1</td></tr>
+<tr><td>待立 KY</td><td>"致师"礼的仪式程序与文献性质</td><td>§五</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以《左传》宣十二为骨，宣十三、十四为余波；《史记·晋世家》《楚世家》皆承《左传》，只作对照，不增一证。楚之"二广"制，传文简略，本章只据栾书之言与"王乘左广"一事立说，不推其全制。</p>
+<p>二，<strong>数字与单位处理</strong>。"三月"、"旬有七日"、"三十里"皆从传文，不作精确日程；"舟中之指可掬"是形容，不作伤亡统计（KY-0597-02）；楚兵之数，传无明文，本章不言"众寡"。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，邲之确切地望，旧注有荥阳、原阳诸说，不能定。其二，楚"二广"每广之乘数，传有"三十乘"与"十五乘"异说，待考。其三，先縠"尽灭其族"之后，先氏是否绝祀，材料不足。</p>
+<h2>注</h2>
+<p class="note" id="fn-2-1"><span class="nnum">1</span> 《春秋》宣公十二年："夏六月乙卯，晋荀林父帅师及楚子战于邲，晋师败绩。"杨伯峻《春秋左传注》附经，中华书局 2018。长编见 EV-0597-003。</p>
+<p class="note" id="fn-2-2"><span class="nnum">2</span> 《左传》宣公十二年。同 <sup class="fn"><a href="#fn-2-1">1</a></sup>。长编见 EV-0597-001。</p>
+<p class="note" id="fn-2-3"><span class="nnum">3</span> 《左传》宣公十二年。同 <sup class="fn"><a href="#fn-2-1">1</a></sup>。长编见 EV-0597-002。</p>
+<p class="note" id="fn-2-4"><span class="nnum">4</span> 《左传》宣公十二年："王乘左广以逐赵旃。"同 <sup class="fn"><a href="#fn-2-1">1</a></sup>。</p>
+<p class="note" id="fn-2-5"><span class="nnum">5</span> 《左传》宣公十二年。同 <sup class="fn"><a href="#fn-2-1">1</a></sup>。长编见 EV-0597-003。</p>
+<p class="note" id="fn-2-6"><span class="nnum">6</span> 《左传》宣公十二年。同 <sup class="fn"><a href="#fn-2-1">1</a></sup>。长编见 EV-0597-004。</p>
+<p class="note" id="fn-2-7"><span class="nnum">7</span> 《左传》宣公十二年。同 <sup class="fn"><a href="#fn-2-1">1</a></sup>。士贞子谏语见本年传末。</p>
+<p class="note" id="fn-2-8"><span class="nnum">8</span> 《左传》宣公十二年："许伯御乐伯，摄叔为右，以致晋师……皆行其所闻而复。"同 <sup class="fn"><a href="#fn-2-1">1</a></sup>。</p>
+<p class="note" id="fn-2-9"><span class="nnum">9</span> 《左传》宣公十二年："鲍癸止之曰：'其左善射，其右有辞，君子也。'既免。"同 <sup class="fn"><a href="#fn-2-1">1</a></sup>。</p>
+<p class="note" id="fn-2-10"><span class="nnum">10</span> 《左传》宣公十二年（清丘之盟）、宣公十三年（杀先縠）、宣公十四至十五年（楚围宋）。同 <sup class="fn"><a href="#fn-2-1">1</a></sup>。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 2-1 绘制；须先定邲、敖、鄗三地之地望表述。</li>
+<li class="">☐ 待立 KY：楚"二广"制、邲之地望。</li>
+<li class="">☐ 表 2-2"前 595—前 594 楚围宋"须补长编，回填表末。</li>
+<li class="">☐ 与卷五·第十三章§三"子玉之死"交叉核对，本章§六已引其结论，不再重复论证。</li>
+<li class="">☐ 与第十章"楚的县制"分工：本章只言王卒与二广，县制归第十章。</li>
+</ul><div class="pager"><a href="#ch1">← 上一章</a><a href="#ch3">下一章 →</a></div></article><article class="chapter" id="ch3"><h1>第 3 章 鞌（ān）之战与齐的复位</h1>
+<h2>导言</h2>
+<p>前 589 年夏，晋郤（xì）克以八百乘之师败齐于鞌，齐顷公几为晋俘。此战距邲（bì）之败仅八年，晋之军势由"舟中之指可掬"一变而为"齐师败绩"，其故何在？齐自桓公之霸，历孝、昭、懿、惠、顷五世，至顷公而欲与晋争东方之伯；鞌之一战，齐由"争"而降为"从"。本章问三事：齐之复起，何以止于"争"而不能"霸"？鞌之胜，晋胜在力，还是胜在齐之骄？战后"归汶阳之田"而不灭齐，是晋之宽，还是晋之不能？</p>
+<h2>一 齐的复起：从桓公之霸到"与晋争"</h2>
+<p>齐桓公之霸，在卷五已详（卷五·第十四章）。桓公卒（前 643）后，齐之五公子争立，霸业遂衰；宋襄公欲继之而败于泓（前 638），晋文公起而代之（前 632）。此后齐之地位，是"次等大国"：国力不弱于鲁、卫，然不能独立与晋楚争；其外交，常在两强之间择一而从。</p>
+<p>至齐顷公（无野，前 598—前 582 在位），齐始有"复起"之志。其所以能复起者，有三：其一，齐之地大民众，临淄之富，甲于东方；其二，晋自邲败后，东方诸侯多贰，齐乘其隙；其三，顷公之世，齐之卿族（国、高、鲍、晏）尚能合作，内政未至分裂。</p>
+<p>然齐之"复起"，止于与晋"争"，而不能"霸"，其故亦有三。<strong>其一，齐之地缘，西有晋、南有楚、西南有鲁卫，四战之地，无暇经营远略。其二，齐之军制，未如晋之三军六卿之整，亦未如楚之王卒县兵之专；其战时之众，仍以"国人"为主。其三，齐之君权，自桓公后即受制于卿族</strong>◇：顷公虽能一战，而不能久持，故一败即屈。</p>
+<h2>二 齐伐鲁卫：龙之战与新筑之败</h2>
+<p>前 589 年春，齐侯伐鲁北鄙，围龙。顷公之嬖（bì）人卢蒲就魁门焉，龙人囚之；齐侯请"勿杀，吾与而盟，无入而封"，龙人弗听，杀而膊诸城上。齐侯亲鼓，士陵城，三日，取龙；遂南侵，及巢丘<sup class="fn"><a href="#fn-3-1">1</a></sup>。</p>
+<p>卫孙良夫（桓子）救鲁，与齐师遇于新筑，卫师败；新筑人仲叔于奚救孙良夫，孙良夫以免<sup class="fn"><a href="#fn-3-1">1</a></sup>。鲁、卫既败，皆如晋乞师：臧宣叔（臧孙许）如晋，孙良夫如晋，皆主郤献子（郤克）<sup class="fn"><a href="#fn-3-1">1</a></sup>。</p>
+<p>此二役，见齐之兵锋之锐，亦见鲁卫之不能独抗齐。<strong>鲁卫之所以乞师于晋，不只是求援，更是承认晋之伯权</strong>◇。晋若不出，则东方诸侯散；晋若出，则齐必屈。晋之处境，与邲前之救郑同：救与不救，皆有两难。所不同者，邲前晋之六卿离心，而此时郤克方以私怨蓄怒，反成"同欲"。</p>
+<h2>三 郤克的"跛"与"妇人笑之"</h2>
+<p>鞌之战的远因，是一桩私怨。前 592 年，晋侯使郤克征会于齐；齐顷公帷妇人使观之。郤子登阶，妇人笑于房——郤克跛，故笑。献子怒，出而誓曰："所不此报，无能涉河！"<sup class="fn"><a href="#fn-3-2">2</a></sup></p>
+<p>此笑之妇人，传未明言，而战后国佐之辞曰"萧同叔子非他，寡君之母也"<sup class="fn"><a href="#fn-3-3">3</a></sup>，则笑者即顷公之母萧同叔子。以国君之母帷而观客、笑其跛，是无礼之至；齐之轻晋使，即轻晋国。郤克之誓，是私怨；然其后来之得偿，却借了晋之国力。</p>
+<p>前 591 年，晋会诸侯于断道，讨贰；齐侯使高固、晏弱、蔡朝、南郭偃会，高固逃归，晋人执晏弱等于野王、原、温<sup class="fn"><a href="#fn-3-2">2</a></sup>。前 590 年，晋侯、卫大子臧伐齐，至于阳谷；齐侯会晋侯，盟于缯，以公子强为质，晋师还<sup class="fn"><a href="#fn-3-2">2</a></sup>。<strong>齐之一再受屈，而不肯服者，是尚未一战</strong>；晋之一再示威，而不即伐者，是尚未有名。前 589 年齐之伐鲁，给了晋以名；郤克之怒，给了晋以力。</p>
+<h2>四 晋之出兵：七百乘与"三周华不注"</h2>
+<p>晋之出兵，有一细节可见其军制之实。郤克请八百乘，曰："此城濮之赋也。有先君之明与先大夫之肃，故捷。克于先大夫，无能为役，请八百乘。"许之<sup class="fn"><a href="#fn-3-4">4</a></sup>。城濮之赋七百乘，鞌增为八百乘。<strong>增百乘，不是增兵，是增"名"</strong>：郤克以"先大夫"自比，而以八百乘自任，是把城濮之胜的象征加于己身。</p>
+<p>晋之三军，传明载者：郤克将中军，士燮佐上军，栾书将下军，韩厥为司马<sup class="fn"><a href="#fn-3-4">4</a></sup>。上军将何人，传未明；此亦可见《左传》记军制，重在"将中军者"，余则从略。</p>
+<p>战于鞌（今山东济南附近）。齐侯曰："余姑翦灭此而朝食！"不介马而驰之<sup class="fn"><a href="#fn-3-5">5</a></sup>。此一语，是齐之骄，也是齐之败因：不待马披甲而冲敌，是轻敌；"灭此朝食"，是不留余地。</p>
+<p>战之实况，传写得极细：郤克伤于矢，流血及屦，鼓音未绝，曰"余病矣"；张侯（解张）曰"自始合，而矢贯余手及肘，余折以御，左轮朱殷，岂敢言病？吾子忍之"；郑丘缓曰"自始合，苟有险，余必下推车，子岂识之？然子病矣"；张侯曰"师之耳目，在吾旗鼓，进退从之。此车一人殿之，可以集事"，于是左并辔、右援枹而鼓，马逸不能止，师从之，齐师败绩<sup class="fn"><a href="#fn-3-5">5</a></sup>。</p>
+<p><strong>此一节，是《左传》战争叙事的极致</strong>◇：不写阵法，不写兵力，只写一辆车上的三个人——一个伤而鼓不止的元帅，一个手贯矢而御不止的御者，一个下推车而不知的右。<strong>晋之所以胜，不在八百乘，而在这辆不肯停的车。</strong>齐之所以败，不在兵少，而在"不介马"的一驰。</p>
+<p>齐侯之免，亦在此一乱：逢丑父与公易位，韩厥执絷前，丑父使公下取水，公如华泉取饮而免；韩厥执逢丑父以归<sup class="fn"><a href="#fn-3-6">6</a></sup>。<strong>"三周华不注"</strong>，是齐侯绕华不注山三圈而不得脱；一国之君，至绕山三周，则齐之军已不成军。</p>
+<h2>五 附论：战阵中的"人"——骄、伤、代</h2>
+<p>鞌之战的叙述重心，不在"晋胜齐败"，而在三个人。</p>
+<p>其一，<strong>齐侯之骄</strong>。战前，齐侯曰："余姑翦灭此而朝食。"不待介马而驰之<sup class="fn"><a href="#fn-3-10">10</a></sup>。一句"朝食"，把一场关乎国运的会战当成早饭前的顺手事——骄的结果是齐师"败绩"，齐侯"三周华不注"而遁。</p>
+<p>其二，<strong>郤克之伤</strong>。郤克中矢，流血及屦，鼓音未绝，曰"余病矣"。其御张侯曰："自始合，而矢贯余手及肘，余折以御，左轮朱殷，岂敢言病？"郑丘缓曰："自始合，苟有险，余必下推车。"张侯更引军法："师之耳目，在吾旗鼓，进退从之。此车一人殿之，可以集事。"于是"左并辔，右援枹而鼓，马逸不能止，师从之"<sup class="fn"><a href="#fn-3-11">11</a></sup>——<strong>一车三人，各守其职，师因之而进</strong>◇。春秋车战之"人"，先是一套岗位伦理，然后才是勇力。</p>
+<p>其三，<strong>逢丑父之代</strong>。齐侯将及华泉，骖絓于木而止；逢丑父与公易位，使公下如华泉取饮，郑周父御佐车、宛茷为右，载齐侯以免。韩厥献丑父，郤子将戮之，丑父呼曰："自今无有代其君任患者，有一于此，将为戮乎？"郤子曰："人不难以死免其君，我戮之不祥。赦之，以劝事君者。"乃免之。齐侯既免，"求丑父，三入三出"；入于狄卒，"狄卒皆抽戈楯冒之"<sup class="fn"><a href="#fn-3-12">12</a></sup>——<strong>敌我两军，同敬一"代君"之人</strong>◇。</p>
+<p>三事并观，可见《左传》记战之法：胜负在"数"与"势"，品格在"人"。<strong>春秋的战争叙事，从来不以歼敌数为褒贬，而以"合礼与否"为月旦</strong>◇。此义在邲（致师）、在鞌（易位）、在鄢陵（致师、好整以暇）三见之，是读春秋战记的一把钥匙。</p>
+<h2>六 国佐致赂与爰娄之盟</h2>
+<p>齐既败，齐侯使国佐（宾媚人）致赂：纪甗、玉磬与土地，"不可，则听客之所为"<sup class="fn"><a href="#fn-3-7">7</a></sup>。晋人不可，曰："必以萧同叔子为质，而使齐之封内尽东其亩。"国佐对曰：</p>
+<blockquote>萧同叔子非他，寡君之母也。若以匹敌，则亦晋君之母也。吾子布大命于诸侯，而曰必质其母以为信，其若王命何？且是以不孝令也……今吾子求合诸侯，以逞无疆之欲……请收合余烬，背城借一。<sup class="fn"><a href="#fn-3-7">7</a></sup></blockquote>
+<p>晋人许之。盟于爰娄，使齐归鲁之汶阳田<sup class="fn"><a href="#fn-3-7">7</a></sup>。</p>
+<p>此一交涉，是春秋"战胜而盟"的典型。<strong>其一，胜者所求，非灭国，而是"质其母"与"东其亩"。</strong>质其母，是辱其君；东其亩，是改其田制以利晋之车行（一说使田垄东向，便于晋军东下）。<strong>其二，败者所守，不是土地，而是"王命"与"孝"。</strong>国佐以"王命"抗晋，以"不孝"责晋，是以礼制为兵。<strong>其三，晋之许，是算而非仁。</strong>齐既肯"背城借一"，则晋若逼之，胜负未可知；汶阳之田已得，质其母则失诸侯之心。</p>
+<p><strong>"背城借一"四字，是春秋弱国存亡之际的最后一着</strong>◇：不是"求和"，而是"以战求和"。齐以此得存，郑以此得存（前 597 年郑伯肉袒牵羊亦是此意，但郑无"背城"之力，故只能屈）。强弱之势，于此可见。</p>
+<h2>七 战后：晋之伯与齐之从</h2>
+<p>爰娄之盟后，齐归汶阳之田于鲁；鲁于是有"取汶阳田"之举<sup class="fn"><a href="#fn-3-8">8</a></sup>。冬，楚令尹子重伐鲁、卫，鲁以赂免，十一月诸侯盟于蜀——楚之兵锋，已至东方，而晋不能救<sup class="fn"><a href="#fn-3-9">9</a></sup>。<strong>鞌之胜，使晋复伯于东方；蜀之盟，见楚之伯权犹在南方。</strong>两强并立之局，至此完全成立。</p>
+<p>前 588 年，齐侯朝于晋，将授玉，郤克趋进曰："此行也，君为妇人之笑辱也，寡君未之敢任。"<sup class="fn"><a href="#fn-3-9">9</a></sup> 此语极刻：晋侯不居"为妇人笑"之名，而其实正为妇人笑而来。<strong>郤克之怨，至此而偿；齐顷公之辱，亦至此而极。</strong>然齐之朝晋，是"从"，不是"服"；齐之内政，自顷公后渐移于卿族，晏婴之谏、陈氏之僭，皆在赛后（卷六·第八章、卷九）。</p>
+<h2>八 兵车数字的可信度</h2>
+<p>本章有一串数字：城濮"七百乘"、鞌"八百乘"、郤克"请八百乘"而"许之"<sup class="fn"><a href="#fn-3-4">4</a></sup>。这些数字可信到什么程度？</p>
+<p>先看它们的性质。春秋兵车之数，多与"赋"相连：一国之赋出若干乘，乘有定员、定甲。数字既是兵额，也是"名分"——城濮七百乘是文公之赋，郤克请八百，是"加于先大夫"之上的自我期许（§四）。<strong>"八百乘"首先是政治数字，其次才是军事数字</strong>◇。</p>
+<p>再看后世的用法。《孙子》"驰车千乘"、战国动辄"车千乘"，是另一套量级；若以战国之数回推春秋，则邲、鞌之战皆成"小战"，与传文所写的举国动员不符。<strong>春秋的"乘"与战国的"乘"，不是同一个单位</strong>◇。</p>
+<p>最后看考古。战国车马坑（如辉县、长治）所见的车制，与《考工记》大致相合，可证"一乘一车四马"之制；然车战的实际编组（徒兵与甲士之比），《司马法》与《周礼》已不一致，春秋更无确证。<strong>故兵车数字只可作"量级"参考，不可作兵力复原</strong>◇。</p>
+<p>本章所引"七百乘""八百乘"，取其"动员规模之量级"与"名分之加"二义，不取其精确。</p>
+<h2>九 结论</h2>
+<p>回本章三问。</p>
+<p>其一，齐之复起，止于"争"而不能"霸"，根在地缘与军制。齐之富足以养兵，而不能久持；齐之君权足以一战，而不能制卿。顷公之"翦灭此而朝食"，是齐之志的极点，也是齐之力的极限。</p>
+<p>其二，鞌之胜，晋胜在"车"，齐败在"骄"。八百乘是名，三人之车是实；"不介马"是骄，"灭此朝食"是骄。晋之胜，非制度之胜，而是意志之胜；故其胜可一而不可再——邲之败与鞌之胜，同出晋之军制，而胜负异者，将之同欲与不同欲而已。</p>
+<p>其三，归汶阳而不灭齐，是晋之"能"而非"不能"。晋若灭齐，则楚、秦、狄皆惧而合；晋若存齐而取其田，则齐为从、鲁为德、诸侯知晋之可依。<strong>春秋之"霸"，其极致不是灭国，而是"存亡继绝"而诸侯从之</strong>◇。鞌之战所确立的，正是这一"霸"的形态；而其崩坏，则在弭（mǐ）兵之后（第四章、第五章）。</p>
+<h2>表 3-1 鞌之战晋军序列</h2>
+<div class="tw"><table><thead><tr>
+<th>职</th><th>人</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>中军将</td><td>郤克（献子）</td><td>《传》成二</td></tr>
+<tr><td>上军佐</td><td>士燮（文子）</td><td>同上</td></tr>
+<tr><td>下军将</td><td>栾书（武子）</td><td>同上</td></tr>
+<tr><td>司马</td><td>韩厥（献子）</td><td>同上</td></tr>
+<tr><td>上军将</td><td>传未明</td><td>—</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》成公二年。按：传只明四人，上军将阙如；此与邲之役"六卿俱载"不同，见《左传》记军制之详略随事而变，不可据以推晋之卿位（KY-0589-01）。</p>
+<h2>表 3-2 鞌之战前后齐晋关系</h2>
+<div class="tw"><table><thead><tr>
+<th>年</th><th>事</th><th>结果</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>前 592</td><td>郤克使齐，妇人笑之</td><td>郤克誓报</td><td>《传》宣十七</td></tr>
+<tr><td>前 591</td><td>断道之会，执齐使</td><td>齐晋交恶</td><td>《传》宣十七</td></tr>
+<tr><td>前 590</td><td>晋卫伐齐，盟于缯</td><td>齐以公子强为质</td><td>《传》宣十八</td></tr>
+<tr><td>前 589 春</td><td>齐伐鲁，取龙；败卫于新筑</td><td>鲁卫乞师于晋</td><td>《传》成二</td></tr>
+<tr><td>前 589 夏</td><td>战于鞌</td><td>齐师败绩</td><td>《传》成二</td></tr>
+<tr><td>前 589 秋</td><td>爰娄之盟</td><td>齐归汶阳田于鲁</td><td>《传》成二</td></tr>
+<tr><td>前 589 冬</td><td>楚侵鲁卫，盟于蜀</td><td>楚伯犹在</td><td>《传》成二</td></tr>
+<tr><td>前 588</td><td>齐侯朝晋</td><td>齐为晋从</td><td>《传》成三</td></tr>
+</tbody></table></div>
+<p>来源：据《春秋》《左传》宣十七至成三。按：前 589 年一年之内，齐败于晋、鲁得田、楚盟诸侯，三事并见，是春秋"两强并立"之局的缩影。</p>
+<h2>图 3-1 鞌之战战场</h2>
+<ul class="items"><li>成图：<code>图/图3-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：今山东济南一带，比例尺不适用。</li><li>要素：鞌、华不注山、华泉、龙、新筑、阳谷、汶阳田之示意；齐师自临淄西进之路；晋师自西东进之路。</li><li>图例：实线示传明载之行军，虚线示推定；战场以▲、盟地以○。</li><li>图说：不超过一五〇字。须说明：鞌之地望有济南历城诸说，图中取历城说并注"待考"；"三周华不注"之路线不可复原，只标山名。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0589-01</td><td>晋"八百乘"之数与鞌之兵力</td><td>§四、表 3-1</td></tr>
+<tr><td>待立 KY</td><td>笑郤克者是否为萧同叔子</td><td>§三</td></tr>
+<tr><td>待立 KY</td><td>鞌之地望</td><td>§四、图 3-1</td></tr>
+<tr><td>待立 KY</td><td>逢丑父"易位"之制与"代君"之义</td><td>§五</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以《左传》成二为骨，宣十七、十八与成三为前因后果；《史记·齐世家》《晋世家》承传，只作对照。齐之军制，传无专文，本章只据"不介马""八百乘"二事立说，不推其全制。</p>
+<p>二，<strong>数字与单位处理</strong>。"八百乘"取为兵车数，不推总兵力（KY-0589-01）；"三周"从传文，不作里程；"三日取龙"从传文，不精确到日。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，笑郤克者，传只称"妇人"，国佐之辞称"寡君之母"，是否即萧同叔子，尚可再考。其二，鞌之地望，旧注有历城、长清诸说。其三，上军将何人，传阙。</p>
+<h2>注</h2>
+<p class="note" id="fn-3-1"><span class="nnum">1</span> 《左传》成公二年。杨伯峻《春秋左传注》（修订本），中华书局 2018。长编见 EV-0589-001。</p>
+<p class="note" id="fn-3-2"><span class="nnum">2</span> 《左传》宣公十七年。同 <sup class="fn"><a href="#fn-3-1">1</a></sup>。</p>
+<p class="note" id="fn-3-3"><span class="nnum">3</span> 《左传》成公二年，国佐语。同 <sup class="fn"><a href="#fn-3-1">1</a></sup>。</p>
+<p class="note" id="fn-3-4"><span class="nnum">4</span> 《左传》成公二年。同 <sup class="fn"><a href="#fn-3-1">1</a></sup>。长编见 EV-0589-002。</p>
+<p class="note" id="fn-3-5"><span class="nnum">5</span> 《左传》成公二年。同 <sup class="fn"><a href="#fn-3-1">1</a></sup>。</p>
+<p class="note" id="fn-3-6"><span class="nnum">6</span> 《左传》成公二年。同 <sup class="fn"><a href="#fn-3-1">1</a></sup>。</p>
+<p class="note" id="fn-3-7"><span class="nnum">7</span> 《左传》成公二年。同 <sup class="fn"><a href="#fn-3-1">1</a></sup>。长编见 EV-0589-003。</p>
+<p class="note" id="fn-3-8"><span class="nnum">8</span> 《春秋》成公二年："取汶阳田。"同 <sup class="fn"><a href="#fn-3-1">1</a></sup>。</p>
+<p class="note" id="fn-3-9"><span class="nnum">9</span> 《左传》成公二年、三年。同 <sup class="fn"><a href="#fn-3-1">1</a></sup>。长编见 EV-0589-004。</p>
+<p class="note" id="fn-3-10"><span class="nnum">10</span> 《左传》成公二年："齐侯曰：'余姑翦灭此而朝食。'不介马而驰之。"同 <sup class="fn"><a href="#fn-3-1">1</a></sup>。</p>
+<p class="note" id="fn-3-11"><span class="nnum">11</span> 《左传》成公二年"郤克伤于矢"一节，张侯（解张）、郑丘缓语并见。同 <sup class="fn"><a href="#fn-3-1">1</a></sup>。</p>
+<p class="note" id="fn-3-12"><span class="nnum">12</span> 《左传》成公二年"逢丑父与公易位"一节，并"齐侯免，求丑父，三入三出"。同 <sup class="fn"><a href="#fn-3-1">1</a></sup>。</p>
+<p class="note" id="fn-3-13"><span class="nnum">13</span> 《孙子·作战篇》"驰车千乘"；战国车马坑材料参辉县琉璃阁、长治分水岭诸墓发掘报告。兵车编制之异说，见《司马法》与《周礼·夏官》之比较。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 3-1 绘制；须先定鞌、华不注之地望表述。</li>
+<li class="">☐ 待立 KY：笑者身份、鞌之地望。</li>
+<li class="">☐ 表 3-2"前 588 齐侯朝晋"须补长编，回填表末。</li>
+<li class="">☐ 与第八章"鲁三桓"分工：本章只言汶阳田之归，田制与三桓之关系归第八章。</li>
+<li class="">☐ 与第九章"子产"分工：本章不涉郑，郑事归第一章、第九章。</li>
+</ul><div class="pager"><a href="#ch2">← 上一章</a><a href="#ch4">下一章 →</a></div></article><article class="chapter" id="ch4"><h1>第 4 章 第一次弭（mǐ）兵（宋西门之盟）</h1>
+<h2>导言</h2>
+<p>前 579 年夏五月，晋士燮与楚公子罢、许偃盟于宋西门之外，约"凡晋、楚无相加戎，好恶同之"<sup class="fn"><a href="#fn-4-1">1</a></sup>。这是春秋史上第一次以盟约止两强之兵，距邲（bì）之战十八年，距鞌（ān）之战十年。盟成三年，前 575 年晋楚战于鄢（yān）陵，楚师败绩，子反自杀，盟遂废。</p>
+<p>本章问三事：其一，弭兵之议，何以出于宋之华元，而不出于晋楚之君？其二，宋西门之盟的盟辞，究竟约定了什么，又缺了什么？其三，盟成而三年即败，是盟之无用，还是盟之无制？</p>
+<h2>一 弭兵的动因：两强俱疲与第三方的出现</h2>
+<p>弭兵之议，起于两强之"俱疲"。晋自邲败（前 597）后，东有齐之不服，西有秦之世仇，南有楚之方张；虽以鞌之战（前 589）复伯于东方，然国力已耗。楚自庄王卒（前 591）后，共王新立，东有吴之始大，北有晋之未衰；虽以阳桥之役（前 589）示兵于鲁、卫，然亦不能独举。</p>
+<p><strong>吴之出现，是弭兵的关键变量。</strong>前 585 年吴寿梦称王，前 584 年晋使申公巫臣通吴，教之乘车、射御、战陈，吴始扰楚之东鄙<sup class="fn"><a href="#fn-4-2">2</a></sup>。楚之患，自此不在北而在东。<strong>晋之患，则在西与东：</strong>西有秦，东有齐。两强皆有力不能兼之敌，故皆有息兵之需。</p>
+<p>然则"俱疲"只是条件，不是动因。真正的动因，是<strong>两国之君皆不愿亲盟，而两国之卿皆愿成之</strong>◇。晋之执政栾书、楚之令尹子重，皆久于兵事，知战之害；而两君新立（晋厉公前 580 立，楚共王前 590 立），皆欲以"服诸侯"为名，而不欲以"屈于敌"为实。于是弭兵之议，遂落在"大夫"的层面上。</p>
+<h2>二 华元：一位"善于两强"的宋卿</h2>
+<p>合晋楚之成者，是宋之华元。华元为宋之右师，执政日久；旧注谓其"善于令尹子重，又善于栾武子"<sup class="fn"><a href="#fn-4-3">3</a></sup>。<strong>宋之处境，与郑同：</strong>介于晋楚之间，两属而两事。郑之叛服，以兵至为断（第一章§四、第二章§一）；宋之弭兵，则以"人"为断——华元与两强之执政皆有私交，故能以其身为一桥梁。</p>
+<p>此一"以人合国"的方式，是春秋中期外交的实态。<strong>盟不是两国之君相见而定，而是两国之卿相善而成</strong>◇。华元之合，不凭宋之国力，而凭其"善于"两强；故盟成之后，华元亦无位以守之——他没有"监盟"之权，也没有"违约之罚"之柄。</p>
+<h2>三 西门之盟的盟辞</h2>
+<p>盟于宋西门之外，辞曰：</p>
+<blockquote>凡晋、楚无相加戎，好恶同之，同恤灾危，备救凶患。若有害楚，则晋伐之；在晋，楚亦如之。交贽往来，道路无壅；谋其不协，而讨不庭。<sup class="fn"><a href="#fn-4-1">1</a></sup></blockquote>
+<p>此辞可分四款（表 4-2）。其一，"无相加戎"，是消极的不侵犯。其二，"好恶同之"，是积极的共同立场。其三，"同恤灾危，备救凶患"，是互助。其四，"若有害楚，则晋伐之；在晋，楚亦如之"，是<strong>集体安全</strong>的雏形：两国约定，若一方被第三方侵害，另一方出兵相助。末言"交贽往来，道路无壅"，是通商与使节之保障；"谋其不协，而讨不庭"，是两国共同制裁"不庭"之国。</p>
+<p><strong>此辞之长处，在于它有"共同安全"的条款；其短处，在于它没有"违约"的条款。</strong>盟辞通篇不言"若晋楚相侵，则如何"；因为相侵正是它所禁止的，而禁止之外，无罚。<strong>没有罚则的盟，只能靠"信"；信一失，盟即空文</strong>◇。</p>
+<p>此与城濮后践土之盟（卷五·第十章）不同：践土之盟有"王命"为后盾，载书有"有渝此盟，明神殛之"之誓；宋西门之盟，既无王命，亦无详密之誓，只有两款"伐之"的相互承诺。<strong>盟之效力，系于盟外之物</strong>：或王命，或神誓，或强者的制裁。宋西门之盟三者皆薄，故其败也速。</p>
+<h2>四 附论：宋——"两强之间"的中介者</h2>
+<p>第一次弭兵成于宋，不是偶然。</p>
+<p>宋居晋、楚之间：北邻鲁、卫，西邻郑，南接楚之北境，东连淮上诸国。<strong>它是两强之间的"过道之国"</strong>◇：晋之伐楚必假道于宋、郑，楚之北进亦必经宋。这样的位置，使宋成为"谁也吃不掉、谁都要拉拢"的国家——郑不能守而两属，宋则可以"中立"而两请。</p>
+<p>华元之能合晋楚，靠的是私交：令尹子重、栾武子皆与之善。<strong>弭兵的第一推动力，是执政大夫之间的私人网络，而不是国君的意志</strong>◇。这一点在第二次弭兵（向戌）中重演：向戌与晋赵武、楚屈建皆善，遂以一身为两国之邮。宋之卿大夫，实际承担了"外交中介"的职能；中介者的资本，是可预期的"信"与"通"。</p>
+<p>盟辞中"交贽往来，道路无壅"一款，常被读作礼节套语，其实有实指：<strong>使节与商旅的通行，是盟约的第一项可执行内容</strong>◇。春秋中期，晋楚之间的"贡赋—朝聘"网络已密，商路随之；会盟之地多在宋、郑、卫之郊，正因它们是路网节点。弭兵之所以能维持数年，一半靠"信"，一半靠"路"。</p>
+<p>表 4-3 两次弭兵的中介比较</p>
+<div class="tw"><table><thead><tr>
+<th>项目</th><th>第一次（前 579）</th><th>第二次（前 546）</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>中介</td><td>宋右师华元</td><td>宋左师向戌</td></tr>
+<tr><td>两强执政</td><td>晋栾书、楚子重</td><td>晋赵武、楚屈建</td></tr>
+<tr><td>盟地</td><td>宋西门之外</td><td>会于宋，盟于宋西门之外</td></tr>
+<tr><td>主要条款</td><td>无相加戎、同恤灾危、道路无壅</td><td>交相见、齐秦亦与</td></tr>
+<tr><td>维持</td><td>约三年（至前 575 鄢陵）</td><td>约四十年（至前 506 以后）</td></tr>
+</tbody></table></div>
+<p><strong>"弭兵"不是和平理念的胜利，而是两强的战略喘息与中介国生存策略的合流</strong>◇。此义既明，则第二次弭兵之"交相见"条款（第五章），亦不过是把第一次的"无相加戎"换成了"互相朝聘"——形式更实，实质更冷。</p>
+<h2>五 郤（xì）至聘楚：礼与兵的错位</h2>
+<p>盟成之后，两国以"聘"与"涖盟"相报。秋，晋郤至如楚聘，且涖盟。楚子享之，子反相，为地室而县焉。郤至将登，金奏作于下，惊而走出<sup class="fn"><a href="#fn-4-4">4</a></sup>。</p>
+<p>此一节，表面是礼，实则是盟之试。楚以"地室县乐"享晋使，是加礼；郤至惊而辞，曰"如天之福，两君相见，何以代此？下臣不敢"<sup class="fn"><a href="#fn-4-4">4</a></sup>，是守礼。子反答曰："如天之福，两君相见，无亦唯是一矢以相加遗，焉用乐？"<sup class="fn"><a href="#fn-4-4">4</a></sup></p>
+<p><strong>子反此语，是盟辞的反面。</strong>盟辞说"无相加戎"，子反说"两君相见，唯是一矢相加遗"；盟辞说"好恶同之"，子反说"焉用乐"。这不是失言，而是楚之卿对盟的真实态度：盟可成，兵不可去；礼可加，敌不可忘。<strong>三年之后的鄢陵，就是这一"一矢"之语的兑现</strong>◇。</p>
+<h2>六 赤棘与琐泽：盟的履行与宣告</h2>
+<p>冬，楚公子罢如晋聘，且涖盟；十二月，晋侯及楚公子罢盟于赤棘<sup class="fn"><a href="#fn-4-5">5</a></sup>。此盟与宋西门之盟不同：宋盟是大夫与大夫，赤棘是君与大夫。<strong>君与大夫盟，是"降"；然晋侯肯与楚之大夫盟，正见其欲成之切</strong>◇。</p>
+<p>夏，鲁公会晋侯、卫侯于琐泽<sup class="fn"><a href="#fn-4-6">6</a></sup>。经书"会"而不书"盟"，与宋盟别。琐泽之会，传无记事，盖晋以弭兵之成告诸侯，鲁、卫往听（KY-0579-02）。<strong>弭兵之名，自此及于诸侯；弭兵之实，仍系于两强之信。</strong></p>
+<h2>七 盟的破裂：前 575 年鄢陵之战</h2>
+<p>盟成三年，前 575 年，晋厉公伐郑，楚共王救郑，战于鄢陵，楚师败绩；共王伤目，子反自杀<sup class="fn"><a href="#fn-4-7">7</a></sup>。<strong>宋西门之盟，至此而废。</strong></p>
+<p>鄢陵之战的起因，是郑之叛晋即楚。郑之处境，与第二章同：晋楚争郑，郑两属。<strong>盟辞说"好恶同之"，而郑之好恶，恰是两国之争的焦点</strong>◇。盟不能定郑，则盟不能止战；此非盟之欺，而是盟之限：盟所约者，是两国不相侵；盟所不能约者，是两国不争中间之地。</p>
+<p>前 578 年，晋率诸侯伐秦，战于麻隧，秦师败绩<sup class="fn"><a href="#fn-4-8">8</a></sup>。此役在弭兵期内，而不违盟辞——秦非楚，伐秦非"加戎"于楚。<strong>可见盟辞之"无相加戎"，只约束晋楚之间，不约束两国各向其敌用兵</strong>◇。弭兵非"止天下之兵"，而是"止晋楚相加之兵"；其范围既狭，其效亦有限。</p>
+<h2>八 鄢陵：盟后之战的几个细节</h2>
+<p>宋西门之盟后三年，两军再遇于鄢陵。这一战能说明"盟"的性质，不在胜负，在几个细节。</p>
+<p>其一，楚人晨压晋军而陈，晋军不得成列。栾书欲"固垒而待"，郤至则数楚之"六间"，请速战<sup class="fn"><a href="#fn-4-7">7</a></sup>。<strong>盟后的第一次接战，双方都已把对方研究得很透</strong>◇：研究的是敌情，不是盟约。</p>
+<p>其二，楚子登巢车以望晋军，伯州犁侍于王后，一一指说晋军之动静；晋人亦使苗贲皇在晋侯之侧，指说楚军之虚实。<strong>同一场战，两边最懂对方的，都是叛臣</strong>◇——伯州犁自晋奔楚，苗贲皇自楚奔晋。人才在两国之间流动，比盟约流动得更早、更快。</p>
+<p>其三，"好整以暇"一语，出于战前：晋使栾鍼如楚，子重问晋之勇，栾鍼对曰"好以众整"；又问，对曰"好以暇"<sup class="fn"><a href="#fn-4-7">7</a></sup>。<strong>八字本是晋人自许，而非楚人相轻</strong>◇——"整"者军有法，"暇"者帅有定。盟可废，军法不可废。</p>
+<p>其四，吕锜射楚王中目，王召养由基，与之两矢，使射吕锜；养由基一矢毙之，以余矢复命<sup class="fn"><a href="#fn-4-7">7</a></sup>。<strong>"一矢"之说是楚人的骄傲</strong>◇：不是不能多射，是不必。</p>
+<p>战罢，楚王曰"天败楚也夫"；子反醉而不能见，遂自杀。<strong>盟的一边是条款，另一边是"天"与"酒"</strong>◇——宋西门之盟所倚的"信"，在鄢陵断掉的其实是人的那一头：条款尚在，而能守条款的人已散。</p>
+<h2>九 结论</h2>
+<p>回本章三问。</p>
+<p>其一，弭兵之议出于华元，而非出于两君，正见春秋中期"大夫外交"之实。两君不欲亲盟，两卿愿成之；华元以私交合两国，故盟成于"人"而不成于"制"。</p>
+<p>其二，宋西门之盟的盟辞，有共同安全之条款，而无违约之罚则；有"伐之"的承诺，而无"监之"的机关。<strong>盟之强弱，不在辞之详略，而在盟外是否有"信"与"力"为其后盾</strong>◇。城濮后的践土之盟有王命与神誓，故能维持；宋西门之盟两皆薄，故三年而败。</p>
+<p>其三，盟成三年而败，不是盟之无用，而是盟之无制。鄢陵之战不是对盟的"背叛"，而是盟所不能覆盖的"争郑"之事的爆发。<strong>第一次弭兵的意义，不在它止了战，而在它第一次把"两强不战"写成条款</strong>◇；此一条款，五十年后由向戌再写一次（第五章），而其成败之故，仍在此三事：谁人合之、何辞约之、何物守之。</p>
+<h2>表 4-1 第一次弭兵前后大事</h2>
+<div class="tw"><table><thead><tr>
+<th>年</th><th>事</th><th>与弭兵之关系</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>前 585</td><td>吴寿梦称王</td><td>楚之东顾始</td><td>《传》成七</td></tr>
+<tr><td>前 584</td><td>晋使申公巫臣通吴</td><td>晋制楚之东</td><td>《传》成七</td></tr>
+<tr><td>前 582</td><td>晋伐郑，郑从晋</td><td>郑之两属</td><td>《传》成九</td></tr>
+<tr><td>前 579 夏</td><td>宋西门之盟</td><td>弭兵成立</td><td>《传》成十二</td></tr>
+<tr><td>前 579 冬</td><td>赤棘之盟</td><td>盟之履行</td><td>《传》成十二</td></tr>
+<tr><td>前 578</td><td>麻隧之战，晋败秦</td><td>盟外之用兵</td><td>《传》成十三</td></tr>
+<tr><td>前 575</td><td>鄢陵之战，楚败</td><td>盟废</td><td>《传》成十六</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》成公年间。按：前 578 年麻隧之战在弭兵期内，而盟辞不以为违，见盟所约者仅"晋楚相加"一事，不含两国各伐其敌。</p>
+<h2>表 4-2 宋西门之盟盟辞条款分析</h2>
+<div class="tw"><table><thead><tr>
+<th>款</th><th>盟辞</th><th>性质</th><th>义务</th><th>制裁</th><th>评估</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>1</td><td>无相加戎</td><td>消极不侵犯</td><td>晋楚不相攻</td><td>无</td><td>核心条款，然无罚</td></tr>
+<tr><td>2</td><td>好恶同之</td><td>积极共同立场</td><td>对第三方同好恶</td><td>无</td><td>与"争郑"相矛盾</td></tr>
+<tr><td>3</td><td>同恤灾危，备救凶患</td><td>互助</td><td>灾凶相救</td><td>无</td><td>道义条款</td></tr>
+<tr><td>4</td><td>有害楚则晋伐之，在晋楚亦如之</td><td>集体安全</td><td>一方被侵，另一方出兵</td><td>出兵即罚</td><td>最实，然未定"害"之界</td></tr>
+<tr><td>5</td><td>交贽往来，道路无壅</td><td>通商使节</td><td>开放道路</td><td>无</td><td>经济条款</td></tr>
+<tr><td>6</td><td>谋其不协，而讨不庭</td><td>共同制裁</td><td>共讨不庭</td><td>共讨</td><td>无机关，无程序</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》成公十二年盟辞。按：六款之中，惟第四、第六有"制裁"之意，而皆无程序；此弭兵所以能成而不能守。</p>
+<h2>图 4-1 第一次弭兵的行礼与行盟路线</h2>
+<ul class="items"><li>成图：<code>图/图4-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：前 579 年晋、楚、宋、鲁、卫、郑之大致方位，比例尺不适用。</li><li>要素：宋（商丘）—晋（新田）—楚（郢）之聘问路线；赤棘、琐泽二盟会地；郑、蔡、许等中间之地。</li><li>图例：实线示传明载之使聘，虚线示推定；盟地以○，会地以□。</li><li>图说：不超过一五〇字。须说明：赤棘、琐泽地望待考，图中位置为示意；"道路无壅"之实际路线不可复原。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0579-01</td><td>宋西门之盟是君盟还是大夫盟</td><td>§三、§八</td></tr>
+<tr><td>KY-0579-02</td><td>琐泽之会与宋盟的关系</td><td>§六</td></tr>
+<tr><td>待立 KY</td><td>盟辞"讨不庭"之"不庭"所指</td><td>§三、表 4-2</td></tr>
+<tr><td>待立 KY</td><td>宋之"中介国"地位与商路</td><td>§四、表 4-3</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以《左传》成十二为骨，成七、九、十三、十六为前后；《春秋》经文只存琐泽之会一条，宋盟经不书，故盟辞全据传文，标孤证。杜预注"华元善于子重、栾武子"为 L4，只作背景，不作确证。</p>
+<p>二，<strong>数字与单位处理</strong>。盟辞六款之分析为本章所立，非传文原有之分款；"三年而败"以宋盟（前 579）至鄢陵（前 575）计，跨四个年头而不足三年整，正文从"三年"之成说。麻隧之战年份从传。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，赤棘、琐泽之地望。其二，宋西门之盟是否有载书，传不言，疑无。其三，华元"善于"两强之说的来源，仅杜注，待考。</p>
+<h2>注</h2>
+<p class="note" id="fn-4-1"><span class="nnum">1</span> 《左传》成公十二年。杨伯峻《春秋左传注》（修订本），中华书局 2018。长编见 EV-0579-001。</p>
+<p class="note" id="fn-4-2"><span class="nnum">2</span> 《左传》成公七年。同 <sup class="fn"><a href="#fn-4-1">1</a></sup>。</p>
+<p class="note" id="fn-4-3"><span class="nnum">3</span> 杜预《春秋经传集解》成公十二年注。转引自杨伯峻《春秋左传注》同年。</p>
+<p class="note" id="fn-4-4"><span class="nnum">4</span> 《左传》成公十二年。同 <sup class="fn"><a href="#fn-4-1">1</a></sup>。长编见 EV-0579-002。</p>
+<p class="note" id="fn-4-5"><span class="nnum">5</span> 《左传》成公十二年。同 <sup class="fn"><a href="#fn-4-1">1</a></sup>。长编见 EV-0579-003。</p>
+<p class="note" id="fn-4-6"><span class="nnum">6</span> 《春秋》成公十二年。同 <sup class="fn"><a href="#fn-4-1">1</a></sup>。长编见 EV-0579-004。</p>
+<p class="note" id="fn-4-7"><span class="nnum">7</span> 《左传》成公十六年。同 <sup class="fn"><a href="#fn-4-1">1</a></sup>。</p>
+<p class="note" id="fn-4-8"><span class="nnum">8</span> 《左传》成公十三年。同 <sup class="fn"><a href="#fn-4-1">1</a></sup>。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 4-1 绘制；须先定赤棘、琐泽之表述。</li>
+<li class="">☐ 待立 KY："讨不庭"所指。</li>
+<li class="">☐ 表 4-1"前 582 晋伐郑"须核长编，回填年份与事件号。</li>
+<li class="">☐ 与第五章"向戌弭兵"分工：本章只论第一次，第二次之条款比较归第五章。</li>
+<li class="">☐ 与第六章"盟誓体系"分工：本章只及盟辞之结构，盟誓之礼与神誓归第六章。</li>
+</ul><div class="pager"><a href="#ch3">← 上一章</a><a href="#ch5">下一章 →</a></div></article><article class="chapter" id="ch5"><h1>第 5 章 向戌弭（mǐ）兵</h1>
+<h2>导言</h2>
+<p>前 546 年秋七月辛巳，晋、楚及诸侯之大夫盟于宋西门之外，约"晋、楚之从交相见"<sup class="fn"><a href="#fn-5-1">1</a></sup>。这是春秋第二次弭兵，距宋西门之盟三十三年，而维持四十年，至前 506 年柏举之役而大变。</p>
+<p>本章问三事：其一，第一次弭兵三年而败，第二次何以能维持四十年？其二，"交相见"究竟约定了什么，是止兵，还是换一种方式的负担？其三，盟于宋西门之外，楚人衷甲而先歃，信与力之争，如何被《春秋》书写？</p>
+<h2>一 向戌：以弭兵为名</h2>
+<p>合晋楚之成者，前有华元，后有向戌。传明言向戌"欲弭诸侯之兵以为名"<sup class="fn"><a href="#fn-5-1">1</a></sup>。<strong>"以为名"三字，是理解第二次弭兵的关键</strong>◇：向戌之动机不在止兵，而在以止兵之名立于诸侯之间。</p>
+<p>向戌之能合，与华元同：皆宋之执政，皆与两强之卿相善。宋之处境，介于晋楚，两属而两事；其执政以"合两强"为业，亦以"合两强"为资。<strong>小国之卿，以两强之信为权</strong>◇：华元、向戌皆无尺土之兵，而能合两国之成，所恃者，两强皆有意于息兵，而需一"中人"以为信。</p>
+<h2>二 从倡议到会：五国许之而齐秦不至</h2>
+<p>向戌如晋，告赵孟。赵孟谋于诸大夫，韩宣子曰："兵，民之残也，财用之蠹，小国之大灾也。将或弭之，虽曰不可，必将许之。弗许，楚将许之，以召诸侯，则我失为盟主矣。"<sup class="fn"><a href="#fn-5-1">1</a></sup> 晋人许之。如楚，楚亦许之。如齐，齐人难之；陈文子曰："晋、楚许之，我焉得已？且人曰弭兵，而我弗许，则固携吾民矣。"齐人许之。告于秦，秦人许之。皆告于小国，为会于宋<sup class="fn"><a href="#fn-5-1">1</a></sup>。</p>
+<p>韩宣子之语，是晋之所以许的实情：许之，不是因为弭兵可行，而是因为"弗许则失盟主"。<strong>晋之许，是争名，不是信道</strong>◇。齐、秦之许，则是"难之"而不得不许：齐难之而终许，秦许之而不至。<strong>许而不至，是弭兵的第一道裂缝</strong>：盟未成，已先有"匹国"在盟外。</p>
+<h2>三 会于宋：以藩为军，晋楚各偏</h2>
+<p>夏，叔孙豹会晋赵武、楚屈建、蔡公孙归生、卫石恶、陈孔奂、郑良霄、许人、曹人于宋<sup class="fn"><a href="#fn-5-2">2</a></sup>。五月甲辰，晋赵武至；丙午，郑良霄至；六月丁未朔，宋人享赵文子，叔向为介；戊申，叔孙豹、齐庆封、陈须无、卫石恶至；甲寅，晋荀盈从赵武；壬戌，楚公子黑肱先至，成言于晋；丁卯，向戌如陈，从子木成言于楚；庚辰，子木至自陈，陈孔奂、蔡公孙归生、曹、许之大夫皆至。以藩为军，晋、楚各处其偏<sup class="fn"><a href="#fn-5-3">3</a></sup>。</p>
+<p>"以藩为军"，是以篱藩为营垒，不筑军垒；"晋、楚各处其偏"，是两强各居一偏，不相统属。<strong>此一布置，是"会"的军礼，也是"弭兵"的空间表达</strong>◇：两军不交，各守其偏；无主客之分，无胜负之形。</p>
+<p>与会者十四国，而齐、秦不至。<strong>弭兵之盟，自始即是一个"不完全的盟"</strong>◇：它约束的是晋楚及其从国，不包括匹敌之齐秦。此一"例外"，是它得以成立的条件——齐秦若入盟，则盟将变为"天下之盟"，晋楚不能主；齐秦不入，则盟为"两强之盟"，晋楚可以分。</p>
+<h2>四 "交相见"：弭兵的实质条款</h2>
+<p>会中，子木谓向戌："请晋、楚之从交相见也。"向戌复于赵孟。赵孟曰："晋、楚、齐、秦，匹也。晋之不能于齐，犹楚之不能于秦也。楚君若能使秦君辱于敝邑，寡君敢不固请于齐？"子木使驿谒诸王，王曰："释齐、秦，他国请相见也。"<sup class="fn"><a href="#fn-5-4">4</a></sup></p>
+<p>"交相见"者，晋之从朝楚、楚之从朝晋也。<strong>此款之实，是把"军事同盟"转为"朝聘体系"</strong>◇：小国不必从两强之兵，而须两朝其君。齐、秦以"匹"自居而获免，余国皆在"交相见"之列（KY-0546-02）。</p>
+<p>此款之所以能维持，有三故。<strong>其一，它给了小国一个"可预期"的秩序。</strong>朝聘有定数，兵役无定期；两害相权，小国宁从朝聘。<strong>其二，它给了两强一个"共享"的霸权。</strong>晋楚各得其从，各朝其敌；霸权由"独占"变为"分占"，故两强皆愿守。<strong>其三，它以"礼"代"兵"。</strong>盟辞不言"伐"，而言"相见"；不言"质"，而言"朝"。礼之形式，使盟有了可执行的外壳。</p>
+<p><strong>然"交相见"亦有其代价。</strong>鲁公亲如楚，及汉而遭楚康王之丧，仍行送葬之礼（襄二十八、二十九）<sup class="fn"><a href="#fn-5-5">5</a></sup>；小国之君，以朝聘为役，以道路为家。<strong>弭兵所弭者，是两强之兵；所增者，是小国之礼</strong>◇。此即第二次弭兵能久而不能无怨之由。</p>
+<h2>五 衷甲与先歃：信与力的较量</h2>
+<p>七月辛巳，将盟于宋西门之外，楚人衷甲。伯州犁曰："合诸侯之师，以为不信，无乃不可乎？夫诸侯望信于楚，是以来服。若不信，是弃其所以服诸侯也。"固请释甲。子木曰："晋、楚不务德而兵争，与其来者可也。晋、楚无信，我焉得有信？"乃先楚人。书先晋，晋有信也<sup class="fn"><a href="#fn-5-6">6</a></sup>。</p>
+<p><strong>衷甲</strong>，是盟而藏甲于衣中；<strong>先歃</strong>，是争歃血之先后。此二事，是"信"与"力"的正面冲突。子木之言，是最赤裸的实力论：晋楚本无信，何必独责楚？<strong>"晋、楚无信，我焉得有信"，是弭兵时代最诚实的一句话</strong>◇：盟不是信的产物，而是力的均衡的产物；信只是均衡的外衣。</p>
+<p>传称"书先晋，晋有信也"。此语之解，有经序与褒贬二说（KY-0546-01）。本章取"经序为常、传义为释"：经之先晋，形式上是会序；传读为"信胜力"，则是解经之义。<strong>《春秋》以"信"序晋楚，正见弭兵时代对"信"的需要</strong>◇：正因为无信，才要把"信"写在经里。</p>
+<h2>六 盟后四十年：朝聘的繁荣与楚的北进</h2>
+<p>盟成之后，中原无大战争者四十年。此四十年间，朝聘之使相望于道：鲁公如楚，郑伯、许男送楚康王之葬；晋楚之从，交相朝聘<sup class="fn"><a href="#fn-5-5">5</a></sup>。<strong>弭兵不是"和平"，而是"和平的仪式化"</strong>◇：以朝聘之礼，代征伐之兵；以玉帛之繁，代干戈之惨。</p>
+<p>此四十年，亦是文化与学术的黄金时代。会后，郑伯享赵孟于垂陇，子展、伯有、子西、子产、子大叔、二子石从；赵孟请"皆赋，以卒君贶，武亦以观七子之志"<sup class="fn"><a href="#fn-5-7">7</a></sup>。<strong>赋诗观志，是弭兵之世的外交语言</strong>◇：在无兵可谈的时代，谈诗；在无信可守的时代，守礼。子产、叔向、晏婴、赵武一辈人，皆在此四十年中登场（第七、八、九章）。</p>
+<p>然弭兵之局，亦有其限。<strong>其一，楚之北进未止。</strong>前 538 年楚会诸侯于申，前 529 年楚灵王在乾溪，楚之势仍在；弭兵所止者，是晋楚之直接交兵，不是楚之东侵西略。<strong>其二，吴之崛起未入盟。</strong>吴不在"交相见"之列，楚之东患，盟不能解。<strong>其三，晋之政在卿族。</strong>弭兵使晋无外患，而六卿之争转烈（第七章）。<strong>弭兵所弭者，外兵；所不能弭者，内争</strong>◇。</p>
+<p>前 506 年，吴入郢，楚几亡；弭兵之局，至是而变（第十四章）。<strong>四十年之和平，不是被"违约"打破，而是被"盟外之力"打破</strong>◇：吴在盟外，故盟不能约；楚在盟内，故楚受其敝。此与第一次弭兵之败于"争郑"，同一理路：盟所能约者，盟内之事；盟外之事，盟不能约。</p>
+<h2>七 附论：前 546 年能否作为分期点</h2>
+<p>以一次会盟为时代分界，在史学上是要冒风险的。但前 546 年确实是一个候选。</p>
+<p>支持者有三条：其一，<strong>中原无大战</strong>。自宋之会至前 506 年柏举之战，晋楚之间近四十年未再发生主力会战，战争重心移向东南（吴楚、吴越）。其二，<strong>楚的扩张转向</strong>。楚不再争郑、宋，而转向灭陈（前 534）、灭蔡（前 531）、经营江淮——这是"弭兵"给楚的最大红利，也是它最终被吴所乘的远因。其三，<strong>晋的君权虚化</strong>。前 546 年后，晋平公以下，政在六卿，"卿族共治"成为常态（第七章）。</p>
+<p>反对者亦有理：断限当以事件（前 481 获麟、前 453 三家灭知）为据，不以会盟为据；且前 546 后小战未绝，前 520 年周室王子朝之乱更说明"弭兵"只弭晋楚，未弭天下。</p>
+<p><strong>本书取年表式，不以单点断代</strong>◇，故前 546 只作"分期候选"，不作断限。真正的问题不是"哪一年结束了春秋"，而是"哪些变化在哪些年里叠加"（第十五章）。</p>
+<h2>八 垂陇赋诗：弭兵时代的外交语言</h2>
+<p>盟成之后，各国之间的往来，主要不是兵，也不是辞，而是诗。</p>
+<p>前 546 年，郑伯享赵孟于垂陇，子展、伯有、子西、子产、子大叔、印段、公孙段七人从。赵孟请"皆赋，以卒君贶，武亦以观七子之志"<sup class="fn"><a href="#fn-5-7">7</a></sup>。于是七人各赋《诗》，赵孟一一评骘：许子展为"民之主"，许印段为"保家之主"，于伯有则断曰"其将不免"，于子产则曰"武请受其卒章"<sup class="fn"><a href="#fn-5-7">7</a></sup>。</p>
+<p><strong>赋诗不是唱和，是一次公开的政治表态</strong>◇。赋者借诗言志，听者借诗观志；诗是双方都认的密码，用错一首，等于说错了话。赵孟对伯有的断语，前 543 年伯有之乱即为验——这不是预言灵验，而是<strong>一个人的"志"藏在他的选诗里，而选诗是瞒不住人的</strong>◇。</p>
+<p>此风之盛，正与弭兵相表里：无兵可谈，则谈诗；无地可争，则争"辞"。子产、叔向、晏婴、赵武一辈人皆在此数十年间登场（第七、八、九章），而其所以能"以辞相高"，一半是礼的传统尚在，一半是四十年无大战给了他们从容。</p>
+<p>战国之世，外交语言由"赋诗"变为"说辞"——不再是"你懂我的诗"，而是"你信我的话"。<strong>这一变，与"信"从盟誓里退场，是同一件事的两面</strong>◇。</p>
+<h2>九 结论</h2>
+<p>回本章三问。</p>
+<p>其一，第二次弭兵能维持四十年，不在盟辞之善，而在"分霸"之实。晋楚各得其从，各朝其敌；霸权由独占变为分占，两强皆有利，故皆愿守。第一次弭兵只有"止兵"之意，第二次则有"分利"之实。</p>
+<p>其二，"交相见"所约者，是"换负担"而非"无负担"。兵减而礼增，小国以朝聘代戍役；其所以能久，正因小国在无序与有序之间，宁取有序。<strong>弭兵之成功，是小国的"两害相权"，不是两强的"以德相与"</strong>◇。</p>
+<p>其三，衷甲与先歃，见"信"在弭兵时代的地位：信不是盟的原因，而是盟的装饰；《春秋》书先晋，是把这个装饰写进经里，以为后世之训。<strong>盟之可久，不在信，而在均势；盟之可颂，不在力，而在信</strong>◇。此二语，可括第二次弭兵之始终。</p>
+<h2>表 5-1 宋之会与会代表</h2>
+<div class="tw"><table><thead><tr>
+<th>国</th><th>代表</th><th>至期</th><th>备注</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>晋</td><td>赵武</td><td>五月甲辰</td><td>主盟；荀盈后至</td><td>《传》襄二十七</td></tr>
+<tr><td>楚</td><td>屈建（子木）</td><td>七月庚辰</td><td>先遣公子黑肱成言</td><td>同上</td></tr>
+<tr><td>宋</td><td>向戌</td><td>—</td><td>合两强之成</td><td>同上</td></tr>
+<tr><td>鲁</td><td>叔孙豹</td><td>六月戊申</td><td>经以鲁为主会</td><td>同上</td></tr>
+<tr><td>齐</td><td>庆封</td><td>六月戊申</td><td>许之而至</td><td>同上</td></tr>
+<tr><td>郑</td><td>良霄</td><td>五月丙午</td><td>—</td><td>同上</td></tr>
+<tr><td>卫</td><td>石恶</td><td>六月戊申</td><td>—</td><td>同上</td></tr>
+<tr><td>陈</td><td>孔奂</td><td>七月庚辰</td><td>从楚</td><td>同上</td></tr>
+<tr><td>蔡</td><td>公孙归生</td><td>七月庚辰</td><td>从楚</td><td>同上</td></tr>
+<tr><td>曹、许</td><td>大夫</td><td>七月庚辰</td><td>从晋</td><td>同上</td></tr>
+<tr><td>滕</td><td>滕成公</td><td>六月戊辰</td><td>亲至</td><td>同上</td></tr>
+<tr><td>秦</td><td>—</td><td>—</td><td>许而不至</td><td>同上</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》襄公二十七年。按：经书八国，传载十四国；秦"许之"而不与，齐、秦皆"匹"而免"交相见"。</p>
+<h2>表 5-2 两次弭兵比较</h2>
+<div class="tw"><table><thead><tr>
+<th>项</th><th>第一次（前 579）</th><th>第二次（前 546）</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>合之者</td><td>宋华元</td><td>宋向戌</td></tr>
+<tr><td>主盟者</td><td>晋士燮、楚公子罢</td><td>晋赵武、楚屈建</td></tr>
+<tr><td>与会</td><td>晋楚大夫及少数从国</td><td>十四国大夫，齐秦不至</td></tr>
+<tr><td>核心条款</td><td>无相加戎，有害则伐之</td><td>晋楚之从交相见</td></tr>
+<tr><td>制裁</td><td>出兵相助，无程序</td><td>无制裁，以朝聘为履行</td></tr>
+<tr><td>存续</td><td>三年（至前 575 鄢（yān）陵）</td><td>四十年（至前 506 柏举）</td></tr>
+<tr><td>失败之因</td><td>争郑</td><td>盟外之吴、楚之内争</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》成十二、襄二十七。按：两次弭兵皆"大夫之盟"，皆无制裁；其存续之异，在第二次有"分霸"之实利。</p>
+<h2>图 5-1 第二次弭兵与交相见路线</h2>
+<ul class="items"><li>成图：<code>图/图5-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：前 546 年晋、楚、齐、秦、宋及十三国之方位，比例尺不适用。</li><li>要素：宋（商丘）会盟地；晋—宋、楚—宋之使路；"交相见"之两系：晋之从（鲁、宋、卫、郑、曹）与楚之从（陈、蔡、许、胡、沈）。</li><li>图例：实线示传明载之至期，虚线示推定；会地以○。</li><li>图说：不超过一五〇字。须说明：朝聘具体路线不可复原，图中只示两系归属；齐、秦以"匹"免，图中以灰标。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0546-01</td><td>"书先晋"是经序还是褒贬</td><td>§五</td></tr>
+<tr><td>KY-0546-02</td><td>"交相见"是转型还是加倍</td><td>§四</td></tr>
+<tr><td>待立 KY</td><td>宋之会与会国数与经传异同</td><td>表 5-1</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以《左传》襄二十七为骨，襄二十八、二十九为盟后之验；经只书会与盟，不载"交相见"之议，故条款全据传文，标待考。杜预注只作解经之参考。</p>
+<p>二，<strong>数字与单位处理</strong>。"十四国"以传明载者计（晋、楚、宋、鲁、齐、郑、卫、陈、蔡、曹、许、滕，及秦之"许而不至"另计）；"四十年"以宋盟（前 546）至柏举（前 506）计，实为四十年整。"先歃"之先后，从传文，不从经序。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，宋之会的确切会期与各国至期，传有日而无月者，未强补。其二，向戌"以为名"之动机，是否另有宋之内政背景，材料不足。其三，交相见之朝聘次数，待统计。</p>
+<h2>注</h2>
+<p class="note" id="fn-5-1"><span class="nnum">1</span> 《左传》襄公二十七年。杨伯峻《春秋左传注》（修订本），中华书局 2018。长编见 EV-0546-001。</p>
+<p class="note" id="fn-5-2"><span class="nnum">2</span> 《春秋》襄公二十七年。同 <sup class="fn"><a href="#fn-5-1">1</a></sup>。长编见 EV-0546-002。</p>
+<p class="note" id="fn-5-3"><span class="nnum">3</span> 《左传》襄公二十七年。同 <sup class="fn"><a href="#fn-5-1">1</a></sup>。</p>
+<p class="note" id="fn-5-4"><span class="nnum">4</span> 《左传》襄公二十七年。同 <sup class="fn"><a href="#fn-5-1">1</a></sup>。长编见 EV-0546-004。</p>
+<p class="note" id="fn-5-5"><span class="nnum">5</span> 《左传》襄公二十八年、二十九年。同 <sup class="fn"><a href="#fn-5-1">1</a></sup>。</p>
+<p class="note" id="fn-5-6"><span class="nnum">6</span> 《左传》襄公二十七年。同 <sup class="fn"><a href="#fn-5-1">1</a></sup>。长编见 EV-0546-003。</p>
+<p class="note" id="fn-5-7"><span class="nnum">7</span> 《左传》襄公二十七年。同 <sup class="fn"><a href="#fn-5-1">1</a></sup>。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 5-1 绘制；须先定"两系归属"之名单。</li>
+<li class="">☐ 待立 KY：宋之会与会国数。</li>
+<li class="">☐ 表 5-1"滕成公亲至"须核传文，回填至期。</li>
+<li class="">☐ 与第六章"盟誓体系"分工：本章只论条款与履行，盟誓之礼归第六章。</li>
+<li class="">☐ 与第十四章"柏举"分工：本章只及弭兵之终，战事归第十四章。</li>
+</ul><div class="pager"><a href="#ch4">← 上一章</a><a href="#ch6">下一章 →</a></div></article><article class="chapter" id="ch6"><h1>第 6 章 盟誓体系与"国际法"</h1>
+<h2>导言</h2>
+<p>春秋之世，诸侯相见有会，会而有成有盟。盟者，杀牲歃血，载书而埋，诏告明神，以神为质。前 579 年宋西门之盟、前 546 年宋西门之盟，皆此制之极致。本章不问"某盟之成败"，而问"盟何以能约人"：盟的程式如何，载书的文体如何，担保的机制如何，执行的效力如何，以及——当盟不再能约人时，它变成了什么。</p>
+<h2>一 盟的程式：会、盟、诅、载书</h2>
+<p>盟有定式，其要有四：<strong>会</strong>以定议，<strong>盟</strong>以结信，<strong>载书</strong>以著辞，<strong>诅</strong>以邀神。会而不盟者有之，盟而不会者亦有之；会者，聚也；盟者，诅也。</p>
+<p>《周礼·司盟》："凡邦国有疑会同，则掌其盟约之载及其礼仪，北面诏明神。"<sup class="fn"><a href="#fn-6-1">1</a></sup> 此为礼书之追述，不可尽信为春秋之实录，然其"北面诏明神"一语，正得盟之精神：盟不是人与人之间的契约，而是人与神之间的契约，以神为见证，以神为执行者。</p>
+<p>其仪之可见于传者：为载书，凿地为坎，杀牲于其上，盟者歃血，读载书，以牲加书而埋之。<strong>坎、牲、书，三者是盟的物证</strong>◇：坎以示地下，牲以通神，书以存信。盟毕而埋，埋而复寻，故盟有"寻盟"之礼（§五）。</p>
+<h2>二 载书的文体：从"言归于好"到"明神殛之"</h2>
+<p>载书之辞，随盟之大小而变。其最简者，前 651 年葵丘之盟："凡我同盟之人，既盟之后，言归于好。"<sup class="fn"><a href="#fn-6-2">2</a></sup> 十四字而已，无罚辞，无神誓。其最详者，前 562 年亳之盟：</p>
+<blockquote>凡我同盟，毋蕴年，毋壅利，毋保奸，毋留慝（tè），救灾患，恤祸乱，同好恶，奖王室。或间兹命，司慎、司盟、名山、名川、群神、群祀、先王、先公、七姓十二国之祖，明神殛之，俾失其民，队命亡氏，踣其国家。<sup class="fn"><a href="#fn-6-3">3</a></sup></blockquote>
+<p>此辞可分三层：<strong>其一，"凡我同盟"云云，是正面义务</strong>——不囤粮、不垄断川泽之利、不藏奸、不留恶、救灾、恤乱、同好恶、奖王室。<strong>其二，"或间兹命"云云，是违约之罚</strong>——请出司慎、司盟、山川群神、先王先公、七姓十二国之祖，共同降罚。<strong>其三，"俾失其民，队命亡氏，踣其国家"，是罚之内容</strong>——失民、绝命、亡族、灭国。</p>
+<p>盟辞之详略，见盟之性质：葵丘之盟，齐桓方盛，盟以"好"为辞，不必以"罚"为辞；亳之盟，晋悼复霸，盟以"事"为辞，故条列义务，明著罚誓。<strong>盟辞愈详，信愈不足</strong>◇：以详辞约之，正见其难约。</p>
+<p>前 579 年宋西门之盟辞："凡晋、楚无相加戎，好恶同之，同恤菑危，备救凶患。若有害楚，则晋伐之；在晋，楚亦如之。交贽往来，道路无壅；谋其不协，而讨不庭。有渝此盟，明神殛之，俾队其师，无克胙（zuò）国。"<sup class="fn"><a href="#fn-6-4">4</a></sup> 此辞之要，在"若有害楚，则晋伐之；在晋，楚亦如之"——以<strong>互助</strong>代<strong>相攻</strong>，以<strong>讨不庭</strong>代<strong>争郑</strong>。其罚辞"俾队其师，无克胙国"，较亳盟为轻：只罚其师、夺其国，不及"队命亡氏"之酷。<strong>罚辞之轻重，亦见盟之强弱</strong>◇：罚愈重，见其无能为；罚愈轻，见其有所待。</p>
+<h2>三 质与信：盟的担保机制</h2>
+<p>盟之能行，恃三物：<strong>神、质、利</strong>。</p>
+<p><strong>神</strong>者，明神殛之之谓。此非虚设：春秋之人信鬼神，盟而背之，以为神将降罚。前 546 年楚人衷甲而先歃，子木曰"晋、楚无信，我焉得有信"——此语之背景，正是"信"本以神为质，而神不能察人之衷甲。<strong>神之罚，及于后世，不及于当下</strong>◇：故背盟者不畏。</p>
+<p><strong>质</strong>者，人质、交贽、婚姻之谓。春秋有"质"之礼：交质子、纳质、取质。前 546 年"交相见"以朝聘代质子，是以"礼"代"质"；然礼之约束，较质为弱。<strong>以质为信，信在质；以礼为信，信在礼</strong>◇：质可逃，礼可违，故盟终不能无背。</p>
+<p><strong>利</strong>者，交相见、通商、救患之谓。利之所在，盟之所系；利尽则盟衰。前 546 年之盟能久，正因"交相见"使两强各得其利（第五章）。</p>
+<h2>四 盟的执行：无制裁的"国际法"</h2>
+<p>盟有罚辞而无罚制。<strong>罚辞者，神之事；罚制者，人之事</strong>◇。春秋之盟，无国际法庭，无制裁程序，无强制执行；其执行，全恃三事：</p>
+<p>其一，<strong>霸主之诛</strong>。"讨不庭"是盟辞的常语，然"讨"者谁？霸主也。霸主以盟为名，以兵为实；盟是出兵的根据，不是出兵的约束。<strong>盟之执行，实为霸政之执行</strong>◇。</p>
+<p>其二，<strong>诸侯之共讨</strong>。盟辞"同讨不庭"，本有共讨之意；然共讨之师，须有共讨之利，否则诸侯观望。</p>
+<p>其三，<strong>神之罚</strong>。此最无力，而最被称道。<strong>称道之者，非信神，乃信"信"</strong>◇：盟辞之所以详列神名，不是因为神能罚，而是因为人需要一个"不可违"的象征。</p>
+<p>故学者谓春秋之盟为"国际法"之雏形：有盟约、有仪式、有罚则、有共守之观念；然无立法者、无司法者、无执行者。<strong>以"国际法"称之，是取其"有约可守"，非谓其"有法可依"</strong>◇。此一 distinction，是本章与第六章标题之分界。</p>
+<h2>五 背盟与"寻盟"：盟的再确认</h2>
+<p>盟而后背，春秋之常。背盟之名，有"背"、有"叛"、有"渝"、有"弃"；其甚者，盟而衷甲，盟而伏兵。前 546 年楚衷甲，是"盟中之背"；前 575 年晋楚鄢（yān）陵，是"盟后之战"。<strong>盟之背，不在盟外，而在盟内</strong>◇：盟约愈密，背盟愈易——因为可背之处愈多。</p>
+<p>盟背而后有"寻盟"。寻者，重也，续也；寻盟之礼，所以续前盟之信。前 546 年盟后，诸侯朝聘相望，是"以礼寻盟"；前 579 年盟后，晋楚寻盟于鄢陵，是"以兵寻盟"。<strong>以礼寻盟者，盟存；以兵寻盟者，盟亡</strong>◇。</p>
+<h2>六 从盟到法：盟誓的衰落与战国的"约"</h2>
+<p>盟之衰，不始于战国，而始于弭（mǐ）兵之后。弭兵使两强分霸，盟变为"两强之约"；两强之约，无须诸侯共守，故盟之公共性衰。至战国，合纵连横，其约束曰"约"，曰"从亲"，不再杀牲歃血，不再诏告明神。<strong>从"盟"到"约"，是从"神"到"力"，从"共守"到"相劫"</strong>◇。</p>
+<p>此变之意义，在于"信"的载体变了：春秋之信，载于神；战国之信，载于质与利。前 546 年"交相见"已是"以利为信"的预演；至战国，"质"为常，"约"为名，而"神"不复见。<strong>盟之亡，不是信的亡，而是信的"形式"的亡</strong>◇。</p>
+<h2>七 附论：盟书的埋藏——侯马、温县与"坎"的仪式</h2>
+<p>传世文献讲盟礼，多言其"文"（载书、盟辞、祝号），少言其"物"。出土盟书补上了这一环。</p>
+<p>1965—1966 年，山西侯马晋国遗址出土大批朱书玉、石片盟书，主盟者一般定为赵鞅（赵简子），年代约在前 497—前 489 之间；1980—1982 年，河南温县出土另一批，主盟者一说为韩氏，年代略早。两批材料皆出于<strong>坑位</strong>，与《周礼·司盟》所记"坎用牲，埋其盟书"的仪式相合；朱书于玉、石，与"载书"的书写方式相合；盟辞中的"诏""祝""殛"等语，与传世载书的"明神殛之"同构<sup class="fn"><a href="#fn-6-5">5</a></sup>。</p>
+<p><strong>盟誓不只是一种文本制度，还是一种埋藏的宗教行为</strong>◇：盟书要埋在坎里，牲要杀在坎上，神要"下视"其文。文本之所以有约束力，一半因为"写在上面"，一半因为"埋在地下"——这是"信"的物质基础。</p>
+<p>但<strong>出土盟书不能直接充当春秋载书的证据</strong>◇。其年代已入春秋末、战国初，主盟者与盟辞性质（宗族内部之盟，非国际之盟）皆与《左传》所载"诸侯之盟"不同。本章用它，只作"礼制残留"的参证（图 6-1），不作实录；此中分寸，即卷二所立"二重证据法"的边界。</p>
+<h2>八 盟、誓、诅、质：四个常被混称的词</h2>
+<p>读春秋，最容易犯的一个错，是把"盟""誓""诅""质"当作同义词。四者相近而不同，其担保机制尤其不同。</p>
+<p><strong>盟</strong>是对等之约：两方或多方杀牲歃血、载书而埋，以明神为共同的见证。盟必有"对方"，也必有"书"与"坎"。</p>
+<p><strong>誓</strong>是一方之约：军旅之誓（《甘誓》《牧誓》之属）是主帅约束部众，不必有对等的另一方，也不杀牲埋书；其担保是军法与刑戮，不是神<sup class="fn"><a href="#fn-6-6">6</a></sup>。</p>
+<p><strong>诅</strong>是单方向神求罚：盟而背之，则诅之；诅不必有对方的同意，甚至不必让对方知道。礼书以"司盟"掌盟、"诅祝"掌诅，分官而治，正见二者之别<sup class="fn"><a href="#fn-6-6">6</a></sup>。</p>
+<p><strong>质</strong>是以人、物为保：交质子、纳质、取质，其担保是"人"而不是"神"。</p>
+<p>四者的担保，分别是<strong>神、刑、神、人</strong>。春秋之世，盟最盛而誓最常（凡出师皆有誓），诅最少而质渐多；至战国，质与利代神与刑，盟遂衰（§六）。</p>
+<p><strong>读传者若把"盟誓"连称当作一事，就会把"以神为质"的盟，误读为"以法为行"的誓</strong>◇。本章所论，专在"盟"；誓、诅、质三者，只作分辨之用，不另立目。</p>
+<h2>九 结论</h2>
+<p>回本章之问。</p>
+<p>其一，盟之所以能约人，不在罚辞，而在"共利"。前 546 年之盟能久，因其"交相见"分利；前 579 年之盟速败，因其"无相加戎"无利可分。<strong>盟者，利之约也，非信之约也</strong>◇。</p>
+<p>其二，盟之程式，是"以神为质"的仪式；其效力，是"以霸为行"的政治。神是象征，霸是执行；象征可颂，执行可违。故盟之存亡，系于霸主之强弱，不系于神之灵否。</p>
+<p>其三，盟之衰落，是"公共性"的衰落。春秋之盟，至少以"同盟"为名；战国之约，直以"相劫"为实。<strong>盟誓体系之亡，是先秦"国际法"之亡</strong>◇，其遗产，是"信"的观念，其残骸，是"约"的形式。</p>
+<h2>表 6-1 盟誓仪式程序</h2>
+<div class="tw"><table><thead><tr>
+<th>序</th><th>仪节</th><th>内容</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>1</td><td>会</td><td>诸侯至会地，定议</td><td>《传》多见</td></tr>
+<tr><td>2</td><td>为载书</td><td>著盟辞，条列义务与罚誓</td><td>襄十一、成十二</td></tr>
+<tr><td>3</td><td>凿坎、杀牲</td><td>地为坎，牲加于上</td><td>《周礼·司盟》</td></tr>
+<tr><td>4</td><td>歃血</td><td>盟者饮牲血，以次先后</td><td>襄二十七"先歃"</td></tr>
+<tr><td>5</td><td>读载书</td><td>北面诏明神</td><td>襄十一</td></tr>
+<tr><td>6</td><td>埋书</td><td>牲上加书，埋于坎</td><td>礼书追述</td></tr>
+<tr><td>7</td><td>飨、宴</td><td>盟毕行飨礼</td><td>襄二十七"宋人享赵文子"</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》襄十一、襄二十七、成十二，参《周礼·司盟》。按：程序多据礼书追述与传文互证，非一时一地之定式。</p>
+<h2>表 6-2 四篇载书辞例比较</h2>
+<div class="tw"><table><thead><tr>
+<th>盟</th><th>年</th><th>正面义务</th><th>罚辞</th><th>罚之内容</th><th>神祇</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>葵丘</td><td>前 651</td><td>"言归于好"</td><td>无</td><td>无</td><td>无</td></tr>
+<tr><td>亳</td><td>前 562</td><td>八条（毋蕴年等）</td><td>有</td><td>失民、队命、亡氏、踣国</td><td>司慎、司盟、山川、群神、先王、先公、七姓十二国之祖</td></tr>
+<tr><td>宋西门</td><td>前 579</td><td>无相加戎、互助、通商、讨不庭</td><td>有</td><td>队师、无克胙国</td><td>明神</td></tr>
+<tr><td>宋西门</td><td>前 546</td><td>交相见（无载书传文）</td><td>无传</td><td>无传</td><td>无传</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》僖九、襄十一、成十二、襄二十七。按：前 546 年盟辞传不载，表中"无传"非"无辞"。</p>
+<h2>图 6-1 载书格式示意</h2>
+<ul class="items"><li>成图：<code>图/图6-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：无地理要素，为文书格式示意。</li><li>要素：题（某年某月，某会于某）、正文（"凡我同盟"以下义务条列）、罚誓（"或间兹命"以下神名与罚辞）、署（盟者国名、名）。</li><li>图例：以框示段落，以箭头示"义务—罚誓"之结构。</li><li>图说：不超过一五〇字。须说明：此图据亳盟、宋西门盟辞归纳，非出土盟书之复原；侯马盟书、温县盟书之格式与此有异，另见卷八。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0579-01</td><td>君盟抑大夫盟</td><td>§四</td></tr>
+<tr><td>KY-0546-01</td><td>"书先晋"经序抑褒贬</td><td>§二</td></tr>
+<tr><td>待立 KY</td><td>亳盟载书之"七姓十二国"何指</td><td>§二、表 6-2</td></tr>
+<tr><td>待立 KY</td><td>侯马盟书与春秋载书之关系</td><td>图 6-1、§七</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以《左传》所载载书为骨，礼书（《周礼·司盟》）只作追述，不作实录。出土盟书（侯马、温县）属战国，本章只作参照，详卷八。</p>
+<p>二，<strong>术语</strong>。"盟"与"诅"有别：盟以结信，诅以加罚；"载书"即盟书；"寻盟"即重申前盟。本章用"盟誓体系"统称之，不用"国际法"为正式术语，只在讨论中以引号标出。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，盟之歃血次序（先歃）与国势之关系，材料零散。其二，神祇名单之地域性，未及细考。其三，战国"约"与春秋"盟"之制度连续性问题，待卷七处理。</p>
+<h2>注</h2>
+<p class="note" id="fn-6-1"><span class="nnum">1</span> 《周礼·秋官·司盟》。孙诒让《周礼正义》，中华书局 1987。此为礼书追述，非春秋实录。</p>
+<p class="note" id="fn-6-2"><span class="nnum">2</span> 《左传》僖公九年。杨伯峻《春秋左传注》（修订本），中华书局 2018。</p>
+<p class="note" id="fn-6-3"><span class="nnum">3</span> 《左传》襄公十一年。同 <sup class="fn"><a href="#fn-6-2">2</a></sup>。</p>
+<p class="note" id="fn-6-4"><span class="nnum">4</span> 《左传》成公十二年。同 <sup class="fn"><a href="#fn-6-2">2</a></sup>。长编见 EV-0579-001。</p>
+<p class="note" id="fn-6-5"><span class="nnum">5</span> 侯马盟书、温县盟书的出土与年代，参山西省文物工作委员会《侯马盟书》（文物出版社，1976）、河南省文物研究所《温县盟书》（《文物》1983 年第 3 期）。二批材料皆属春秋末至战国早期，本章只作参照，详卷六第十二章。</p>
+<p class="note" id="fn-6-6"><span class="nnum">6</span> 《周礼·春官·诅祝》："作盟诅之载辞，以叙国之信用。"《尚书·甘誓》《牧誓》为军旅之誓的早期文本。按：礼书之分官，是追述之制，春秋实际或有出入。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 6-1 绘制；须先定"题—正文—罚誓—署"四段之界。</li>
+<li class="">☐ 待立 KY：亳盟"七姓十二国"；侯马盟书与春秋载书之关系。</li>
+<li class="">☐ 表 6-2 补"前 546 年盟辞"之可能复原（据"交相见"条款）。</li>
+<li class="">☐ 与第五章分工：第五章叙事，本章制度；两章不重出盟辞全文，本章只举其例。</li>
+<li class="">☐ 与卷八"盟书"分工：本章只论春秋，出土盟书归卷八。</li>
+</ul><div class="pager"><a href="#ch5">← 上一章</a><a href="#ch7">下一章 →</a></div></article><article class="chapter" id="ch7"><h1>第 7 章 晋六卿的形成</h1>
+<h2>导言</h2>
+<p>晋之盛，在三军；晋之亡，在六卿。三军者，文公之制；六卿者，春秋晚期之实。前 578 年麻隧之战，晋以八卿之众伐秦；前 514 年，六卿灭祁氏、羊舌氏而分其田；前 453 年，韩、赵、魏三家灭知伯而分晋。一百二十五年间，晋之军制、族制、政制三者交相为用，终使"卿"由"军之将"变为"国之主"。</p>
+<p>本章问三事：其一，卿族如何由"军职"变为"世卿"？其二，君权与卿族之争，何以晋君屡败？其三，六卿格局何以定型于悼公之后，而非更早？</p>
+<h2>一 军制的膨胀：从二军到六军</h2>
+<p>晋之军制，非一日而成。献公作二军（上、下），文公作三军（中、上、下）及三行，景公、厉公之世增新军，至悼公而"四军"、"六军"之名并见。<strong>军数之增，即卿位之增</strong>◇：一军有将、佐，二军则四卿，三军则六卿，四军则八卿。军制每扩一次，卿族即多一次分位之机。</p>
+<p>麻隧之役，传列将佐八人：栾书、荀庚、士燮、郤（xì）锜、韩厥、荀罃、赵旃（zhān）、郤至（表 7-1）。<strong>此八人分属栾、荀（中行）、士（范）、郤、韩、赵六族</strong>◇。若以"军"为序，八人皆卿；若以"族"为序，则栾、荀、士、郤四族最强，韩、赵次之，魏氏尚未显。<strong>"六卿"之名，此时未立；"六族"之实，此时已成</strong>◇（KY-0578-01）。</p>
+<p>军制膨胀之故，不在"备战"，而在"分位"。<strong>军多则位多，位多则族安</strong>◇：晋君以增军为酬功之术，卿族以增军为扩权之阶。此与鲁之"三桓"分三军、郑之"七穆"分政，同一理路：<strong>以制度之扩容，换族之均衡</strong>◇。然扩容有尽，族欲无尽；至六军而无可增，则争起。</p>
+<h2>二 世卿的生成：将佐之位与族之兼并</h2>
+<p>卿之世，非自始而然。春秋之初，晋之卿多异姓之能者，赵衰、狐偃、先轸、胥臣，皆以功举，不以世嗣；至春秋中期，"将佐"之位渐为几家所据，<strong>军职与族职合一</strong>◇：某军之将，常出某族；某族之子，常继某军之佐。</p>
+<p>此合一之机制，有三：</p>
+<p>其一，<strong>军功之世袭化</strong>。鞍之战（前 589）韩厥为司马，其后韩氏世为卿；麻隧（前 578）栾书将中军，其后栾氏世执晋政。<strong>功在军，位在族；一代之功，数世之利</strong>◇。</p>
+<p>其二，<strong>采邑之积累</strong>。卿有采邑，邑有甲兵；甲兵之众，即卿之实力。晋之卿族，各以采邑为根据地：栾氏之曲沃、赵氏之晋阳（后）、韩氏之平阳（后）、魏氏之安邑（后）。<strong>采邑是卿族的"国中之国"</strong>◇。</p>
+<p>其三，<strong>婚姻之联结</strong>。卿族互婚，互为奥援；赵氏之难，韩厥救之；栾氏之乱，范氏讨之。<strong>婚姻是卿族的"隐形同盟"</strong>◇，其合其离，即晋政之张弛。</p>
+<p>三者相济，卿族遂由"君之臣"变为"国之族"。<strong>族之强，不在其位，而在其邑、其兵、其婚</strong>◇。</p>
+<h2>三 下宫之役：赵氏的灭与复</h2>
+<p>前 583 年，晋讨赵氏，灭其族，史称"下宫之役"（成八）。传载：赵庄姬（晋成公之女、赵朔之妻）与赵婴齐通，赵同、赵括放婴齐于齐；庄姬谮（zèn）赵同、赵括于晋侯，曰"将作乱"；栾氏、郤氏为之证；晋侯讨赵氏，杀赵同、赵括，灭其族。赵武从庄姬畜于公宫。后韩厥言于晋侯曰："成季之勋，宣孟之忠，而无后，为善者其惧矣。"晋侯乃复赵武，反其田<sup class="fn"><a href="#fn-7-1">1</a></sup>。</p>
+<p>此役之要，不在"赵氏之冤"，而在<strong>卿族灭族之例自此开</strong>◇：前此，卿虽有罪，不至于族灭；前此，君虽欲讨，不能不问诸卿。下宫之役，君与栾、郤合谋而灭赵，是"君卿合谋"之始；其后厉公杀三郤、悼公灭栾氏，皆循此例。<strong>灭族成为晋政的常规手段</strong>◇。</p>
+<p>赵氏之复，亦见一理：<strong>卿族之"复"，不恃君之恩，而恃他卿之援</strong>◇。韩厥之请，非为赵氏，为"善者其惧"——即为他卿自保之地。<strong>卿族相救，是卿族自保之术</strong>◇。</p>
+<p>《史记·赵世家》载屠岸贾、程婴、公孙杵臼之事，传无其文，后世戏曲演为"赵氏孤儿"。此故事之流行，正见"下宫之役"在后世记忆中的分量；然其情节，不可当史实（待立 KY）。</p>
+<h2>四 厉公之弑：卿族对君权的第一次胜利</h2>
+<p>前 575 年鄢（yān）陵之战，晋败楚，厉公由是骄。前 574 年，厉公杀三郤（郤锜、郤犨（chōu）、郤至），族其族；前 573 年，栾书、中行偃使程滑弑厉公，葬之于翼东门之外，以车一乘<sup class="fn"><a href="#fn-7-2">2</a></sup>。<strong>弑君者，卿也；卿弑君而诸侯不能讨</strong>◇。</p>
+<p>厉公之弑，是晋政的一大转折。前此，君虽弱，犹能诛卿（下宫之役，君与卿合谋）；此后，卿能弑君，而君不能诛卿。<strong>君权之失，不在失德，而在失军</strong>◇：厉公之军，已在栾、荀之手；厉公之杀三郤，是"以君之威，行卿之怨"；及怨尽而威竭，则卿弑之。</p>
+<p>厉公之死，亦见"弑君"之礼的变化：弑君者不以为罪，反以"立君"为功。栾书立悼公（前 573），悼公即位而"始命百官，施舍已责，逮鳏寡，振废滞"，晋复霸<sup class="fn"><a href="#fn-7-3">3</a></sup>。<strong>弑君者立君，立君者专国</strong>◇：此即晋政"卿族共治"之始。</p>
+<h2>五 悼公之世：卿族共治的"黄金时代"</h2>
+<p>悼公之世（前 573—前 558），晋复霸，而霸之实已移于卿。悼公之政，有三事可纪：</p>
+<p>其一，<strong>修法</strong>。悼公"始命百官"，修范武子之法、士蒍之法，作"执秩"之官<sup class="fn"><a href="#fn-7-4">4</a></sup>。</p>
+<p>其二，<strong>和戎</strong>。魏绛和戎，晋得戎之利，而无戎之患<sup class="fn"><a href="#fn-7-5">5</a></sup>。</p>
+<p>其三，<strong>盟诸侯</strong>。前 562 年亳之盟，载书列"毋蕴年、毋壅利、毋保奸、毋留慝（tè）"诸条，晋以盟主之尊，行"共守"之制（第六章§二）。</p>
+<p><strong>悼公之霸，是"卿族共治"的黄金时代</strong>◇：君有霸名，卿有霸实；君以礼乐示诸侯，卿以甲兵争利害。悼公非不知卿之强，然其所以能霸者，正因卿族各有所得，暂相安于"共治"。<strong>共治之安，不在君之能，而在卿之均</strong>◇：均则安，不均则争。</p>
+<h2>六 栾氏之灭与六卿格局的定型</h2>
+<p>前 552 年，栾盈之母栾祁（范宣子之女）与家臣州宾通，惧栾盈之讨，谮栾盈将为乱；范宣子逐栾盈，杀其党；栾盈奔楚，前 550 年自楚入于曲沃，帅曲沃之甲以入绛，败死，栾氏灭<sup class="fn"><a href="#fn-7-6">6</a></sup>。</p>
+<p>栾氏之灭，是六卿格局定型的关键。<strong>栾氏为晋之世卿，执晋政者数世；栾氏灭，则"旧族"尽，而"六卿"之目始可数</strong>◇：韩、赵、魏、范、中行、知，六族并立，无复一族独大。前 514 年，六卿灭祁氏、羊舌氏，分其田为十县，各以子弟为大夫<sup class="fn"><a href="#fn-7-7">7</a></sup>；<strong>晋之公室，至此仅存绛、曲沃</strong>◇。</p>
+<p><strong>六卿之定型，不是"制度设计"，而是"淘汰结果"</strong>◇：栾、郤、祁、羊舌诸族相继而灭，所余者六；六者势均，故相持；相持之久，故定型。<strong>晋之亡，不亡于六卿之强，而亡于六卿之均</strong>◇：均则无主，无主则终并于三家（卷七）。</p>
+<h2>七 附论："世卿"不是"世袭"</h2>
+<p>读晋之六卿，最易犯的错是把"世卿"读成"世官"。</p>
+<p><strong>晋之卿位是流动的</strong>◇：中军将（执政）在栾、韩、荀（中行、智）、范（士）、赵、魏诸族之间更替，更替的契机是军功、政变、弑君、灭族——前 573 年厉公之弑、前 548 年栾氏之灭、前 514 年祁氏羊舌氏之灭，每一次都重排了卿位。<strong>世袭的是"族"，不是"位"</strong>◇：族以采邑、私属、世族声望著称，位则要靠当代的功与势去争。</p>
+<p>由此形成晋国政治的三元结构：<strong>族组织</strong>（宗族、家臣、私兵）、<strong>军政职位</strong>（将佐、大夫）、<strong>采邑经济</strong>（食邑、县）。三者互为条件：无采邑则族不立，无职位则族不显，无族则位不可久。战国以降，编户齐民与官僚制取代采邑与世族，此结构遂解。</p>
+<p><strong>所以六卿政治不是"贵族政治"的简单延续，而是"族"与"位"分离后的新形态</strong>◇。这一分离，正是"礼崩"在晋国最深的一层。</p>
+<h2>八 晋无公族：一次"自断其屏"的改革</h2>
+<p>晋国卿族化最深的一步，不在六卿的坐大，在公族的消失。</p>
+<p>献公之世，桓、庄之族逼，士蒍（wěi）为谋，使群公子相残，又城聚而处之，终"尽杀群公子"<sup class="fn"><a href="#fn-7-8">8</a></sup>。骊姬之乱后，晋又立"诅无畜群公子"之约，公子不得居国内，或出奔，或仕于外<sup class="fn"><a href="#fn-7-8">8</a></sup>。此制一成，晋之公室便再无"屏"：鲁有三桓，郑有七穆，宋有戴、武、宣、穆之族，皆以公族为君之藩篱；晋独以异姓之族为卿，而异姓之族没有"公室"可顾。</p>
+<p><strong>"无公族"不是弱君之因，而是弱君之始</strong>◇：君无同姓之援，则卿之争无可制；卿无公室之累，则其族可专。献公此举本为固君位，而其效适反——<strong>削藩者自削其藩</strong>◇。</p>
+<p>与鲁、郑对看：鲁之三桓强而公室犹存名分，郑之七穆争而伯有之乱可平；晋则一旦六卿相并，君只能"待其自毙"（§六）。</p>
+<h2>九 结论</h2>
+<p>回本章三问。</p>
+<p>其一，卿族由军职变为世卿，机制有三：军功之世袭、采邑之积累、婚姻之联结。<strong>军职是入口，采邑是根基，婚姻是网络</strong>◇；三者具，则卿族成。</p>
+<p>其二，君权屡败，不在君之失德，而在君之失军。下宫之役，君与卿合谋而能灭族；厉公之弑，君欲诛卿而反被弑。<strong>晋君之败，败于"军在手"与"军在卿"之间</strong>◇。</p>
+<p>其三，六卿定型于悼公之后，因悼公之"共治"提供了均势，栾氏之灭清除了旧族，祁、羊舌之灭完成了最后的分割。<strong>六卿非一日而成，乃百余年"扩军—分位—兼并—灭族"之累积</strong>◇。</p>
+<p><strong>晋之六卿，是"军制"长出"族制"，"族制"吃掉"君权"的标本</strong>◇。此一标本，与鲁之三桓、郑之七穆、齐之田氏并观，则知春秋晚期之"政在私门"，非一国一地之偶然，而是封建军制之必然（第八章）。</p>
+<h2>表 7-1 晋卿族源与世系（前 589—前 514）</h2>
+<div class="tw"><table><thead><tr>
+<th>族</th><th>氏</th><th>始祖（春秋中期）</th><th>世系要点</th><th>结局</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>栾</td><td>栾</td><td>栾书（中军将）</td><td>栾书—栾黡—栾盈</td><td>前 550 灭</td></tr>
+<tr><td>郤</td><td>郤</td><td>郤缺、郤克</td><td>郤锜、郤犨、郤至</td><td>前 574 灭</td></tr>
+<tr><td>荀（中行）</td><td>中行</td><td>荀林父</td><td>荀庚—荀偃—荀吴</td><td>前 490 后灭</td></tr>
+<tr><td>荀（知）</td><td>知</td><td>荀首</td><td>荀罃—荀盈—荀跞</td><td>前 453 灭</td></tr>
+<tr><td>士（范）</td><td>范</td><td>士会</td><td>士燮—士匄—士鞅（yāng）</td><td>前 490 后灭</td></tr>
+<tr><td>韩</td><td>韩</td><td>韩厥</td><td>韩起—韩须—韩不信</td><td>三家之一</td></tr>
+<tr><td>赵</td><td>赵</td><td>赵衰、赵盾</td><td>赵朔—赵武—赵成—赵鞅</td><td>三家之一</td></tr>
+<tr><td>魏</td><td>魏</td><td>魏犨、魏绛</td><td>魏舒—魏侈</td><td>三家之一</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》成十三、襄二十一、昭二十八。按：世系只列与本章相关者，非全谱；"荀"分中行、知二氏，同出荀氏。</p>
+<h2>表 7-2 晋执政与大事（前 578—前 514）</h2>
+<div class="tw"><table><thead><tr>
+<th>年</th><th>执政</th><th>大事</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>前 578</td><td>栾书</td><td>麻隧之战，八卿伐秦</td><td>成十三</td></tr>
+<tr><td>前 575</td><td>栾书</td><td>鄢陵之战，败楚</td><td>成十六</td></tr>
+<tr><td>前 574</td><td>栾书</td><td>厉公杀三郤</td><td>成十七</td></tr>
+<tr><td>前 573</td><td>栾书</td><td>弑厉公，立悼公</td><td>成十八</td></tr>
+<tr><td>前 562</td><td>荀罃</td><td>亳之盟</td><td>襄十一</td></tr>
+<tr><td>前 552</td><td>范匄</td><td>逐栾盈</td><td>襄二十一</td></tr>
+<tr><td>前 550</td><td>范匄</td><td>栾氏灭</td><td>襄二十三</td></tr>
+<tr><td>前 546</td><td>赵武</td><td>宋之盟（弭（mǐ）兵）</td><td>襄二十七</td></tr>
+<tr><td>前 514</td><td>韩起</td><td>灭祁氏、羊舌氏</td><td>昭二十八</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》成十三至昭二十八。按：执政之名，传或言"将中军"，或言"为政"，表中统一为"执政"。</p>
+<h2>图 7-1 晋卿族世系示意</h2>
+<ul class="items"><li>成图：<code>图/图7-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：无地理要素，为世系示意图。</li><li>要素：八族横列，每族以一行示祖—父—子三代；年代轴示灭年；灭族者以×标，韩、赵、魏以实心框标。</li><li>图例：实线示父子相承，虚线示旁支（图中省）；"前 550"等示灭年。</li><li>图说：不超过一五〇字。须说明：此图为世系示意，非严格谱牒；荀氏分中行、知二支，图中以分叉示。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0578-01</td><td>麻隧八卿与"六卿"之名</td><td>§一、表 7-1</td></tr>
+<tr><td>KY-0578-02</td><td>吕相绝秦辞之性质</td><td>§一</td></tr>
+<tr><td>待立 KY-0583</td><td>下宫之役与"赵氏孤儿"</td><td>§三</td></tr>
+<tr><td>待立 KY-0573</td><td>厉公之弑的主谋与弑君之礼</td><td>§四</td></tr>
+<tr><td>待立 KY-0514</td><td>祁氏、羊舌氏之灭与十县之分</td><td>§六</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以《左传》成十三至昭二十八为骨；《史记·晋世家》《赵世家》只作参照，其异说入待立考异。军制之具体增损（何时作六军），传无明文，本章不作强断。</p>
+<p>二，<strong>术语</strong>。"卿"指晋之军政长官（将、佐），"世卿"指其位世袭之族；"六卿"是后起之名，本章用于前 550 年后之格局，前此称"八卿"或"诸卿"。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，晋军数增损的年代序列，材料零散。其二，下宫之役的年代（前 583 抑前 587），有异说。其三，六卿与"三军"之关系，至战国如何变为"三家"，待卷七。</p>
+<h2>注</h2>
+<p class="note" id="fn-7-1"><span class="nnum">1</span> 《左传》成公八年。杨伯峻《春秋左传注》（修订本），中华书局 2018。长编见 EV-0578-001 相关条。</p>
+<p class="note" id="fn-7-2"><span class="nnum">2</span> 《左传》成公十七年、十八年。同 <sup class="fn"><a href="#fn-7-1">1</a></sup>。</p>
+<p class="note" id="fn-7-3"><span class="nnum">3</span> 《左传》成公十八年。同 <sup class="fn"><a href="#fn-7-1">1</a></sup>。</p>
+<p class="note" id="fn-7-4"><span class="nnum">4</span> 《左传》成公十八年。同 <sup class="fn"><a href="#fn-7-1">1</a></sup>。</p>
+<p class="note" id="fn-7-5"><span class="nnum">5</span> 《左传》襄公四年。同 <sup class="fn"><a href="#fn-7-1">1</a></sup>。</p>
+<p class="note" id="fn-7-6"><span class="nnum">6</span> 《左传》襄公二十一、二十三年。同 <sup class="fn"><a href="#fn-7-1">1</a></sup>。</p>
+<p class="note" id="fn-7-7"><span class="nnum">7</span> 《左传》昭公二十八年。同 <sup class="fn"><a href="#fn-7-1">1</a></sup>。</p>
+<p class="note" id="fn-7-8"><span class="nnum">8</span> 《左传》庄公二十三年至二十五年士蒍事；僖公五年"诅无畜群公子"；并《史记·晋世家》。按："尽杀群公子"的范围与年代，旧说多据《晋世家》系于献公，与《左传》分见庄、僖之间者不同，此从《左传》。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 7-1 绘制；须先定八族世次之年代下限。</li>
+<li class="">☐ 待立 KY-0583（下宫之役年代与赵氏孤儿）、KY-0573（厉公之弑）、KY-0514（十县之分）。</li>
+<li class="">☐ 表 7-1 补"魏氏"世系之早期（魏犨至魏绛）。</li>
+<li class="">☐ 前 583、前 573 专年长编待补，补后回填本章注。</li>
+<li class="">☐ 与第八章分工：本章只论晋，鲁三桓归第八章；两章以"军制—族制"为共同线索，不互抄。</li>
+</ul><div class="pager"><a href="#ch6">← 上一章</a><a href="#ch8">下一章 →</a></div></article><article class="chapter" id="ch8"><h1>第 8 章 鲁三桓与"初税亩"</h1>
+<h2>导言</h2>
+<p>前 594 年春，鲁"初税亩"。同一部经，又书前 590 年"作丘甲"、前 483 年"用田赋"。三事相隔百余年，而同属"由藉到税"的转轨。与之并行者，是三桓的崛起：季孙、叔孙、孟孙三家，出桓公之后，分鲁三军，四分公室，终至前 517 年昭公出奔，鲁君寄居于外，八年后死于乾侯。</p>
+<p>本章问三事：其一，"初税亩"是税制改革，还是军赋改革？其二，三桓何以能分公室，而鲁君不能制？其三，税制与族制之间，有何内在关联？</p>
+<h2>一 三桓之出：桓公三子与"三家"的生成</h2>
+<p>鲁桓公有三子：庆父、叔牙、季友。庆父弑闵公（前 660），出奔莒，后归而死，其子公孙敖为孟孙氏（亦曰仲孙氏）；叔牙之后为叔孙氏；季友之后为季孙氏。三家皆桓公之孙，故曰"三桓"（《左传》文十五、昭三十二）<sup class="fn"><a href="#fn-8-1">1</a></sup>。</p>
+<p><strong>三桓之"桓"，是宗法之名，也是政治之资</strong>◇：三家以"桓公之后"自别于群公子，以"同出公室"自固于鲁国。<strong>宗法上的"别子为祖"，成了政治上的"三家分鲁"</strong>◇。</p>
+<p>三家之起，不在同一时。庆父之乱（前 662—前 660）是孟孙之始；叔牙之死（前 662）是叔孙之始；季友之相僖公（前 659—前 627）是季孙之始。至前 6 世纪，季氏最强，叔孙次之，孟孙又次之。<strong>三桓非"三足鼎立"，而是"季氏为主，二家为辅"</strong>◇。</p>
+<h2>二 宣公之立：公室空心化的开端</h2>
+<p>前 609 年，鲁文公卒。襄仲（公子遂）杀太子恶及公子视，立宣公（文公之庶子，母敬嬴（yíng）），是为"杀適立庶"（《左传》文十八）<sup class="fn"><a href="#fn-8-2">2</a></sup>。宣公之立，实赖襄仲与三桓之默许；<strong>君之立，出于臣，则君之政，亦出于臣</strong>◇。</p>
+<p>宣公之世，季文子（季孙行父）为政。文子相宣、成、襄三君，历三十余年，卒于前 568 年（襄五）。传称其"妾不衣帛，马不食粟"，"无衣帛之妾，无食粟之马"<sup class="fn"><a href="#fn-8-3">3</a></sup>。<strong>文子之俭，是卿族"以德自饰"的典型</strong>◇：其俭在身，其政在族；身俭而族富，正是世卿之常态。</p>
+<p>宣公之世，公室已空。<strong>鲁之"公室"，自宣公以后，名存而实亡</strong>◇：军赋出于三家，政令出于季氏，君惟主祭祀、朝聘、婚嫁而已。</p>
+<h2>三 初税亩：履亩而税（前 594）</h2>
+<p>宣公十五年春，"初税亩"。传曰："初税亩，非礼也。谷出不过藉，以丰财也。"<sup class="fn"><a href="#fn-8-4">4</a></sup></p>
+<p>"藉"者，借民力以耕公田，公田之入归公，是为"藉法"。初税亩者，不问公田私田，按亩征谷。<strong>"初"字最重</strong>◇：前此无此制，此后为常制；一"初"字，是制度史的分水岭。</p>
+<p>其性质，有税制、军赋、局部调整三说（KY-0594-01）。本章取"税制改革为主"：传以"谷出"为言，所论是田租，不是军赋；且"初税亩"与"作丘甲"分书，若为一事，不当分书。</p>
+<p><strong>税亩之实质，是"税及私田"</strong>◇。私田之存在，非税亩所造；税亩所造者，是"私田亦在税基之内"这一事实。<strong>国家承认私田，不是为了保护私田，而是为了征它的税</strong>◇。此一"承认"，客观上使私田合法化，客观上使井田制失去存在的必要——但这是结果，不是动机。</p>
+<p>传讥"非礼"，其义在"舍藉法"：藉法之礼，是"先公后私"，是"民之力先尽于公田"；税亩之制，是"先私后公"，是"民之谷先入于私廪，而后以什一输公"。<strong>礼之所系，是"先后"；税之所系，是"多少"</strong>◇。以"多少"代"先后"，即所谓"礼崩"。</p>
+<h2>四 作丘甲：军赋的摊派（前 590）</h2>
+<p>成公元年三月，"作丘甲"。传曰："为齐难故，作丘甲。"<sup class="fn"><a href="#fn-8-5">5</a></sup> 杜注："丘，十六井，出戎马一匹、牛三头；今使丘出甲，是增赋也。"<sup class="fn"><a href="#fn-8-6">6</a></sup></p>
+<p>"作丘甲"者，以丘为单位出甲士、甲具。<strong>丘甲之"作"，是军赋的"定额化"与"普遍化"</strong>◇：前此，军赋依井田之制，由"甸"（六十四井）出甲；今以"丘"（十六井）出甲，单位缩小，负担加重。</p>
+<p>其动因，明言"为齐难"：前 589 年鞍之战，鲁以晋师败齐，齐怨未解；鲁惧齐之报，故增军赋。<strong>军赋之增，因外患；外患之来，因鞍战；鞍战之起，因齐之伐鲁</strong>◇。一环扣一环，而鲁之公室，在这条链上只是"出赋"的名目，真正"出甲"的，是三家的采邑。</p>
+<p><strong>丘甲之制，使"军赋"与"采邑"合流</strong>◇：谁有采邑，谁出甲兵；谁出甲兵，谁有军权。三桓之强，正强在此。</p>
+<h2>五 三分公室（前 562）与四分公室（前 537）</h2>
+<p>襄公十一年，季武子将作三军，"三分公室而各有其一"（《左传》襄十一）<sup class="fn"><a href="#fn-8-7">7</a></sup>。<strong>"三分公室"，是把"公室之军"变为"三家之军"</strong>◇：三军之赋，三家各征其一；军之将佐，三家各出其人。鲁君之名，犹在盟主之列；鲁君之军，已无一人。</p>
+<p>昭公五年，又"四分公室，季氏择二焉，二子各一"（《左传》昭五）<sup class="fn"><a href="#fn-8-8">8</a></sup>。<strong>自三分而至四分，季氏由"一"而至"二"</strong>◇：四分者，非均分，乃"季氏得半，二家各得四之一"。鲁之公室，至此仅存"贡赋"之名。</p>
+<p>三分、四分，皆以"军"为名，以"赋"为实。<strong>鲁之"军制改革"，实为"族产分割"</strong>◇。此与晋之"扩军分位"（第七章）同一理路：军制是壳，族制是核；壳可增可减，核则日益。</p>
+<h2>六 附论："公室"——一个财政概念</h2>
+<p>"公室"在本章反复出现，须先界定：它不是"国家"的同义词，而是<strong>国君直接掌握的土地、赋税、军徒与器用</strong>◇。公田、山泽之利、市征、公徒，合为公室；卿大夫之采邑、私属，则为"家"。</p>
+<p>三桓之强，不在名位，而在"分公室"：前 562 年"三分公室"，前 537 年"四分公室"，分的都是公室的军赋与土田收入。<strong>"礼崩"在鲁国，表现为一个财政实体的被切分</strong>◇，而不是一场政变。</p>
+<p>鲁之所以未被一族所篡（不像晋之三家、齐之田氏），在于三家势均而互制；但代价是公室空心化。昭公之出（前 517），不过是一个已经空了的公室最后一次挣扎。读春秋晚期的鲁国，须先分清"公室—家—私邑"三层，否则"君弱臣强"四字便落不到实处。</p>
+<h2>七 昭公之出（前 517）：君权的最后一搏</h2>
+<p>昭公二十五年，昭公伐季氏。起因是季平子与郈（hòu）昭伯斗鸡，季氏侵郈氏之宅；昭公怒，遂伐季氏，杀郈昭伯，攻季氏之门。叔孙、孟孙救季氏，三家共攻公；昭公奔齐，后如晋，晋不纳，居于乾侯，前 510 年卒于乾侯（《左传》昭二十五至三十二）<sup class="fn"><a href="#fn-8-9">9</a></sup>。</p>
+<p><strong>昭公之败，不在"伐季氏"之失策，而在"无军"</strong>◇：昭公所恃者，郈氏、臧氏之众，及"公徒"数百人；三桓所恃者，三军之赋、三家之甲。以数百人攻三家之军，虽有名，必败。</p>
+<p>昭公之出，是鲁君权的最后一搏。此后鲁君不复能制三家；至悼公之世，鲁君"如小侯"（《史记·鲁世家》）。<strong>鲁之亡，不亡于三家之强，而亡于公室之无军</strong>◇。此与晋之"君失军而卿弑君"（第七章§四），同一结局。</p>
+<h2>八 税、赋、役：三变的分野</h2>
+<p>本章三事，读者最易并作"一次改革"。其实可分三层看。</p>
+<p><strong>初税亩（前 594）动的是"租"</strong>：履亩而税，税基由公田扩及私田。所变者是"征什么"。</p>
+<p><strong>作丘甲（前 590）动的是"赋"</strong>：以一丘为单位出甲士、备车马，军赋的承担单位由"甸"下移到"丘"。所变者是"谁出、出多少"。</p>
+<p><strong>用田赋（前 483）把两者并到同一亩田上</strong>：田有定籍，籍有定赋，租与赋同出于田。所变者是"以何为据"<sup class="fn"><a href="#fn-8-7">7</a></sup>。</p>
+<p>三层递进，可见一条线索：<strong>国家征取的对象，由"人"转向"地"</strong>◇。藉法时代，问的是"谁耕公田"；丘甲时代，问的是"哪一丘出甲"；田赋时代，只问"哪一亩田"。人隐于田后，田显于人前——编户齐民之制，其端在此。</p>
+<p>哀公十一年，季康子使冉有访诸孔子，孔子"不对"，私谓冉有曰"君子之行也，度于礼……敛从其薄"<sup class="fn"><a href="#fn-8-7">7</a></sup>。<strong>孔子所争，不是"赋"之有无，是"度"之存亡</strong>◇：有度则取民有节，无度则虽以军国为名，亦为聚敛。三桓之增赋，正在"度"上开的口子。</p>
+<h2>九 结论</h2>
+<p>回本章三问。</p>
+<p>其一，"初税亩"是税制改革，不是军赋改革；其核心是"税及私田"，其后果是井田制的名存实亡。传之"非礼"，讥其"舍藉法"，非讥其"增税"。</p>
+<p>其二，三桓之分鲁，机制与晋之六卿同：军赋出于采邑，采邑出于世卿；世卿既强，则公室之军变为三家之军。<strong>鲁君之失，失在"以军赋委三家"</strong>◇。</p>
+<p>其三，税制与族制的关系，是"互为因果"：税亩使私田合法，私田使采邑增殖，采邑使族强；族强则又推动"丘甲""田赋"以增军费。<strong>税制之变，是族制之变的财政面；族制之变，是税制之变的权力面</strong>◇。</p>
+<p>鲁之三桓与晋之六卿，是同一过程的两地标本：<strong>封建军制之内，长出"世卿"；世卿之强，吃掉"公室"</strong>◇。此一过程，至战国而完成（卷七）。</p>
+<h2>表 8-1 鲁三桓世系（前 609—前 510）</h2>
+<div class="tw"><table><thead><tr>
+<th>族</th><th>氏</th><th>世系要点</th><th>执政</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>季孙</td><td>季孙</td><td>季友—季文子（行父）—季武子（宿）—季平子（意如）—季桓子（斯）</td><td>文子、武子、平子相继为政</td></tr>
+<tr><td>叔孙</td><td>叔孙</td><td>叔牙—叔孙戴伯—叔孙穆子（豹）—叔孙昭子（婼）</td><td>穆子、昭子为卿</td></tr>
+<tr><td>孟孙</td><td>孟孙（仲孙）</td><td>庆父—公孙敖（孟穆伯）—孟献子（蔑）—孟僖子（貜）—孟懿子（何忌）</td><td>献子、懿子为卿</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》文十五、宣十八、襄十一、昭五、昭二十五。按：世系只列与本章相关者；季氏执政最久，故列五世。</p>
+<h2>表 8-2 鲁赋制改革三阶段</h2>
+<div class="tw"><table><thead><tr>
+<th>年</th><th>事</th><th>内容</th><th>动因</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>前 594</td><td>初税亩</td><td>履亩而税，税及私田</td><td>私田增殖，藉法失效</td><td>宣十五</td></tr>
+<tr><td>前 590</td><td>作丘甲</td><td>以丘出甲，单位缩小</td><td>"为齐难"</td><td>成元</td></tr>
+<tr><td>前 483</td><td>用田赋</td><td>按田亩出军赋</td><td>吴楚之争，军费</td><td>哀十二</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》宣十五、成元、哀十二，参杜预注。按：三事"同向而异源"（KY-0594-02），非一以贯之的单一改革。</p>
+<h2>图 8-1 鲁公室与三桓权力消长示意</h2>
+<ul class="items"><li>成图：<code>图/图8-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：无地理要素，为时序示意。</li><li>要素：横轴为年（前 609—前 510），纵轴为"公室—三桓"之权力比；标出前 594、590、562、537、517 五个节点。</li><li>图例：实线示公室，虚线示三桓合计，点线示季氏。</li><li>图说：不超过一五〇字。须说明：权力比不可量化，图中只示趋势与节点；前 517 后公室线近于零，非"无君"，乃"无军"。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0594-01</td><td>"初税亩"的性质</td><td>§三</td></tr>
+<tr><td>KY-0594-02</td><td>税亩、丘甲、田赋是否一系</td><td>§三、表 8-2</td></tr>
+<tr><td>待立 KY</td><td>三桓"三分公室"之年与"作三军"之关系</td><td>§五</td></tr>
+<tr><td>待立 KY</td><td>昭公出奔的起因（斗鸡之说）</td><td>§七</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以《左传》宣十五至昭三十二为骨；《史记·鲁世家》只作参照。初税亩之税率、税基，传无明文，本章不作定量推断。</p>
+<p>二，<strong>术语</strong>。"藉"指借民力耕公田的旧制；"税"指按亩征谷；"赋"指军赋。"三桓"是后起之称，本章用于前 6 世纪以后，前此称"三家"或"桓族"。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，"三分公室"究竟是"三分军赋"还是"三分土地"，旧解不一。其二，昭公出奔之年与"斗鸡"之事的真实性，待考。其三，鲁之"用田赋"与三桓之关系，待卷七。</p>
+<h2>注</h2>
+<p class="note" id="fn-8-1"><span class="nnum">1</span> 《左传》文公十五年、昭公三十二年。杨伯峻《春秋左传注》（修订本），中华书局 2018。</p>
+<p class="note" id="fn-8-2"><span class="nnum">2</span> 《左传》文公十八年。同 <sup class="fn"><a href="#fn-8-1">1</a></sup>。</p>
+<p class="note" id="fn-8-3"><span class="nnum">3</span> 《左传》襄公五年。同 <sup class="fn"><a href="#fn-8-1">1</a></sup>。</p>
+<p class="note" id="fn-8-4"><span class="nnum">4</span> 《春秋》《左传》宣公十五年。同 <sup class="fn"><a href="#fn-8-1">1</a></sup>。长编见 EV-0594-001。</p>
+<p class="note" id="fn-8-5"><span class="nnum">5</span> 《左传》成公元年。同 <sup class="fn"><a href="#fn-8-1">1</a></sup>。</p>
+<p class="note" id="fn-8-6"><span class="nnum">6</span> 杜预注，见《春秋左传正义》成公元年。按：杜注"丘十六井"之说，与《司马法》"四井为邑，四邑为丘"合，然是否春秋鲁制，待考。</p>
+<p class="note" id="fn-8-7"><span class="nnum">7</span> 《春秋》宣十五"初税亩"、成元"作丘甲"、哀十二"用田赋"；《左传》哀公十一年季康子使冉有访孔子一节。按：三事是否"一系"，旧有异说（KY-0594-02），本章只就"征取对象下移"立论，不主"一次改革"之说。</p>
+<p class="note" id="fn-8-7"><span class="nnum">7</span> 《左传》襄公十一年。同 <sup class="fn"><a href="#fn-8-1">1</a></sup>。</p>
+<p class="note" id="fn-8-8"><span class="nnum">8</span> 《左传》昭公五年。同 <sup class="fn"><a href="#fn-8-1">1</a></sup>。</p>
+<p class="note" id="fn-8-9"><span class="nnum">9</span> 《左传》昭公二十五至三十二年。同 <sup class="fn"><a href="#fn-8-1">1</a></sup>。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 8-1 绘制；须先定五个节点之"权力比"取值（示意即可）。</li>
+<li class="">☐ 待立 KY：三分公室之年与作三军；昭公出奔起因。</li>
+<li class="">☐ 表 8-2 补"用田赋"之传文与注。</li>
+<li class="">☐ 前 590、前 562、前 537、前 517 专年长编待补，补后回填本章注。</li>
+<li class="">☐ 与第七章分工：第七章晋，本章鲁；两章以"军制—族制"为共同线索，结论互见而不互抄。</li>
+</ul><div class="pager"><a href="#ch7">← 上一章</a><a href="#ch9">下一章 →</a></div></article><article class="chapter" id="ch9"><h1>第 9 章 郑子产铸刑书</h1>
+<h2>导言</h2>
+<p>前 536 年三月，郑人铸刑书于鼎。这是春秋史上第一次把"刑"铸在鼎上、示于国人。叔向自晋诒书，责以"弃礼"；子产复书，答以"救世"。九年后，晋亦铸刑鼎，著范宣子之刑书；孔子闻之，叹"晋其亡乎，失其度矣"。</p>
+<p>本章问三事：其一，子产何以在郑铸刑书？其二，叔向所争者，是"法"还是"礼"？其三，铸刑书之后，郑之治如何，晋之效如何，孔子之评又如何？</p>
+<h2>一 郑之困境：两属之国与七穆之争</h2>
+<p>郑处晋楚之间，为"两属之国"。前 546 年弭（mǐ）兵，"交相见"使郑两朝晋楚（第五章§四）；朝聘之繁，兵役之重，皆萃于郑。<strong>郑之困，不在外患，而在"两属"</strong>◇：两属则两事，两事则两赋；赋重则民困，民困则政乱。</p>
+<p>郑之内政，又有"七穆"之争。七穆者，穆公之后：子展（罕氏）、子西（驷氏）、子产（国氏）、伯有（良氏）、子大叔（游氏）、子石（印氏）、子皮（丰氏）之族。<strong>七穆共政，而无一人能独断</strong>◇：政出多门，则令不行；令不行，则狱讼滋。</p>
+<p>子产之政，正起于此。<strong>郑之病在"无定法"，故子产以"定法"治之</strong>◇。</p>
+<h2>二 子产为政（前 543）：田洫、庐井与"谤政"</h2>
+<p>襄公三十年，子皮授子产政。子产辞曰："国小而逼，族大宠多，不可为也。"子皮曰："虎帅以听，谁敢犯子？子善相之。"<sup class="fn"><a href="#fn-9-1">1</a></sup> 子产为政，先定制度："使都鄙有章，上下有服，田有封洫，庐井有伍。大人之忠俭者，从而与之；泰侈者，因而毙之。"<sup class="fn"><a href="#fn-9-1">1</a></sup></p>
+<p>"田有封洫"，是正疆界、通沟洫；"庐井有伍"，是定民居、编什伍。<strong>二者皆"定"字诀</strong>◇：定田界，则争田之讼息；定民居，则逃徙之弊止。<strong>子产之治，先"定"而后"信"</strong>◇。</p>
+<p>其初，舆人谤之："取我衣冠而褚之，取我田畴而伍之；孰杀子产，吾其与之。"三年之后，又诵之："我有子弟，子产诲之；我有田畴，子产殖之。子产而死，谁其嗣之？"<sup class="fn"><a href="#fn-9-1">1</a></sup> <strong>谤与诵，三年而变</strong>◇：非民之易变，乃政之见效。<strong>子产之"谤政"，是"不以谤止政"的样本</strong>◇。</p>
+<p>又，郑人游于乡校，以论执政。然明请毁乡校，子产曰："何为？夫人朝夕退而游焉，以议执政之善否。其所善者，吾则行之；其所恶者，吾则改之。是吾师也，若之何毁之？"<sup class="fn"><a href="#fn-9-2">2</a></sup> <strong>乡校之存，是"谤政"的制度化</strong>◇：谤言有处可发，则怨气有处可泄；怨气泄于校，则不泄于狱。</p>
+<h2>三 铸刑书（前 536）：鼎上的"常法"</h2>
+<p>昭公六年三月，"郑人铸刑书"<sup class="fn"><a href="#fn-9-3">3</a></sup>。铸刑书于鼎，是以鼎为"法之载体"：鼎者，国之重器，铸于鼎，则法为"国之公器"，非"吏之私藏"。<strong>"铸"之义，不在"刻"，而在"公"</strong>◇：前此，刑辟在官府，民不得见；此后，刑辟在鼎，民得而见之。</p>
+<p>刑书之内容，传不载。杜注谓"铸刑书于鼎，以为国之常法"<sup class="fn"><a href="#fn-9-4">4</a></sup>。<strong>"常法"二字，是刑书的性质</strong>◇：常者，不迁之谓；法者，公布之谓。前此之"刑"，因事而制，故曰"议事以制"；此后之"刑"，著于鼎，故曰"常法"。</p>
+<p>其性质，有成文法、刑罚汇编、行政禁令三说（KY-0536-01）。本章取"成文法公布"为断，而以"以刑为主"为限定：<strong>刑书所公布者，是"刑"，不是"礼"</strong>◇；然其"公布"之形式，已越出"礼"的范围——礼不下庶人，刑书则示庶人。</p>
+<h2>四 叔向诒书：礼的抗议</h2>
+<p>刑书既铸，叔向使诒子产书，曰：</p>
+<blockquote>始吾有虞于子，今则已矣。昔先王议事以制，不为刑辟，惧民之有争心也。……民知有辟，则不忌于上，并有争心，以征于书，而徼幸以成之，弗可为矣。……<sup class="fn"><a href="#fn-9-3">3</a></sup></blockquote>
+<p>叔向之论，可分三层。<strong>其一，"先王议事以制"</strong>：先王不预立刑辟，而因事制刑；刑在"议"中，不在"书"中。<strong>其二，"惧民之有争心"</strong>：民知有定法，则据法以争，争则"不忌于上"。<strong>其三，"征于书而徼幸"</strong>：民知法之条文，则钻条文之隙，以徼幸于免罪。</p>
+<p><strong>叔向所惧者，不是"法"，而是"法"取代"礼"之后的"争"</strong>◇。礼治之下，民"畏上"而不"争法"；法治之下，民"争法"而不"畏上"。<strong>"畏上"与"争法"，是两种秩序</strong>◇：前者靠"敬"，后者靠"信"。叔向主"敬"，子产主"信"。</p>
+<h2>五 子产复书："吾以救世"</h2>
+<p>子产复书曰："若吾子之言，侨不佞，不能及子孙，吾以救世也。"<sup class="fn"><a href="#fn-9-3">3</a></sup></p>
+<p>此十六字，是春秋政治思想史上最要紧的答语之一。<strong>"不能及子孙"，是自认刑书为"一时之制"</strong>◇：子产不谓刑书为"万世之法"，只谓为"救郑之亟"。<strong>"吾以救世"，是自认"救"重于"礼"</strong>◇：郑之世，非"礼"所能救；救之之道，在"定法"。</p>
+<p>子产之答，不辩"礼"之当否，只辩"救"之缓急。<strong>此一"缓急"之辨，正是"礼治"向"法治"过渡的心理起点</strong>◇：当"礼"不能救世，则"法"为"救世"之器；器成而礼退，非一日之功，然其始在此。</p>
+<h2>六 附论：坏馆垣——小国的外交辞令</h2>
+<p>铸刑书是子产"以制度自保"的一手；同一逻辑，也见于他对晋的外交。</p>
+<p>前 542 年（一说前 541），子产相郑伯如晋，晋以鲁丧为由不见。子产使尽坏馆垣以纳车。晋之士文伯让之，子产对曰："敝邑褊小，介于大国之间……"继而引晋文公之霸业："宫室卑庳，无观台榭，以崇大诸侯之馆"，而"今铜鞮之宫数里，而诸侯舍于隶人之室"<sup class="fn"><a href="#fn-9-8">8</a></sup>。晋侯闻之，见郑伯，礼而归之。</p>
+<p><strong>"辞"是弱国的武器</strong>◇。子产的逻辑不是抗议，而是"以晋之礼责晋"：你不修馆，是你失礼；我坏垣纳车，是不得已。<strong>用对方的规范反制对方</strong>◇，此即春秋外交辞令的精义。同一年，子产在晋争"承贡"之序，亦用此法。</p>
+<p>铸刑书与坏馆垣，一内一外，看似两事，其实是同一判断：<strong>在实力不足时，把冲突转化为"规则之争"</strong>◇。子产之所以被后世推为"春秋第一政治家"，不在其能强郑，而在其能把弱国的空间用到极处。</p>
+<h2>七 刑书之后：郑之治、晋之效与孔子之评</h2>
+<p>刑书之后，郑之治如何？传无"刑书行而郑大治"之明文，然有子产"为政以德"之迹：前 522 年子产卒，"孔子闻之，出涕曰：'古之遗爱也'"<sup class="fn"><a href="#fn-9-5">5</a></sup>。<strong>"遗爱"二字，是孔子对子产的总评</strong>◇：孔子不赞其"铸刑书"，而赞其"爱人"。</p>
+<p>前 513 年，晋铸刑鼎，著范宣子之刑书。孔子曰："晋其亡乎！失其度矣。……贵贱无序，何以为国？"<sup class="fn"><a href="#fn-9-6">6</a></sup> 蔡史墨曰："范氏、中行氏其亡乎！……"<sup class="fn"><a href="#fn-9-6">6</a></sup> <strong>晋之效郑，而孔子之评异</strong>◇：评郑曰"遗爱"，评晋曰"失度"——非孔子厚郑薄晋，乃郑之刑书出于"救世"，晋之刑鼎出于"专政"。<strong>同一制度，其义随其"谁为之"而变</strong>◇。</p>
+<p>子产之政，又有"宽猛"之论。前 522 年，子产有疾，谓子大叔曰："我死，子必为政。唯有德者能以宽服民，其次莫如猛。夫火烈，民望而畏之，故鲜死焉；水懦弱，民狎而玩之，则多死焉。故宽难。"<sup class="fn"><a href="#fn-9-7">7</a></sup> 子大叔为政，不忍猛而宽，郑国多盗，取人于萑苻之泽；子大叔悔之。仲尼曰："善哉！政宽则民慢，慢则纠之以猛；猛则民残，残则施之以宽。宽以济猛，猛以济宽，政是以和。"<sup class="fn"><a href="#fn-9-7">7</a></sup></p>
+<p><strong>"宽猛相济"，是孔子对子产之学的总结，也是"礼法"二系在春秋末的合流</strong>◇：宽者，礼也；猛者，法也；相济者，非"礼法并列"，乃"以礼为体，以法为用"。</p>
+<h2>八 竹刑与邓析：成文法的"下游"</h2>
+<p>子产铸刑书（前 536）之后三十余年，郑又有"竹刑"。</p>
+<p>邓析者，郑之辩士，《吕氏春秋》说他"操两可之说，设无穷之辞"<sup class="fn"><a href="#fn-9-9">9</a></sup>，教民讼、代民讼。定公九年（前 501），郑驷歂（chuǎn）杀邓析，而用其竹刑<sup class="fn"><a href="#fn-9-9">9</a></sup>。</p>
+<p>两处记载不同：一云子产杀邓析，一云驷歂杀之。<strong>异说本身即史料</strong>◇：后人把"杀辩士"归到"铸刑书"的子产头上，是因为在两套叙事里，成文法与讼师本就该是一对；而《左传》所记，杀之者恰是"用其书"的人。</p>
+<p><strong>"杀其人而用其书"，是成文法最典型的下场</strong>◇：法一旦写定，便与作者分离；统治者要的是"常法"的稳定，不要"辩士"的活跃。子产铸刑书为"救世"，而救世之法的下游，是讼师的繁荣，也是讼师的被杀。</p>
+<p><strong>法与"法之技术"分离，是战国法家的前夜</strong>◇：后来的《法经》、"以吏为师"，都是把"解释权"收归官府——与郑之杀邓析同一逻辑。<strong>成文法给社会以"可预期"，也给统治者以"可控"，两者从一出生就互相拉扯</strong>◇。</p>
+<h2>九 结论</h2>
+<p>回本章三问。</p>
+<p>其一，子产铸刑书，起于郑之"两属"与"七穆"。两属则赋重，七穆则政分；政分而无定法，故以"常法"定之。<strong>刑书是"弱国之自救"，不是"强国之立法"</strong>◇。</p>
+<p>其二，叔向所争者，是"礼"而非"法"。其言"议事以制"，所重者在"制"；其惧"民知有辟"，所惧者在"争"。<strong>叔向之礼，是"敬"的秩序；子产之法，是"信"的秩序</strong>◇。二者非"是非"之争，乃"缓急"之争。</p>
+<p>其三，郑之刑书，晋效之而义变；孔子评郑曰"遗爱"，评晋曰"失度"，而其"宽猛相济"之论，则合礼法为一。<strong>铸刑书之意义，不在"中国第一部成文法"，而在"法从礼出"的第一步</strong>◇。</p>
+<p><strong>子产之"救世"，救的是"郑"，开出的是"法"</strong>◇。此一"开出"，至战国而大成（卷七），而其"救世"之心，则始终为"法"之合法性所在。</p>
+<h2>表 9-1 子产为政大事（前 543—前 522）</h2>
+<div class="tw"><table><thead><tr>
+<th>年</th><th>事</th><th>内容</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>前 543</td><td>子皮授政</td><td>都鄙有章，上下有服，田有封洫，庐井有伍</td><td>襄三十</td></tr>
+<tr><td>前 542</td><td>舆人谤之</td><td>"取我衣冠而褚之"</td><td>襄三十</td></tr>
+<tr><td>前 540</td><td>舆人诵之</td><td>"我有子弟，子产诲之"</td><td>襄三十</td></tr>
+<tr><td>前 536</td><td>铸刑书</td><td>铸刑书于鼎；叔向诒书</td><td>昭六</td></tr>
+<tr><td>前 526</td><td>争承贡</td><td>郑伯如晋，子产争承</td><td>昭十三</td></tr>
+<tr><td>前 524</td><td>禳火</td><td>郑灾，子产禳火</td><td>昭十八</td></tr>
+<tr><td>前 522</td><td>卒</td><td>遗言"宽猛"；孔子"遗爱"</td><td>昭二十</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》襄三十、昭六、昭十三、昭十八、昭二十。按：前 526"争承贡"事，传在昭十三年，系于郑伯如晋之后。</p>
+<h2>表 9-2 叔向诒书与子产复书要点对照</h2>
+<div class="tw"><table><thead><tr>
+<th>论点</th><th>叔向（礼）</th><th>子产（法）</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>立法方式</td><td>议事以制，不为刑辟</td><td>铸刑书于鼎，以为常法</td></tr>
+<tr><td>民之反应</td><td>知有辟则不忌于上</td><td>知有常法则可自保</td></tr>
+<tr><td>争之根源</td><td>民知有书，则征于书</td><td>民无定法，则争于力</td></tr>
+<tr><td>秩序基础</td><td>敬（畏上）</td><td>信（守法）</td></tr>
+<tr><td>时间尺度</td><td>及子孙，为万世</td><td>不能及子孙，救世而已</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》昭六。按：表中"礼""法"为后设标签，二人未尝自称。</p>
+<h2>图 9-1 郑铸刑鼎示意</h2>
+<ul class="items"><li>成图：<code>图/图9-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：无地理要素，为器物与制度示意。</li><li>要素：鼎之三足、腹、耳；腹壁示"刑书"条列；旁标"铸""示""争""裁断"四环节。</li><li>图例：以框示条文区，以箭头示"公布—争讼—裁断"之流。</li><li>图说：不超过一五〇字。须说明：此图为示意，非考古复原；郑鼎不存，形制参侯马、温县出土盟书载体与春秋鼎制。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0536-01</td><td>刑书的性质</td><td>§三</td></tr>
+<tr><td>KY-0536-02</td><td>叔向之礼与子产之法是否对立</td><td>§四、§五</td></tr>
+<tr><td>待立 KY</td><td>晋铸刑鼎与郑铸刑书之异同</td><td>§七</td></tr>
+<tr><td>待立 KY</td><td>子产"救世"之"世"何指</td><td>§五</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以《左传》襄三十、昭六、昭二十为骨；刑书条文不传，故论其性质，只能据"铸"之形式与叔向、子产之辞。杜注"常法"之说，为汉晋人之解，非春秋人之言。</p>
+<p>二，<strong>术语</strong>。"刑书"指铸于鼎的刑辟条文；"常法"是杜注语；"礼治""法治"是后设概念，本章只在分析时用，不作当时人之自称。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，刑书是否含"礼"的内容，无文可征。其二，郑鼎之形制与铭文，无实物。其三，子产"救世"之"世"，是否专指七穆内争，待考。</p>
+<h2>注</h2>
+<p class="note" id="fn-9-1"><span class="nnum">1</span> 《左传》襄公三十年。杨伯峻《春秋左传注》（修订本），中华书局 2018。</p>
+<p class="note" id="fn-9-2"><span class="nnum">2</span> 《左传》襄公三十一年。同 <sup class="fn"><a href="#fn-9-1">1</a></sup>。</p>
+<p class="note" id="fn-9-3"><span class="nnum">3</span> 《左传》昭公六年。同 <sup class="fn"><a href="#fn-9-1">1</a></sup>。长编见 EV-0536-001、002。</p>
+<p class="note" id="fn-9-4"><span class="nnum">4</span> 杜预注，见《春秋左传正义》昭公六年。</p>
+<p class="note" id="fn-9-5"><span class="nnum">5</span> 《左传》昭公二十年。同 <sup class="fn"><a href="#fn-9-1">1</a></sup>。</p>
+<p class="note" id="fn-9-6"><span class="nnum">6</span> 《左传》昭公二十九年。同 <sup class="fn"><a href="#fn-9-1">1</a></sup>。</p>
+<p class="note" id="fn-9-7"><span class="nnum">7</span> 《左传》昭公二十年。同 <sup class="fn"><a href="#fn-9-1">1</a></sup>。</p>
+<p class="note" id="fn-9-8"><span class="nnum">8</span> 《左传》襄公三十一年："子产相郑伯以如晋，晋侯以我丧故，未之见也。子产使尽坏馆之垣以纳车……"同 <sup class="fn"><a href="#fn-9-1">1</a></sup>。</p>
+<p class="note" id="fn-9-9"><span class="nnum">9</span> 《左传》定公九年；《吕氏春秋·离谓》。按：杀邓析者，《左传》系于驷歂，《吕氏春秋》等或系于子产，年代不合，当以《左传》为近；竹刑之内容，传无明文。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 9-1 绘制；须先定"鼎—书—争"三环节之布局。</li>
+<li class="">☐ 待立 KY：晋铸刑鼎与郑铸刑书之异同；子产"救世"之"世"。</li>
+<li class="">☐ 表 9-1 前 526"争承贡"、前 524"禳火"二事，须核传文年月。</li>
+<li class="">☐ 前 543、前 522 专年长编待补，补后回填本章注。</li>
+<li class="">☐ 与第六章分工：第六章论盟誓（国际），本章论刑书（内政）；两章同以"规则"为题，不互抄。</li>
+</ul><div class="pager"><a href="#ch8">← 上一章</a><a href="#ch10">下一章 →</a></div></article><article class="chapter" id="ch10"><h1>第 10 章 楚的县制与地方治理</h1>
+<h2>导言</h2>
+<p>楚之强，不在其军，而在其县。春秋之世，楚每灭一国，不封其君，不裂其土，而"以为县"：县设县公、县尹，由王任免，不世其职。申、息之县，为楚之北门；陈、蔡之县，为楚之东藩；叶、白之县，为楚之近畿。<strong>楚以"县"消化所灭之国，以"官"代"封"，以"直辖"代"分封"</strong>◇。此制与晋之"县为卿邑"、鲁之"邑为采邑"，同为春秋地方治理之三型。</p>
+<p>本章问三事：其一，楚县起于何时，其初形如何？其二，县之官、县之军、县之赋，如何构成楚之地方治理？其三，楚县与晋县、秦县相比，何异何同？</p>
+<h2>一 楚县之始：灭国为县</h2>
+<p>楚县之始，旧说多系于楚文王、楚武王之世。传称楚武王克权，"使斗缗尹之"<sup class="fn"><a href="#fn-10-1">1</a></sup>；楚文王"实县申、息"<sup class="fn"><a href="#fn-10-2">2</a></sup>。此二事，是楚县之最早记录。</p>
+<p><strong>"灭国为县"四字，是楚县的根本</strong>◇：灭其国，不灭其族；取其地，不封其君；置县公以治之，而县公不世。<strong>县者，国之"直辖地"，非卿之"采邑"</strong>◇。此与周之"封建"相反：封建以"分"为治，县制以"集"为治。</p>
+<p>其初，县多在边地：权在楚之西北，申、息在楚之北。<strong>县之初，是军事据点，不是行政区域</strong>◇：灭国之后，因其城、因其众、因其赋，以御外患；县公之职，先是"戍守"，后是"治民"。<strong>军事据点的行政化，是县制成立的关键一步</strong>◇。</p>
+<h2>二 县之官：县公、县尹与县师</h2>
+<p>楚县之官，其名有三：<strong>县公</strong>、<strong>县尹</strong>、<strong>县师</strong>（或曰县司马）。</p>
+<p>县公者，一县之长，如叶公诸梁、白公胜、申公巫臣（申公之后）。<strong>"公"者，非爵，乃"君"之称</strong>◇：县公之于县，如君之于国，然其命出于王，其职不世。县尹者，或为县公之副，或为别称；县师者，主县之军赋、徒役。</p>
+<p><strong>县公之权，大于后世之县令</strong>◇：其治民、治军、治赋，皆得自专；然其"专"，是"王命之专"，非"世袭之专"。<strong>县公可以叛，而不可以传</strong>◇：白公胜之乱（前 479），是县公之叛；然白公之子，不能继为白公。</p>
+<p>县官之选，多出王族、世族。<strong>县者，王之别业；县公者，王之"家臣"</strong>◇：以家臣治县，则县为"王家之县"，非"国之县"。此一"家国同构"，是楚制之特色，亦是其弊：县公强，则王权弱；白公之乱，即其验。</p>
+<h2>三 县之军：申息之师与"县赋"</h2>
+<p>楚之县，有县师。申、息之师，屡见于传：城濮之战（前 632）前，楚以申、息之师戍守北境；邲（bì）之战（前 597）前，楚之三军，亦有县师之众。<strong>县师者，县之"常备兵"，非"征兵"</strong>◇：县有定赋，赋出定兵；兵有定将，将出县公。</p>
+<p>县师之制，与晋之"作州兵""作丘甲"（第八章§四）不同：晋以"丘""州"为征赋单位，其兵属于"军"；楚以"县"为征赋单位，其兵属于"县"。<strong>晋之兵，聚于军；楚之兵，散于县</strong>◇。散于县，则县公得专其兵；聚于军，则军将得专其兵。<strong>兵之所属，即权之所属</strong>◇。</p>
+<h2>四 县与封邑：两种地方治理</h2>
+<p>楚亦有封邑，然其封邑与县有别。<strong>封邑者，邑也，食其租税，不专其民；县者，县也，治其民人，不食其租</strong>◇。封邑可世，县不可世；封邑之君为"主"，县之公为"吏"。</p>
+<p>此一区别，见于楚之"县公"与"封君"：县公如叶公、白公，其名皆以"公"称，然其职为"尹"（治）；封君如"鄂君""曾侯"（曾为楚之附庸），其名以"君"称，其职为"食"。<strong>"公"治民，"君"食租</strong>◇：一字之差，治乱之机。</p>
+<p><strong>楚以县制"消化"灭国，故楚之疆域虽广，而内乱较少</strong>◇：灭国之君，不使复国；灭国之地，不使分封；以县官代之，则无"复国"之望。此与晋之"灭族分县"（第七章§六）不同：晋之分县，分与六卿，故县为卿邑；楚之置县，置之王官，故县为王土。<strong>同一"县"字，晋为"私"，楚为"公"</strong>◇。</p>
+<h2>五 灵王之世：陈蔡为县与"大县"之患</h2>
+<p>楚灵王之世（前 540—前 529），灭陈（前 534）、灭蔡（前 531），皆以为县。<strong>灵王之"县"，是"大县"</strong>◇：陈、蔡皆千乘之国，其县之大，甲于申、息。县大则官重，官重则权偏；灵王以"大县"封亲信，亲信以"大县"为根据。</p>
+<p>灵王之亡，起于"大县"之叛：公子弃疾（后之平王）以陈、蔡之众入郢，灵王自缢于乾溪（前 529）<sup class="fn"><a href="#fn-10-3">3</a></sup>。<strong>县大则难制，官重则易叛</strong>◇：灵王之县制，不是"县制之弊"，而是"大县之弊"。<strong>县之大小，即王之强弱</strong>◇。</p>
+<p>平王之后，楚之县制复归"小县"：分大县为小县，削县公之权，以县尹代县公。<strong>楚之县制，于是定型：县小、官轻、权分</strong>◇。</p>
+<h2>六 楚县与晋县、秦县之比较</h2>
+<p>楚县、晋县、秦县，同为春秋"县制"之三型，而其义各别：</p>
+<p><strong>楚县，是"灭国为县"</strong>：县为国之直辖，县公为王之家臣，县师为王之别兵。</p>
+<p><strong>晋县，是"分邑为县"</strong>：县为卿之采邑，县大夫为卿之属吏，县赋为卿之私赋（昭二十八，六卿分祁氏、羊舌氏之田为十县）。</p>
+<p><strong>秦县，是"并国为县"</strong>：秦武公"初县杜、郑"（前 688），秦之县，初为"边地之戍"，后为"商鞅变法"之基（卷七）。</p>
+<p><strong>三型之别，在"县之所属"</strong>◇：楚县属王，晋县属卿，秦县属国。属王则集权，属卿则分权，属国则集权而"国"非"君"。<strong>秦之胜楚、胜晋，不在其县之早，而在其县之"固"</strong>◇。</p>
+<h2>七 附论一：县公与县尹的选任</h2>
+<p>楚县与封邑的根本区别，不在名称，在<strong>长官的任免</strong>。</p>
+<p>楚县之长，或称"县公"（申公、息公、叶公、白公），或称"县尹"，多由王族、公族出任，由楚王直接任命、调遣、罢免。申公巫臣之事最可见其性质：巫臣求申、吕之田为赏田，楚王弗许，巫臣遂奔晋<sup class="fn"><a href="#fn-10-5">5</a></sup>。<strong>县田属王，不轻予私人</strong>◇——这与晋之县多为卿族采邑、齐之封邑世守的情形，恰成对照。</p>
+<p>县官是军政合一的：平时治民、征赋，战时率县师出征。县师不是县官的私兵，而是"王卒"的地方编制；县官调离，县师仍在。<strong>"官"与"兵"分离，是楚县能长期为秦王权服务的关键</strong>◇。</p>
+<p>由此可以解释一个现象：楚在春秋弑君、灭族之事不绝，而县制未坏；晋之卿族则借采邑与私属坐大，终至分晋。<strong>同样的"县"字，在楚是王权的延伸，在晋是卿族的根基</strong>◇。制度的形式相同，权力的方向相反。</p>
+<h2>八 附论二："县"与"郡"——战国郡县制的先声</h2>
+<p>春秋末，"县"之外又出现"郡"。哀公二年赵简子誓辞曰："克敌者，上大夫受县，下大夫受郡。"<sup class="fn"><a href="#fn-10-4">4</a></sup>此时的郡小于县，且多在边地。至战国，郡反居县上，秦因之为郡县二级——这是制度史上一次著名的"倒转"。</p>
+<p>楚县与秦县，形同而实异。<strong>楚县是"王权的军事据点"</strong>◇：县公、县尹由王任命，掌一县之军赋与戍守，申、息之师即其例；县的设置以"灭国"为前提，故带征服地色彩。<strong>秦县是"官僚的行政单位"</strong>◇：编户、田租、口赋、徭役皆以县为核算单位，县长官是流官而非世族。前者靠王权，后者靠文书与考课。</p>
+<p>因此，<strong>郡县制不是楚县的直接延长</strong>◇，而是"县"这一形式在战国被官僚制重新填充。楚县贡献的是"王直辖地方"的观念，秦制贡献的是"编户—考课"的技术；二者合流，才有后世郡县。</p>
+<p>读楚县，须记住这一层：它是春秋"灭国"的产物，不是战国"行政"的起点。</p>
+<h2>九 楚县为何没有走到"郡县"</h2>
+<p>楚县早于秦县，而郡县制成于秦。这一"早而不成"，值得一问。</p>
+<p><strong>其一，县公世袭化</strong>◇：楚之县公多出斗、成、屈、蒍诸族，父子相承者不乏其例。县一旦成为某族之"世职"，便与采邑无异，只是名目不同。晋县亦有此弊，而晋以"六卿"分县，县反成卿族之私；楚以王族支系为县公，县成王族之私。<strong>"公邑"与"私邑"的界线，在两国都始终模糊</strong>◇。</p>
+<p><strong>其二，贵族共治的官制</strong>◇：楚之令尹、司马、莫敖，皆贵族之选，王不能独任官僚。县公既由贵族出，则县之治权仍在贵族网络之内；秦之县则直属于君，县令由君任免，不由世族。</p>
+<p><strong>其三，变法中断</strong>◇：战国楚悼王用吴起，"明法审令，捐不急之官，废公族疏远者"，然前 381 年悼王卒，贵族攻吴起，起伏王尸而死，变法遂止<sup class="fn"><a href="#fn-10-6">6</a></sup>。<strong>楚不是没有走到郡县，是走到了门口又退回来</strong>◇。</p>
+<p>反观秦：商鞅之变，废封邑、行县制、编户齐民，三事同时并举，故郡县能立。<strong>制度不是单项移植，是一组配套</strong>◇：有县无官僚，则县为采邑；有官僚无编户，则官无所治。楚县之"早熟而不成"，正缺这一组配套（卷七详之）。</p>
+<h2>十 结论</h2>
+<p>回本章三问。</p>
+<p>其一，楚县起于灭国，其初为军事据点，后为行政区域；县公、县尹、县师三官，构成"治民—治军—治赋"之三角。</p>
+<p>其二，县之军、县之赋，皆以"县"为单位；兵散于县，则权散于县公。<strong>楚之县制，是"强干弱枝"与"尾大不掉"的同一制度</strong>◇：王强则县为臂指，王弱则县为敌国（白公之乱）。</p>
+<p>其三，楚县与晋县之别，在"公"与"私"：楚县为王土，晋县为卿邑。<strong>楚以县制"消化"封建，晋以县制"瓜分"公室</strong>◇。秦并天下，行郡县，其制近楚而远晋——<strong>郡县之"县"，是楚县之"公"的扩大，不是晋县之"私"的延续</strong>◇。</p>
+<h2>表 10-1 楚县一览</h2>
+<div class="tw"><table><thead><tr>
+<th>县</th><th>灭国／置县年</th><th>官称</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>权</td><td>前 676 前后</td><td>尹（斗缗）</td><td>庄十八</td></tr>
+<tr><td>申</td><td>前 688 前后</td><td>公（申公）</td><td>哀十七</td></tr>
+<tr><td>息</td><td>前 680 前后</td><td>公／尹</td><td>哀十七</td></tr>
+<tr><td>陈</td><td>前 534</td><td>公</td><td>昭八</td></tr>
+<tr><td>蔡</td><td>前 531</td><td>公</td><td>昭十一</td></tr>
+<tr><td>叶</td><td>春秋晚期</td><td>公（叶公诸梁）</td><td>定五、哀十六</td></tr>
+<tr><td>白</td><td>春秋晚期</td><td>公（白公胜）</td><td>哀十六</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》庄十八、哀十七、昭八、昭十一、定五、哀十六。按：置县年多据灭国年推定，传无明文者标"前后"。</p>
+<h2>表 10-2 楚县、晋县、秦县比较</h2>
+<div class="tw"><table><thead><tr>
+<th>项</th><th>楚县</th><th>晋县</th><th>秦县</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>来源</td><td>灭国为县</td><td>分邑为县</td><td>并国为县</td></tr>
+<tr><td>所属</td><td>王</td><td>卿</td><td>国</td></tr>
+<tr><td>长官</td><td>县公、县尹</td><td>县大夫</td><td>县令、县丞（后）</td></tr>
+<tr><td>世袭</td><td>不世</td><td>世（卿邑）</td><td>不世</td></tr>
+<tr><td>军赋</td><td>县师</td><td>县赋入卿</td><td>县赋入国</td></tr>
+<tr><td>代表</td><td>申、息、陈、蔡</td><td>州县、温县、十县</td><td>杜、郑</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》庄十八、昭二十八、哀十七，《史记·秦本纪》。按：三型为分析概念，实际制度互有交错。</p>
+<h2>图 10-1 楚县分布示意</h2>
+<ul class="items"><li>成图：<code>图/图10-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：前 6 世纪楚疆域示意，标郢都、申、息、陈、蔡、叶、白、权。</li><li>要素：县治以□，封邑以△，县界以虚线（不可考者不画）。</li><li>图例：□示王县，△示封邑，粗线示楚之北境。</li><li>图说：不超过一五〇字。须说明：县界无考，图中只示县治位置与大致方位；陈、蔡为灵王所置大县，后分为小县，图中不别。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>待立 KY</td><td>申、息为县之年（文王抑武王）</td><td>§一、表 10-1</td></tr>
+<tr><td>待立 KY</td><td>楚县公是否世袭</td><td>§二</td></tr>
+<tr><td>待立 KY</td><td>陈蔡为县与灵王之亡</td><td>§五</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以《左传》为主，兼及《史记·楚世家》《秦本纪》。楚县之行政细节（户口、租税、狱讼），传无明文，本章只能就"官—军—赋"三端立论，不作制度复原。</p>
+<p>二，<strong>术语</strong>。"县"在楚、晋、秦三地含义不同，本章以"王县""卿县""国县"三词别之；"县公"是楚之称，"县大夫"是晋之称，不混用。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，楚县之起源年代，旧说多据《左传》追述，非当时实录。其二，县公之任期与考核，无材料。其三，楚县与秦汉郡县之制度连续性问题，待卷七、卷八。</p>
+<h2>注</h2>
+<p class="note" id="fn-10-1"><span class="nnum">1</span> 《左传》庄公十八年。杨伯峻《春秋左传注》（修订本），中华书局 2018。</p>
+<p class="note" id="fn-10-2"><span class="nnum">2</span> 《左传》哀公十七年。同 <sup class="fn"><a href="#fn-10-1">1</a></sup>。</p>
+<p class="note" id="fn-10-3"><span class="nnum">3</span> 《左传》昭公十三年。同 <sup class="fn"><a href="#fn-10-1">1</a></sup>。</p>
+<p class="note" id="fn-10-4"><span class="nnum">4</span> 《左传》哀公二年："克敌者，上大夫受县，下大夫受郡。"同 <sup class="fn"><a href="#fn-10-1">1</a></sup>。郡县倒转之说，参杨宽《战国史》相关章节。</p>
+<p class="note" id="fn-10-5"><span class="nnum">5</span> 《左传》成公七年："子重请取于申、吕以为赏田，王许之。申公巫臣曰：'不可。此申、吕所以邑也，是以为赋，以御北方……'王乃止。"同 <sup class="fn"><a href="#fn-10-1">1</a></sup>。</p>
+<p class="note" id="fn-10-6"><span class="nnum">6</span> 《史记·吴起列传》《韩非子·和氏》。按：吴起入楚之年（前 386？）与变法内容，诸书互有出入，本章只取"变法因悼王之死而中断"这一公认之点。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 10-1 绘制；须先定楚疆域底图与前 6 世纪县治位置。</li>
+<li class="">☐ 待立 KY：申息为县之年；县公世袭问题；陈蔡为县与灵王之亡。</li>
+<li class="">☐ 表 10-1 补"权"县之官称与年代。</li>
+<li class="">☐ 前 688、前 534、前 531 专年长编待补，补后回填本章注。</li>
+<li class="">☐ 与第一章、第二章分工：第一章论楚之王权，第二章论楚之军制；本章论楚之地方，三章以"王—军—县"为线索，不互抄。</li>
+</ul><div class="pager"><a href="#ch9">← 上一章</a><a href="#ch11">下一章 →</a></div></article><article class="chapter" id="ch11"><h1>第 11 章 孔子与鲁国政治</h1>
+<h2>导言</h2>
+<p>孔子生于前 551 年，卒于前 479 年，其一生跨春秋之末与战国之初。本章不写"孔子其学"，只写"孔子其人"在鲁国政治中的位置：他做过什么官，说过什么话，与三桓、阳虎、齐景公打过什么交道，又为何去鲁、为何归鲁。<strong>其学其书，归卷九·第一章；本章只问"一位士人在春秋末年的鲁国，能有什么样的政治空间"</strong>◇。</p>
+<p>此一问，正是编四之旨：礼崩乐坏之际，"士"这一阶层如何从"世卿的家臣"变为"诸侯的师友"？孔子是其标本，而非其全部。</p>
+<h2>一 士的处境：殷遗、鄹（zōu）邑与"多能鄙事"</h2>
+<p>孔子之先，宋之公族；其父叔梁纥（hé），为鄹邑大夫，以力闻于诸侯（偪（bī）阳之役，叔梁纥举门）。孔子少孤，家贫，"吾少也贱，故多能鄙事"（《论语·子罕》）<sup class="fn"><a href="#fn-11-1">1</a></sup>。<strong>"贱"与"多能"，是士之起点</strong>◇：无世卿之资，故须"能"；无能则无位，无位则无食。</p>
+<p>其身份，介于"士"与"庶人"之间：有"士"之名，而无"士"之田；有"大夫"之先世，而无"大夫"之世禄。<strong>春秋之末，"士"成为一个"有学而无位"的阶层</strong>◇：其学可以为人师，其位则须人授。孔子之政治空间，正从此"无位"处开出。</p>
+<h2>二 鲁之政局：三桓、阳虎与"陪臣执国命"</h2>
+<p>孔子之世，鲁政在三桓（第八章）。前 517 年昭公伐季氏而奔，死于乾侯（前 510）；定公立，三桓之势益固。<strong>鲁君之名存，三桓之实张</strong>◇。</p>
+<p>前 505 年前后，阳虎（季氏家臣）囚季桓子，盟之，专鲁政者三年。<strong>"陪臣执国命"，是鲁政的第三层</strong>◇：君—三桓—家臣，层层而下，权在最低处。孔子曰："天下有道，则礼乐征伐自天子出；天下无道，则礼乐征伐自诸侯出。……陪臣执国命，三世希不失矣。"（《论语·季氏》）<sup class="fn"><a href="#fn-11-2">2</a></sup> 此语之背景，正是阳虎之乱。</p>
+<p>阳虎欲见孔子，孔子不见；阳虎馈孔子豚，孔子"时其亡也，而往拜之"，遇诸涂。阳虎曰："来！予与尔言。"曰："怀其宝而迷其邦，可谓仁乎？"曰："不可。""好从事而亟失时，可谓知乎？"曰："不可。""日月逝矣，岁不我与。"孔子曰："诺，吾将仕矣。"（《论语·阳货》）<sup class="fn"><a href="#fn-11-3">3</a></sup> <strong>此一对话，是"士"与"权臣"的第一次正面交锋</strong>◇：阳虎以"时"劝，孔子以"诺"应，而终不仕于阳虎。<strong>"诺"是礼，"不仕"是义</strong>◇。</p>
+<h2>三 中都宰（前 501）：一位"邑宰"的治绩</h2>
+<p>定公九年（前 501），孔子为中都宰。一年，四方则之（《史记·孔子世家》）<sup class="fn"><a href="#fn-11-4">4</a></sup>。<strong>中都宰，是"邑宰"，不是"国相"</strong>◇：其职在治一邑之民、赋、狱讼。孔子之治，传无详文；《史记》称"制为养生送死之节，长幼异食，强弱异任，男女别涂，路无拾遗，器不雕伪"，皆汉人所记，未必尽实。</p>
+<p>然其意义不在"治绩"，而在"路径"：<strong>由邑宰而司空，由司空而司寇，此是"士"入政的常规阶梯</strong>◇。孔子之仕鲁，正是循此阶梯而上。<strong>春秋之末，"士"之入政，须先"试之于邑"</strong>◇；邑治而後国治，此即"学而优则仕"的制度背景。</p>
+<h2>四 夹谷之会（前 500）：礼作为外交武器</h2>
+<p>定公十年夏，鲁定公会齐景公于夹谷（祝其）。孔子相礼。齐人使莱人以兵劫鲁侯，孔子以"士，兵之"命鲁卫士，以礼责齐侯；齐侯惧，归鲁郓（yùn）、讙（huān）、龟阴之田（《左传》定十）<sup class="fn"><a href="#fn-11-5">5</a></sup>。</p>
+<p>此会之要，不在"归田"，而在<strong>"礼"的实际功能</strong>◇：礼非虚文，而是"以仪制人"的武器。孔子之"相"，是"以礼为兵"：不战而屈人之兵，不盟而取人之田。<strong>春秋之外交，礼即实力的一部分</strong>◇：知礼者，可以"折"人；不知礼者，为人所"折"。</p>
+<p>"相"是"相礼"还是"摄相事"，有异说（KY-0500-02）。本章取"相礼"为职名，"摄相"为事权：孔子所任者，或为傧相，而行"折冲"之实。<strong>职名不足，事权有余，正是"士"在春秋末的尴尬与可能</strong>◇。</p>
+<h2>五 堕三都（前 498）：孔子与三桓的短暂同盟</h2>
+<p>定公十二年，仲由（子路）为季氏宰，将堕三都。叔孙氏堕郈（hòu），季氏堕费，孟氏不堕成；公伐成，不克（《左传》定十二）<sup class="fn"><a href="#fn-11-6">6</a></sup>。</p>
+<p>"堕三都"者，堕三桓之私邑之城也。<strong>其目的，是"强公室、弱私门"</strong>◇：三都之城，皆逾制；堕之，则三桓无"国中之国"。孔子之谋，是借三桓之力，以复公室之权；三桓之从，是借孔子之名，以削家臣之势（郈、费之宰，皆尝叛）。</p>
+<p><strong>此一同盟，是"各取所需"的短暂联合</strong>◇：孔子欲"张公室"，三桓欲"去家臣"；目标不同，而手段暂合。及孟氏不堕成，同盟遂裂。<strong>堕三都之败，不在"谋之不周"，而在"势之不许"</strong>◇：公室无军，而欲堕三家之城，是以"名"攻"实"，名不能胜实。</p>
+<h2>六 附论：堕三都的刀兵</h2>
+<p>堕三都（前 498）不是纸上的礼制改革，中间有刀兵。</p>
+<p>三都者：叔孙氏之郈、季氏之费、孟氏之成。仲由为季氏宰，主其事；先堕郈，叔孙氏从之。堕费时，费宰公山不狃率费人袭鲁，鲁人与战，公山不狃败而奔齐<sup class="fn"><a href="#fn-11-11">11</a></sup>——<strong>家臣据邑而叛，正是"堕都"要解决的问题</strong>◇。至成，成宰公敛处父谓孟孙曰："堕成，是去孟氏之保障也；无成，是无孟氏也。"孟氏弗堕，孔子之谋遂止。</p>
+<p>三家的算盘并不一致：叔孙、季氏借堕都除掉叛宰，孟氏则保成以自固。<strong>孔子的"强公室"与三桓的"弱家臣"，只在短期内目标重合</strong>◇；一旦触及孟氏的根本，同盟即散。堕三都的失败，不是军事失败，是政治联盟的到期。</p>
+<p>这一节最见孔子政治的现实感：他懂得借力，也接受失败。<strong>"礼"的理想，须在"权"的缝隙里推行</strong>◇——这正是本章所谓"士人的可能空间"。</p>
+<h2>七 去鲁（前 497）：理想与权力的决裂</h2>
+<p>定公十三年，孔子去鲁。其去之由，《史记》谓"齐人馈女乐，季桓子受之，三日不朝，孔子行"<sup class="fn"><a href="#fn-11-7">7</a></sup>；《论语》谓"齐人归女乐，季桓子受之，三日不朝，孔子行"（《微子》）<sup class="fn"><a href="#fn-11-8">8</a></sup>。<strong>"三日不朝"是表象，"道不行"是实质</strong>◇。</p>
+<p>孔子之去，不是"被逐"，而是"自去"。<strong>"自去"是士的最后的自由</strong>◇：不能"易其政"，则"去其国"；不能"得君"，则"行其道"于天下。<strong>去鲁，是"士"从"国内之臣"变为"天下之士"的转折</strong>◇。</p>
+<p>周游十四年（前 497—前 484），历卫、陈、蔡、宋、楚之郊，见诸侯、见大夫、见隐者，而终不得一用。<strong>十四年之游，是"士"的政治空间的实测</strong>◇：其所能至者，诸侯之客卿；其不能得者，一国之政柄。</p>
+<h2>八 归鲁与卒（前 484—前 479）：国老的身份</h2>
+<p>哀公十一年，季康子以币迎孔子，孔子归鲁（《左传》哀十一）<sup class="fn"><a href="#fn-11-9">9</a></sup>。归鲁之后，孔子不复求仕，"国老"自居：与哀公、季康子论政，与弟子论学，删《诗》《书》，正《雅》《颂》。<strong>"国老"者，有问则答，无位而尊</strong>◇：其政治空间，由"执政"退为"顾问"；其影响，由"一时之政"转为"百世之学"。</p>
+<p>哀公十六年夏四月己丑，孔子卒，年七十三（《左传》哀十六）<sup class="fn"><a href="#fn-11-10">10</a></sup>。<strong>孔子之政治生命，止于"国老"；其历史生命，始于"国老"之后</strong>◇。此一转折，是本章与卷九之分界：本章写"止于国老"，卷九写"始于国老"。</p>
+<h2>九 周游：十四年，诸侯不用</h2>
+<p>前 497 年去鲁，前 484 年归鲁，中间十四年，孔子在卫、陈、蔡、宋、楚之间往返。</p>
+<p>这十四年，可注意三事。</p>
+<p><strong>其一，诸侯"敬而不用"</strong>◇。卫灵公问陈（阵）于孔子，孔子对曰"俎豆之事，则尝闻之矣；军旅之事，未之学也"，明日遂行<sup class="fn"><a href="#fn-11-1">1</a></sup>。卫、陈之君待孔子以客礼，问的多是"兵"与"富"，而孔子所答是"礼"与"政"。<strong>不是诸侯不识其人，是诸侯所需非其学</strong>◇。</p>
+<p><strong>其二，陈蔡之厄不是偶然</strong>◇。孔子厄于陈蔡之间，从者病，莫能兴；子路愠见曰"君子亦有穷乎"，孔子曰"君子固穷，小人穷斯滥矣"<sup class="fn"><a href="#fn-11-12">12</a></sup>。陈、蔡大夫发徒围之，所惧者，正是"孔子用于楚，则陈蔡之危也"——<strong>一位布衣之"用"，已足以让两个小国出兵</strong>◇：这恰证明"士"在春秋末已成为可被争夺的资源，而不是可被忽略的闲人。</p>
+<p><strong>其三，楚昭王欲封而子西阻之</strong>◇。昭王将以书社地七百里封孔子，令尹子西曰：楚之使臣无如子贡者，辅相无如颜回者，将帅无如子路者，"今孔丘得据土壤，贤弟子为佐，非楚之福也"，王乃止<sup class="fn"><a href="#fn-11-12">12</a></sup>。<strong>贵族所惧，不是孔子，是"士"成集团</strong>◇：一旦有土、有众、有师弟，则为一"国"矣。</p>
+<p>十四年不遇，结构上的原因有三：大国所需是富强之术，非礼乐之教；孔子无土地、无军队，政治资本只有弟子与声望；而各国的权力已在卿族、县公、封君之手，一个外来"国老"最合适的位置，是顾问，不是执政。<strong>这不是孔子一人的失意，是"士"作为一个阶层，尚未找到自己的位置</strong>◇（第十三章）。</p>
+<h2>十 结论：士人的"可能空间"</h2>
+<p>回本章之问：一位士人在春秋末年的鲁国，能有什么样的政治空间？</p>
+<p>其答有三层。<strong>其一，入政之阶</strong>：由邑宰而司空、司寇，须"试之于邑"，须"得三桓之许"。<strong>其二，行事之器</strong>：礼、信、辞令，皆可为"武器"；夹谷之会，是其证。<strong>其三，去留之权</strong>：不能行道，则去；去而不遇，则归。<strong>"去留之权"，是士之最后的政治空间</strong>◇。</p>
+<p><strong>孔子的政治失败，正是士阶层的政治处境</strong>◇：有学而无位，有德而无军，有理想而无实力。<strong>其失败，不在其人之不才，而在其"位"之不足</strong>◇。然其"失败"之意义，在于证明了"士"可以"不仕而尊"：<strong>以"学"立身，以"教"传道，以"去"守义</strong>◇。此三事，是战国"士"阶层之滥觞（第十三章）。</p>
+<h2>表 11-1 孔子仕鲁年表</h2>
+<div class="tw"><table><thead><tr>
+<th>年</th><th>事</th><th>职</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>前 551</td><td>生</td><td>—</td><td>《史记·孔子世家》</td></tr>
+<tr><td>前 517</td><td>昭公出奔，适齐</td><td>—</td><td>《论语》《史记》</td></tr>
+<tr><td>前 505 前后</td><td>阳虎欲见，不仕</td><td>—</td><td>《论语·阳货》</td></tr>
+<tr><td>前 501</td><td>中都宰</td><td>邑宰</td><td>《史记》</td></tr>
+<tr><td>前 500</td><td>司空、司寇；夹谷相礼</td><td>卿列</td><td>定十</td></tr>
+<tr><td>前 498</td><td>堕三都</td><td>司寇</td><td>定十二</td></tr>
+<tr><td>前 497</td><td>去鲁</td><td>—</td><td>定十三</td></tr>
+<tr><td>前 484</td><td>归鲁</td><td>国老</td><td>哀十一</td></tr>
+<tr><td>前 479</td><td>卒</td><td>—</td><td>哀十六</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》定十、定十二、哀十一、哀十六，《论语》，《史记·孔子世家》。按：前 501 中都宰之年，从《史记》；定十年为司空、司寇，从《史记》与传互证。</p>
+<h2>表 11-2 三书所记孔子仕鲁之异同</h2>
+<div class="tw"><table><thead><tr>
+<th>事</th><th>《左传》</th><th>《论语》</th><th>《史记·孔子世家》</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>夹谷之会</td><td>有（定十）</td><td>无</td><td>有，增"诛优施"等</td></tr>
+<tr><td>堕三都</td><td>有（定十二）</td><td>无</td><td>有</td></tr>
+<tr><td>去鲁之由</td><td>无</td><td>齐馈女乐，三日不朝</td><td>同《论语》</td></tr>
+<tr><td>归鲁</td><td>有（哀十一）</td><td>无</td><td>有</td></tr>
+<tr><td>卒</td><td>有（哀十六）</td><td>无</td><td>有</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》定十、定十二、哀十一、哀十六；《论语·微子》《阳货》；《史记·孔子世家》。按：《左传》所记，最简而最可信；《史记》所增，多汉人传说。</p>
+<h2>图 11-1 孔子行迹与鲁政局示意</h2>
+<ul class="items"><li>成图：<code>图/图11-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：前 6 世纪末鲁、卫、齐、宋、陈、蔡方位。</li><li>要素：曲阜（鲁都）、中都、夹谷、郈、费、成；行迹以箭头示：曲阜—夹谷（前 500）、曲阜—郈费成（前 498）、曲阜—卫—陈蔡（前 497—前 484）、归鲁。</li><li>图例：实线示确知行程，虚线示推定；会盟地以○，堕都地以×。</li><li>图说：不超过一五〇字。须说明：周游路线多据《史记》，不可尽信；图中只示大致方位。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0500-01</td><td>夹谷之会与归田</td><td>§四</td></tr>
+<tr><td>KY-0500-02</td><td>"相"是相礼还是摄相</td><td>§四</td></tr>
+<tr><td>待立 KY</td><td>孔子仕鲁之年（中都宰在定九抑定十）</td><td>表 11-1</td></tr>
+<tr><td>待立 KY</td><td>堕三都之谋出于孔子抑出于子路</td><td>§五</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以《左传》定十、定十二、哀十一、哀十六为骨；《论语》所记，取其"事"而不取其"论"；《史记·孔子世家》所增，多不取，异说入待立考异。孔子之生年（前 551），从《史记》。</p>
+<p>二，<strong>术语</strong>。"士"指有学而无世禄的低级贵族；"国老"指退居之卿大夫，有问则答，无职守；"相礼"与"摄相"之别，见 KY-0500-02。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，孔子为中都宰之年，传无明文。其二，堕三都之谋，究出孔子抑出子路，旧说不一。其三，孔子去鲁之年（前 497 抑前 496），有异说。</p>
+<h2>注</h2>
+<p class="note" id="fn-11-1"><span class="nnum">1</span> 《论语·子罕》。杨伯峻《论语译注》，中华书局 2009。</p>
+<p class="note" id="fn-11-2"><span class="nnum">2</span> 《论语·季氏》。同 <sup class="fn"><a href="#fn-11-1">1</a></sup>。</p>
+<p class="note" id="fn-11-3"><span class="nnum">3</span> 《论语·阳货》。同 <sup class="fn"><a href="#fn-11-1">1</a></sup>。</p>
+<p class="note" id="fn-11-4"><span class="nnum">4</span> 《史记·孔子世家》。中华书局 2014 点校本。</p>
+<p class="note" id="fn-11-5"><span class="nnum">5</span> 《左传》定公十年。杨伯峻《春秋左传注》（修订本），中华书局 2018。长编见 EV-0500-001。</p>
+<p class="note" id="fn-11-6"><span class="nnum">6</span> 《左传》定公十二年。同 <sup class="fn"><a href="#fn-11-5">5</a></sup>。</p>
+<p class="note" id="fn-11-7"><span class="nnum">7</span> 《史记·孔子世家》。同 <sup class="fn"><a href="#fn-11-4">4</a></sup>。</p>
+<p class="note" id="fn-11-8"><span class="nnum">8</span> 《论语·微子》。同 <sup class="fn"><a href="#fn-11-1">1</a></sup>。</p>
+<p class="note" id="fn-11-9"><span class="nnum">9</span> 《左传》哀公十一年。同 <sup class="fn"><a href="#fn-11-5">5</a></sup>。</p>
+<p class="note" id="fn-11-10"><span class="nnum">10</span> 《左传》哀公十六年。同 <sup class="fn"><a href="#fn-11-5">5</a></sup>。</p>
+<p class="note" id="fn-11-11"><span class="nnum">11</span> 《左传》定公十二年："仲由为季氏宰，将堕三都……公山不狃、叔孙辄帅费人以袭鲁。"同 <sup class="fn"><a href="#fn-11-1">1</a></sup>。</p>
+<p class="note" id="fn-11-12"><span class="nnum">12</span> 《论语·卫灵公》"在陈绝粮"章；《史记·孔子世家》陈蔡之厄、楚昭王欲封孔子而子西谏止二事。按：二事之细节，《论语》《史记》与《左传》互有出入，本章取其"结构"而立论，不辨细节。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 11-1 绘制；须先定周游路线之"确知/推定"分段。</li>
+<li class="">☐ 待立 KY：中都宰之年；堕三都之谋主；去鲁之年。</li>
+<li class="">☐ 表 11-1 前 505"阳虎欲见"事，须核《论语》与《史记》纪年。</li>
+<li class="">☐ 与卷九·第一章分工：本章只写"行迹与政治空间"，其学其书归卷九，两章不互抄。</li>
+<li class="">☐ 前 551、前 501、前 497、前 484 专年长编待补。</li>
+</ul><div class="pager"><a href="#ch10">← 上一章</a><a href="#ch12">下一章 →</a></div></article><article class="chapter" id="ch12"><h1>第 12 章 礼崩乐坏：文献与考古</h1>
+<h2>导言</h2>
+<p>"礼崩乐坏"是一个后世概括，不是春秋人的自我描述。其语晚出，其"实"则见于春秋中晚期之器物、墓葬、盟书、金文与传世文献。<strong>本章不问"礼是否崩"，只问"崩"在材料上留下了什么痕迹，以及这些痕迹能被推到多远</strong>◇。</p>
+<p>此问属编四之末：前十一章以"事"写春秋之变，本章以"物"与"文"验之。<strong>事可以饰，物不能饰</strong>◇——然物亦有其"失语"之处，故本章末节专论"证据的边界"。</p>
+<h2>一 "礼崩乐坏"是一个后世概括</h2>
+<p>春秋人言"礼"，多言"礼之失""礼之僭"，不言"礼崩"。孔子曰："礼云礼云，玉帛云乎哉？乐云乐云，钟鼓云乎哉？"（《论语·阳货》）<sup class="fn"><a href="#fn-12-1">1</a></sup>——此是"礼"之"文"与"质"之辨，非"崩坏"之叹。<strong>"礼崩乐坏"四字，是汉以后人对春秋的追认</strong>◇。</p>
+<p>追认有其据：春秋中晚期，确有一系列"制度性"的变化。然"崩坏"一词，预设了一个"完好的礼制"曾经存在；而"完好的礼制"，本身即是西周礼制理想化的产物。<strong>以"崩"写春秋，是以"理想"为坐标</strong>◇。本章用其词，而不用其"绝对"之义：所写者，"礼制之松弛"，而非"礼制之灭亡"。</p>
+<h2>二 青铜礼器的僭越：列鼎制度的瓦解</h2>
+<p>西周礼制，以"列鼎"别等：天子九鼎，诸侯七，大夫五，士三（《公羊传》桓二年何休注、《白虎通》等）<sup class="fn"><a href="#fn-12-2">2</a></sup>。<strong>鼎数即等级</strong>◇。春秋之世，此制渐弛。</p>
+<p>其证有三。<strong>其一，诸侯用九鼎</strong>：楚、曾、蔡之墓，屡见九鼎之制。曾侯乙墓（前 433）出九鼎八簋（guǐ），曾为楚之附庸，而用天子之数。<strong>其二，卿大夫用七鼎</strong>：晋、郑之卿墓，有七鼎之列。<strong>其三，鼎之"明器化"</strong>：春秋中晚期，青铜礼器渐薄、渐小，纹饰简化，铭文短化——<strong>"礼器"从"用"转为"看"</strong>◇。</p>
+<p>"僭越"之解，有二。<strong>甲说：僭越即"崩"</strong>——下级用上级之器，是制度的破坏。<strong>乙说：僭越即"变"</strong>——鼎制本非铁律，春秋之"僭"，是"新等级"的形成（第七章晋六卿、第八章鲁三桓）。本章取<strong>乙说为主，甲说为辅</strong>◇：列鼎之"数"仍在，而"谁可用"已变。<strong>礼制未亡，其"主体"已易</strong>◇。</p>
+<h2>三 从青铜到陶礼器：明器化的礼</h2>
+<p>春秋中晚期，墓葬中出现大量"仿铜陶礼器"：陶鼎、陶簋、陶壶，形制仿青铜，而质为陶。<strong>此一变化，是"礼"从"贵族之器"变为"通人之器"</strong>◇。</p>
+<p>其因有二。<strong>其一，成本</strong>：青铜贵，陶贱；士与庶人欲"行其礼"，只能用陶。<strong>其二，观念</strong>："明器"之说，本谓"备物而不可用"（《礼记·檀弓》）；春秋之末，"明器"渐成"礼器"之替身。<strong>"礼"的普及，以"质"的下降为代价</strong>◇。</p>
+<p><strong>陶礼器的意义，不在"替代"，而在"扩散"</strong>◇：礼器下移，则礼之下移；礼之下移，则"士"之礼、"庶"之礼，皆有其器。此与第十二章"士的兴起"、第十三章"士的兴起"互为表里——<strong>器的下移，是人的下移的影子</strong>◇。</p>
+<h2>四 盟书与简帛：文字材料的"下移"</h2>
+<p>春秋晚期，文字材料有二大变。</p>
+<p><strong>其一，盟书</strong>。侯马盟书（前 497 前后，晋）、温县盟书（前 5 世纪，晋），皆以朱书玉石片，载盟辞、诅辞。<strong>盟书之出，证明"盟"不仅是仪式，而是"文书"</strong>◇：其辞可核，其约可验。此与第六章"盟誓体系"相证。</p>
+<p><strong>其二，简帛</strong>。楚简（包山、郭店、上博、清华）、曾侯乙简，皆战国早期之物；其"体"则承春秋之"式"。<strong>简帛之兴，是"书写"从"礼器"（青铜铭文）转向"日常"（竹帛）</strong>◇。春秋中期以后，青铜长篇铭文骤减，代之以短铭、刻辞——<strong>"礼"的公共性，让位于"文"的私人性</strong>◇。</p>
+<p><strong>文字材料的下移，与"士"的兴起同步</strong>◇：士以"文"立身，故"文"须易得；竹帛易得，故"士"可"学"。此一循环，是战国"百家"的物质前提。</p>
+<h2>五 都城与墓葬：考古所见的"秩序"</h2>
+<p>考古所见之"秩序"，有二端。</p>
+<p><strong>其一，都城</strong>：晋之新田（侯马）、郑之韩故城、楚之郢都，皆有"宫城—郭城"二重之制；其"郭"之扩大，是"民"之重要。<strong>城的重心，从"宫"移向"郭"</strong>◇：此即"国人"地位上升之证（第三章）。</p>
+<p><strong>其二，墓葬</strong>：春秋晚期，墓葬之"族墓地"渐散，代之以"家族墓地"；随葬品之"成套"渐乱，代之以"实用器"与"明器"杂陈。<strong>墓制的"乱"，是社会结构的"变"</strong>◇：族之共同体，让位于家之个体。</p>
+<p>然考古之"秩序"，有其限度：<strong>墓葬是"生者"为"死者"所设，不是"死者"生前的实录</strong>◇。以墓制推社会，须以"多墓"为据，不可以"一墓"为断。</p>
+<h2>六 传世文献的层累：三礼的成书</h2>
+<p>今之"三礼"（《周礼》《仪礼》《礼记》），皆非春秋之书。《仪礼》之"仪"，或存春秋之"式"；《周礼》之"官"，多为战国之"构"；《礼记》之"论"，为汉儒之"集"。<strong>以"三礼"说春秋，是以"后"证"前"</strong>◇。</p>
+<p>其法有三。<strong>其一，以"经"证"礼"</strong>：《春秋》《左传》所记之仪，可与《仪礼》之"式"相校；合者存之，不合者阙之。<strong>其二，以"金文"证"礼"</strong>：西周金文之"册命""飨礼"，可与《仪礼》相校。<strong>其三，以"出土"证"礼"</strong>：盟书、简帛所记之"礼"，可与"三礼"相校。</p>
+<p><strong>"三礼"之价值，不在"实录"，而在"遗存"</strong>◇：其"式"或存古，其"义"则多后起。本章用其"式"，而不用其"义"。</p>
+<h2>七 二重证据法的边界</h2>
+<p>王国维"二重证据法"，以"地下之新材料"证"纸上之材料"。其法之要，在"互证"，不在"取代"。<strong>出土文献可以"补"传世之阙，不可以"改"传世之"叙事"</strong>◇。</p>
+<p>其界有三。<strong>其一，材料之界</strong>：出土者多为"文书""器物"，其"叙事"少；传世者多为"史书"，其"叙事"多。以"文书"改"史书"之"事"，常失之。<strong>其二，年代之界</strong>：出土材料之"绝对年代"，多赖器形、地层；其"相对年代"可定，而"绝对年代"常争。<strong>其三，解释之界</strong>："互证"之前，须先"分读"：读甲材料之"自证"，再读乙材料之"他证"；不"分读"而"互证"，是以"己意"代"材料"。</p>
+<p><strong>本章之"证据链"，止于"制度"与"风气"，不及"事件"</strong>◇：列鼎之数、盟书之辞、简帛之文，可以证"制"；而"某年某事"，仍须以《春秋》《左传》为骨。</p>
+<h2>八 附论一：曾侯乙墓与"二重证据"的边界</h2>
+<p>1978 年，湖北随县（今随州）擂鼓墩，曾侯乙墓出土。墓主约卒于前 433 年，随葬编钟六十五件、以九鼎八簋为中心的礼器群、竹简遣册数千字<sup class="fn"><a href="#fn-12-3">3</a></sup>。</p>
+<p>此墓对本章是一个"边界案例"。一方面，它是<strong>考古补文献的成功例</strong>：墓主之名、国名、乐律、官制，皆由铭文与简册自证，传世文献所无。另一方面，它也是<strong>"二重证据"的困境</strong>：曾国（或谓即随国）在《左传》中无明确对应，文献这一"重"缺席，所谓"互证"便只剩"单证"。</p>
+<p>王国维的方法，前提是"地下之新材料"与"纸上之旧材料"能够对位。<strong>对位不成立时，考古材料只能"自证"，不能冒称"二重"</strong>◇。本章对侯马、温县盟书、对曾侯乙墓，皆守此界。</p>
+<p>更深一层：曾侯乙墓的礼器组合仍守身份之制，而器物的政治意义已变——<strong>"礼崩"不是礼器消失，而是礼器与权力的对应关系松脱</strong>◇。器物还在，制度已空，这是考古材料能提出、文献却提不出的问题。</p>
+<h2>九 附论二："下移"的三种解释</h2>
+<p>考古所见礼器的"下移"，学界有三种解释，须分清。</p>
+<p><strong>衰败说</strong>：礼制随王权衰而衰，礼器质量下降、明器化，是"礼崩"的直接表现。此说最直观，也最容易被误用——它把"变"直接读成"坏"。</p>
+<p><strong>扩散说</strong>：礼器下移到更多阶层，总量增加，是"礼"的普及而非衰败。墓葬中陶礼器的普及、仿铜陶器的流行，正是此说的证据<sup class="fn"><a href="#fn-12-4">4</a></sup>。此说的优点是解释了"数量"，缺点是解释不了"质量"与"身份对应"的松弛。</p>
+<p><strong>市场说</strong>：青铜礼器商品化，明器替代实用器，是生产与消费方式的变化。此说近年渐盛，但春秋晚期的市场材料太少，只能作假设。</p>
+<p><strong>三说不互斥</strong>◇：上层是"衰败"（王室礼器减少），下层是"扩散"（士庶用礼器），机制是"商品化"（明器与仿制）。同一批材料，看哪一层，结论就不同。<strong>读"礼崩"最忌以单层判据概全体</strong>◇。</p>
+<h2>十 礼与仪：两种"崩"</h2>
+<p>"礼崩乐坏"四字，把两件事并成了一件：<strong>仪之崩</strong>与<strong>义之崩</strong>。</p>
+<p>仪之崩，见于器物与场面：八佾舞于庭、旅于泰山、塞门反坫、列鼎逾制。这是本章第二、三、五节所论，考古最能"看见"的一层。</p>
+<p>义之崩，见于时人的辨析。前 537 年，鲁昭公如晋，"自郊劳至于赠贿，无失礼"，晋侯以为知礼；女叔齐曰："是仪也，非礼也。"<sup class="fn"><a href="#fn-12-5">5</a></sup> 前 517 年，子大叔见赵简子，简子问揖让周旋之礼，对曰："是仪也，非礼也。"简子问"何谓礼"，子大叔引子产之言曰："夫礼，天之经也，地之义也，民之行也。"<sup class="fn"><a href="#fn-12-5">5</a></sup></p>
+<p><strong>两家所言，是同一句话</strong>◇：礼不是"怎么做"，是"为什么这样做"；仪可习，义不可伪。<strong>当"仪"还在而"义"已空，礼才真正崩了</strong>◇。</p>
+<p>此一层，考古不能见，文献能见，而二重证据法在此恰好显出它的边界（§七）：<strong>鼎可以量，义不能量</strong>◇。春秋末的礼学，正是从"仪"的技术转向"义"的哲学——子大叔引"天之经"，荀子言"礼有三本"，其间一线相承。</p>
+<h2>十一 结论：礼崩乐坏的"证据链"</h2>
+<p>"礼崩乐坏"之"实"，可列为一链：</p>
+<p><strong>其一，器之变</strong>：列鼎之"数"存而"主"易；青铜礼器"明器化"，陶礼器"普及化"。<strong>其二，文之变</strong>：铭文短化，盟书、简帛兴；"礼"的公共性让位于"文"的私人性。<strong>其三，制之变</strong>：族墓地散为家族墓地；宫城之外郭城兴。<strong>其四，书之变</strong>：三礼成于战国秦汉，其"式"存古而其"义"后起。</p>
+<p><strong>此四变，合而观之，是"礼"从"贵族之专利"变为"士人之通习"</strong>◇。<strong>"崩"者，非礼之亡，乃礼之"下移"</strong>◇。下移之后，礼不再是"分"的工具，而是"合"的规范——此即战国"礼论"之起点，亦是卷七以后之背景。</p>
+<h2>表 12-1 考古所见"礼崩"判据</h2>
+<div class="tw"><table><thead><tr>
+<th>判据</th><th>春秋早期</th><th>春秋晚期</th><th>战国早期</th><th>说明</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>列鼎之数</td><td>严守</td><td>僭越常见</td><td>数制混乱</td><td>鼎数即等级</td></tr>
+<tr><td>青铜礼器</td><td>厚重、长铭</td><td>轻薄、短铭</td><td>明器化</td><td>铭文衰</td></tr>
+<tr><td>陶礼器</td><td>少</td><td>渐多</td><td>成套</td><td>礼之下移</td></tr>
+<tr><td>盟书</td><td>无</td><td>侯马、温县</td><td>少见</td><td>盟之文书化</td></tr>
+<tr><td>墓葬</td><td>族墓地</td><td>家族墓地</td><td>个体墓</td><td>族→家</td></tr>
+<tr><td>都城</td><td>宫城为主</td><td>郭城扩大</td><td>郭城为主</td><td>民之重要</td></tr>
+</tbody></table></div>
+<p>来源：据侯马盟书、温县盟书、曾侯乙墓、包山楚简等发掘材料，参以《仪礼》《周礼》。按：本表为"趋势表"，非"断代表"；各判据之时点，因国而异。</p>
+<h2>表 12-2 春秋战国出土文字材料</h2>
+<div class="tw"><table><thead><tr>
+<th>材料</th><th>年代</th><th>国别</th><th>内容</th><th>价值</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>侯马盟书</td><td>前 497 前后</td><td>晋</td><td>盟辞、诅辞</td><td>盟制之实</td></tr>
+<tr><td>温县盟书</td><td>前 5 世纪</td><td>晋</td><td>盟辞</td><td>盟制之实</td></tr>
+<tr><td>曾侯乙简</td><td>前 433</td><td>曾</td><td>遣策、乐律</td><td>礼器组合</td></tr>
+<tr><td>包山楚简</td><td>前 316</td><td>楚</td><td>文书、卜筮</td><td>楚县之政</td></tr>
+<tr><td>郭店楚简</td><td>前 300 前后</td><td>楚</td><td>儒道文献</td><td>学术之流</td></tr>
+<tr><td>清华简《系年》</td><td>战国中期</td><td>楚</td><td>史事</td><td>史记之异</td></tr>
+</tbody></table></div>
+<p>来源：据各发掘报告与整理本。按：本表只列与本章相关者，非全部。</p>
+<h2>图 12-1 春秋晚期礼器与墓葬的"下移"示意</h2>
+<ul class="items"><li>成图：<code>图/图12-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：晋、楚、曾、郑四地。</li><li>要素：列鼎数（九/七/五/三）之分布；陶礼器出土地；盟书出土地；家族墓地与族墓地之对比。</li><li>图例：鼎数以数字标，陶礼器以△，盟书以□，墓地以○（族）/●（家族）。</li><li>图说：不超过一五〇字。须说明：图为"趋势示意"，非"考古分区图"；各地点之年代不一。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>待立 KY</td><td>"礼崩乐坏"语源</td><td>§一</td></tr>
+<tr><td>待立 KY</td><td>列鼎之数是否为"制度"</td><td>§二</td></tr>
+<tr><td>待立 KY</td><td>侯马盟书之年代与主盟者</td><td>§四</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以考古材料为主，传世文献为辅；考古材料之"年代"，多据发掘报告，其"绝对年代"有争，正文只标"约"。</p>
+<p>二，<strong>术语</strong>。"列鼎"指以鼎数别等级之制；"明器"指"备而不用"之随葬品；"二重证据法"指王国维"地下/纸上"互证之法，本章用其"法"而辨其"界"。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，列鼎之数，是否真为"制度"，抑为"礼书之构"。其二，侯马盟书之主盟者（赵鞅（yāng）抑他人），有异说。其三，陶礼器之"普及"，其社会层级如何，待量化。</p>
+<h2>注</h2>
+<p class="note" id="fn-12-1"><span class="nnum">1</span> 《论语·阳货》。杨伯峻《论语译注》，中华书局 2009。</p>
+<p class="note" id="fn-12-2"><span class="nnum">2</span> 《公羊传》桓公二年何休注；《白虎通·礼乐》。按：列鼎之制，礼书所记不一，本章取其"大较"。</p>
+<p class="note" id="fn-12-3"><span class="nnum">3</span> 曾侯乙墓材料参湖北省博物馆《曾侯乙墓》（文物出版社，1989）。墓主年代、编钟数量、九鼎八簋之组合，皆据发掘报告。</p>
+<p class="note" id="fn-12-4"><span class="nnum">4</span> 陶礼器与仿铜陶器的普及，参本章第二、三节所引诸墓；"扩散说"的代表性论述见朱凤瀚《中国青铜器综论》相关章节。</p>
+<p class="note" id="fn-12-5"><span class="nnum">5</span> "是仪也，非礼也"二事，见《左传》昭公五年（女叔齐论鲁昭公）、昭公二十五年（子大叔对赵简子）；"天之经也"数语，子大叔引子产，同昭二十五。杨伯峻《春秋左传注》（修订本），中华书局 2018。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 12-1 绘制；须先定"趋势"之分区。</li>
+<li class="">☐ 待立 KY：语源、列鼎制度、侯马盟书年代。</li>
+<li class="">☐ 表 12-1 之"时点"，须以更多墓葬数据校准。</li>
+<li class="">☐ 与卷九·第二章"王国维二重证据法"分工：本书只写"用其法"，其"法"之论归卷九。</li>
+<li class="">☐ 前 497（侯马盟书）专年长编待补。</li>
+</ul><div class="pager"><a href="#ch11">← 上一章</a><a href="#ch13">下一章 →</a></div></article><article class="chapter" id="ch13"><h1>第 13 章 士的兴起</h1>
+<h2>导言</h2>
+<p>"士"在春秋之世，是一个"中间"的阶层：上有卿大夫，下有庶人工商；有"士"之名，而无"士"之世禄；有"学"之实，而无"位"之常。<strong>编四之末，写"士"，是写"人"的变</strong>◇。</p>
+<p>本章分三面：其一，"士"从何而来（§一、§二）；其二，"士"如何流动（§三—§七）；其三，"士"如何从"亡人"变为"客卿"（§八）。<strong>流动是"士"的社会基础，身份是"士"的政治可能</strong>◇。</p>
+<h2>一 士之源流：从"武士"到"文士"</h2>
+<p>西周之"士"，本为"武士"：其职在"执干戈以卫社稷"，其禄在"士田"，其教在"射御"。春秋之世，"士"渐分为二：一为"武士"，仍以力事人；一为"文士"，以"学"事人。<strong>"文士"之兴，是春秋末的一大变</strong>◇。</p>
+<p>其变之由有三。<strong>其一，战争之变</strong>：车战渐衰，步战渐兴；"甲士"之数增，"士"之"武"的价值降（第十四章）。<strong>其二，文字之变</strong>：简帛兴，书写易；"士"可"学"于竹帛，不必"学"于官府（第十二章）。<strong>其三，礼之变</strong>："礼"下移，"士"得"行其礼"；行礼须"知礼"，"知礼"即成"学"。</p>
+<p><strong>"武士"以"力"事人，"文士"以"知"事人</strong>◇：前者之禄在"田"，后者之禄在"禄"（谷）。<strong>"禄"代"田"，是"士"从"封建之附庸"变为"官僚之预备"的关键</strong>◇。</p>
+<h2>二 士之教养：六艺与"学"</h2>
+<p>"士"之教养，曰"六艺"：礼、乐、射、御、书、数。<strong>其前半为"文"，后半为"武"</strong>◇。春秋之末，"六艺"之"文"者（礼、乐、书、数）渐重，"武"者（射、御）渐轻。<strong>孔子之教，"文"重于"武"</strong>◇：其曰"君子无所争，必也射乎"（《论语·八佾（yì）》），射犹存，而"军"之事，已非"士"之专。</p>
+<p>"学"之场所，亦变：西周之"学"在"官"（王官之学），春秋之"学"在"师"（私学）。<strong>"官学"散为"私学"，是"士"之"学"从"世"转为"人"</strong>◇。孔子"有教无类"（《论语·卫灵公》），其"类"即"士"与"庶"之界；"无类"者，破此界也。</p>
+<p><strong>"学"之独立，是"士"之独立的前提</strong>◇：无"学"则无"知"，无"知"则无"以事人"。<strong>士之"资本"，不是"田"，而是"学"</strong>◇。</p>
+<h2>三 出奔：制度内的流动</h2>
+<p>《春秋》书"出奔"，例有定法：出奔者书名，出奔之地书国；"自某出"者，明其去之由；"归于某"者，明其归之所自。<strong>"出奔"二字，本身即一判词</strong>◇：有罪则书"奔"，无罪则书"出"；"出"者，其位未绝；"奔"者，其位已绝。</p>
+<p>礼书之说：大夫士去国，"三年不反，然后收其田里"（《礼记·曲礼下》）<sup class="fn"><a href="#fn-13-1">1</a></sup>。<strong>"三年不反"者，留其归路</strong>◇：出奔非永绝，而是一个可逆的过程。出奔者弃其采邑，携其族属，寄居于他国，谓之"寓公""寓大夫"；其归也，或复其位，或反其田。</p>
+<p><strong>"出境乃免"，是出奔制度的核心</strong>◇：不出境，则为"国内之罪人"；出境，则为他国之"客"。<strong>国境，是春秋时代"罪"与"客"的分界线</strong>◇。此一界线，正是"人才流动"得以发生的制度缝隙。</p>
+<h2>四 出奔的三种动因：争政、避罪、求援</h2>
+<p><strong>争政</strong>：卿族相争，败者出奔。晋之狐、赵、栾、郤（xì）、范、中行、知、魏，皆有出奔之例（第七章）；鲁之三桓、郑之七穆，亦然。<strong>争政之奔，其归也难</strong>◇：败者之族或灭，或寄居他国，历数世而不能返。</p>
+<p><strong>避罪</strong>：获罪于君，或获罪于强宗，惧诛而奔。此类的归也易，罪有大小，归有迟速。<strong>避罪之奔，是"个人"的选择，而非"族"的选择</strong>◇：其奔也，或携妻子，或独行。</p>
+<p><strong>求援</strong>：出奔以求他国之援，以图复国。重耳之亡，是其典型（§五）。<strong>求援之奔，其目的不在"去"，而在"返"</strong>◇：其流亡之年数，即其求援之年数。</p>
+<p>三种动因，其归也各异：争政者难归，避罪者易归，求援者以"返"为目的而归。<strong>出奔之制度，正是为"归"而设</strong>◇：无"归"之可能，则出奔为"逃"，而非"奔"。</p>
+<h2>五 重耳之亡：流亡公子的十九年</h2>
+<p>晋公子重耳之亡，自僖公五年（前 655）至僖公二十四年（前 636），凡十九年。其行迹：狄（十二年）、卫（不礼）、齐（桓公妻之，有马二十乘，重耳安之）、曹（僖负羁之妻观其从者）、宋（襄公赠马）、郑（不礼）、楚（成王待之，问"何以报我"）、秦（穆公纳之）<sup class="fn"><a href="#fn-13-2">2</a></sup>。</p>
+<p><strong>十九年之亡，是"求援"的极限形态</strong>◇：其从者，狐偃、赵衰、颠颉、魏犨（chōu）、胥臣之徒，皆晋之世族；其"亡"也，非一人之亡，而是一"族"之亡、一"政团"之亡。<strong>重耳之亡，是"流亡政府"的雏形</strong>◇：有从者，有谋主，有盟约（秦晋之好），有归国之日。</p>
+<p>"齐桓公妻之，有马二十乘，重耳安之"，狐偃、赵衰"醉而遣之"（《左传》僖二十三）<sup class="fn"><a href="#fn-13-3">3</a></sup>。<strong>"安"与"遣"之争，是流亡政治的核心矛盾</strong>◇：安于客居，则失其归志；遣之使行，则复其故国。<strong>流亡者的最大敌人，不是他国之君，而是"安"</strong>◇。</p>
+<h2>六 楚材晋用：逆向流动与制度缺陷</h2>
+<p>春秋之世，人才之流动，多自"中原"流向"边国"，而楚独有"亡臣"之患：<strong>楚之亡臣，多为晋、吴所用</strong>◇。苗贲皇（楚人，在晋）于邲（bì）之战（前 597）为晋谋，教晋师"分军以诱之"；伍员（楚人）奔吴，教吴"伐楚之利"（§七）。<strong>"楚材晋用"，非一日之故，而是楚制的结构性问题</strong>◇。</p>
+<p>其故有三。<strong>其一，县公世袭</strong>：楚之县公，多为王族，位尊而权专，一旦见疑，无退路可走（第十章）。<strong>其二，贵族相逼</strong>：令尹、司马之任，不出屈、景、昭三族；他族之才，无由自进。<strong>其三，刑罚严酷</strong>：伍奢之诛，连及其子；亡臣之外奔，多为"避死"，而非"求用"。</p>
+<p><strong>楚之失，不在无才，而在"才无所容"</strong>◇。其才既不容于内，则为他国所用；其为他国所用，则"以楚攻楚"。<strong>春秋之世，"人才"已是一种国力</strong>◇：楚之亡臣为晋谋，晋之亡臣为秦谋，此即"以邻为壑"的人才版。</p>
+<h2>七 伍员奔吴：私仇与国策</h2>
+<p>昭公二十年（前 522），楚平王信费无极之谗，杀太子建之傅伍奢及其子伍尚；伍员出奔，历宋、郑，至吴，说吴王僚以伐楚之利（《左传》昭二十）<sup class="fn"><a href="#fn-13-4">4</a></sup>。<strong>伍员之奔，是"私仇"转化为"国策"的典型</strong>◇：其入吴也，以"复仇"为名；其说吴也，以"伐楚"为利。<strong>私仇与国策，在春秋末合流</strong>◇。</p>
+<p>其后，伍员与孙武佐吴王阖庐，破楚入郢（定四，前 506）。<strong>一亡臣之怨，可以倾人之国</strong>◇：此非伍员之能，而是"人才流动"之效。<strong>春秋之世，人才之流动，已足以改变列国之强弱</strong>◇。</p>
+<p>然伍员之终，亦以"忠而见疑"死（哀十一，前 484，赐属镂之剑）。<strong>奔者之忠，终不能取信于所奔之国</strong>◇：其以"私仇"事吴，吴亦以"客"待之；客之与主，终有间。</p>
+<h2>八 从"亡人"到"客卿"：春秋末的转折</h2>
+<p>春秋之末，人才之流动，渐有二变。</p>
+<p><strong>其一，由"族"而"个人"</strong>◇。春秋之出奔，多以族行；春秋之末，士始以一身游于诸侯。孔子周游，从者数十人，非一族之众，而是一"学团"（第十一章）。<strong>"学团"是"客卿"的前身</strong>◇：其游也，不以"位"求，而以"道"求；其见用也，不以"世"取，而以"能"取。</p>
+<p><strong>其二，由"奔"而"游"</strong>◇。出奔者，有"归"之望；游者，无"归"之念。<strong>"游"是无根的流动</strong>◇：其去也，不为避罪；其留也，不为求援；其目的，只在"得君行道"。此一形态，至战国而大盛。</p>
+<p><strong>"客卿"之名，春秋未有；"客卿"之实，春秋末已具</strong>◇。楚之亡臣为晋谋，晋之亡臣为秦谋，鲁之士为诸侯师——<strong>"客"的身份，已从"亡人"变为"师友"</strong>◇。此一变，是战国"布衣卿相"之先声。</p>
+<h2>九 附论："士"与"书"——文字下移的另一面</h2>
+<p>士的兴起，常被写成"阶层流动"的故事；但它的技术前提，是"书"的扩散。</p>
+<p>春秋之"书"，本在官府：盟书藏于盟府，刑书铸于鼎，史策掌于太史。前 536 年郑铸刑书、前 513 年晋铸刑鼎，是把"法"从官府之藏移到众人之目<sup class="fn"><a href="#fn-13-5">5</a></sup>；孔子"有教无类"，是把"学"从王官移到私家。<strong>"士"之所以能游，先因为他能读</strong>◇。</p>
+<p>但文字下移的另一面，是"士"与"文"的绑定：战国之士，以"言"与"书"立身，游说、著述、授徒，皆以文本为媒介。这与春秋之"士"以"射御"立身（本章第一节）恰成对照。<strong>士的转型，是"武"转"文"，也是"口"转"笔"</strong>◇。</p>
+<p>由此可补本章结论一层：士的社会基础，不只是"阶层"与"制度"，还有"书写"与"教育"的物质条件。无简帛、无私学、无刑鼎，则"士"仍不过是武士与家臣。</p>
+<h2>十 孔门四科与"士"的再生产</h2>
+<p>士从"武士"变为"文士"（§一），最关键的一步，是"士"可以由"学"而成。</p>
+<p>孔子之门，弟子三千，身通六艺者七十有二；《论语·先进》分四科：德行（颜渊、闵子骞、冉伯牛、仲弓）、言语（宰我、子贡）、政事（冉有、季路）、文学（子游、子夏）<sup class="fn"><a href="#fn-13-6">6</a></sup>。<strong>四科不是四种学问，是四条出路</strong>◇：德行可为师，言语可为使，政事可为宰，文学可传经。</p>
+<p>四条出路，皆有实例。子路为卫大夫孔悝之邑宰，前 480 年卫乱，子路"结缨而死"，曰"食其食者不避其难"<sup class="fn"><a href="#fn-13-6">6</a></sup>；冉有为季氏宰，前 484 年帅师与齐战于郎，胜之；子贡货殖，"结驷连骑，束帛之币以聘享诸侯"，所至国君"无不分庭与之抗礼"<sup class="fn"><a href="#fn-13-6">6</a></sup>；子夏居西河教授，为魏文侯师。</p>
+<p><strong>孔门是一个"士"的再生产机构</strong>◇：有课程（六艺）、有评价（四科）、有出路（仕、教、商）。前此，士的身份由"族"决定；此后，士的身份可由"学"取得。<strong>这一变，比任何一次变法都更深</strong>◇：它使"人"可以脱离"族"而自立。</p>
+<p>但也留下一个难题：<strong>士的"忠"，对象是"道"还是"君"</strong>◇？子路死于卫乱，是"食其食者死其事"的旧义；孔子许之，而亦叹之。战国"游士"以"道"自负、以"合"为去就，正是从这个难题里长出来的。</p>
+<h2>十一 结论：士的"社会基础"</h2>
+<p>"士"之兴起，有其"社会基础"，非"思想"所能独致。</p>
+<p><strong>其一，经济基础</strong>：井田坏，私田兴（第八章），"士"得"食于禄"而不必"食于田"。<strong>其二，制度基础</strong>：世卿之制渐弛，"士"得由"邑宰"而"大夫"（第十一章）。<strong>其三，文化基础</strong>：官学散，私学兴，"士"得"以学立身"。</p>
+<p><strong>三者合，而"士"成为一个"阶层"</strong>◇：其身份不靠"世"，其地位不靠"田"，其资本在"学"，其出路在"游"。<strong>此一形态，至战国而定型；其"原型"，则在春秋之末</strong>◇。</p>
+<p><strong>春秋之"士"，尚未"独立"，而已"自立"</strong>◇：其"自立"，是"学"之自立；其未"独立"，是"位"之未定。"位"之定，待战国之"官僚制"；"学"之立，则成于春秋之末的"私学"。<strong>本章写"自立"，下卷写"独立"</strong>◇。</p>
+<h2>表 13-1 士之类型与身份</h2>
+<div class="tw"><table><thead><tr>
+<th>类型</th><th>时</th><th>事人之资</th><th>禄</th><th>出处</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>武士</td><td>西周—春秋</td><td>力（射御）</td><td>士田</td><td>金文、《诗》</td></tr>
+<tr><td>文士</td><td>春秋末</td><td>知（礼、书）</td><td>禄（谷）</td><td>《论语》</td></tr>
+<tr><td>亡人</td><td>春秋</td><td>族、谋</td><td>寄食</td><td>《左传》</td></tr>
+<tr><td>游士</td><td>春秋末—战国</td><td>道、学</td><td>客禄</td><td>《论语》《史记》</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》《论语》《史记》及金文材料。按：四类非"历时"之替代，而是"共时"之并存；其比重，因国、因时而异。</p>
+<h2>表 13-2 春秋出奔例举</h2>
+<div class="tw"><table><thead><tr>
+<th>年</th><th>奔者</th><th>自</th><th>奔</th><th>动因</th><th>归否</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>前 655</td><td>重耳</td><td>晋</td><td>狄、齐、秦</td><td>求援</td><td>前 636 归</td></tr>
+<tr><td>前 597</td><td>苗贲皇</td><td>楚</td><td>晋</td><td>避罪</td><td>未归</td></tr>
+<tr><td>前 583</td><td>赵氏（下宫之役）</td><td>晋</td><td>—</td><td>争政</td><td>前 583 后复</td></tr>
+<tr><td>前 573</td><td>栾书等（厉公之弑）</td><td>晋</td><td>—</td><td>争政</td><td>—</td></tr>
+<tr><td>前 522</td><td>伍员</td><td>楚</td><td>吴</td><td>避罪、复仇</td><td>未归</td></tr>
+<tr><td>前 517</td><td>昭公</td><td>鲁</td><td>乾侯</td><td>争政</td><td>未归，卒于外</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》僖五、僖二十三、宣十二、成八、昭二十、昭二十五。按：赵氏"下宫之役"后复，见第七章。</p>
+<h2>表 13-3 楚亡臣为晋、吴用</h2>
+<div class="tw"><table><thead><tr>
+<th>人</th><th>去楚之由</th><th>所用之国</th><th>事</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>苗贲皇</td><td>族诛</td><td>晋</td><td>邲之战为晋谋</td><td>宣十二</td></tr>
+<tr><td>伍员</td><td>父兄被杀</td><td>吴</td><td>教吴伐楚，入郢</td><td>昭二十、定四</td></tr>
+<tr><td>伯嚭</td><td>族诛</td><td>吴</td><td>为吴太宰</td><td>定四、哀元</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》宣十二、昭二十、定四、哀元。按：伯嚭之入吴，与伍员同时，其"亡臣"身份同，而后为吴之"内蠹"，见卷七。</p>
+<h2>图 13-1 春秋人才流动路线示意</h2>
+<ul class="items"><li>成图：<code>图/图13-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：前 6 世纪列国方位。</li><li>要素：晋—狄—齐—秦（重耳之亡）；楚—晋（苗贲皇）；楚—吴（伍员、伯嚭）；鲁—卫—陈蔡（孔子之游）。</li><li>图例：实线示确知路线，虚线示推定；出奔以→，游以⇢。</li><li>图说：不超过一五〇字。须说明：此图只示流向，不示具体道里；路线多据《左传》《史记》，不可尽信。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0522-01</td><td>伍员奔吴之年与路线</td><td>§七</td></tr>
+<tr><td>待立 KY</td><td>重耳出奔之年（僖五抑僖四）</td><td>§五</td></tr>
+<tr><td>待立 KY</td><td>"楚材晋用"之说的由来</td><td>§六</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章出奔之例，以《春秋》《左传》为主；"三年不反收其田里"之说，出《礼记·曲礼下》，为战国礼书追述，不可尽信；"楚材晋用"为后世概括语，非春秋人语。</p>
+<p>二，<strong>术语</strong>。"士"指有学而无世禄的低级贵族；"出奔"指失位而去国；"寓公""寓大夫"指寄居他国之卿大夫；"客卿"为战国之称，本章用其"实"而不用其"名"。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，"士"之数量，文献不足，难量化。其二，重耳出奔之年，有僖四、僖五两说。其三，春秋"士"之"游"，其规模与社会影响，待考。</p>
+<h2>注</h2>
+<p class="note" id="fn-13-1"><span class="nnum">1</span> 《礼记·曲礼下》。中华书局《礼记正义》本。</p>
+<p class="note" id="fn-13-2"><span class="nnum">2</span> 《左传》僖公二十三年。杨伯峻《春秋左传注》（修订本），中华书局 2018。长编见卷五·第九章。</p>
+<p class="note" id="fn-13-3"><span class="nnum">3</span> 同 <sup class="fn"><a href="#fn-13-2">2</a></sup>。</p>
+<p class="note" id="fn-13-4"><span class="nnum">4</span> 《左传》昭公二十年。同 <sup class="fn"><a href="#fn-13-2">2</a></sup>。</p>
+<p class="note" id="fn-13-5"><span class="nnum">5</span> 《左传》昭公六年"郑人铸刑书"、昭公二十九年"晋铸刑鼎"。同 <sup class="fn"><a href="#fn-13-1">1</a></sup>。</p>
+<p class="note" id="fn-13-6"><span class="nnum">6</span> 《论语·先进》四科十哲；《史记·仲尼弟子列传》子路结缨、子贡货殖、子夏居西河。按：弟子行事多出《史记》，与《论语》《左传》互有出入，本章取其"出路类型"而立论，不辨细节。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 13-1 绘制；须先定"确知/推定"路线。</li>
+<li class="">☐ 待立 KY：重耳出奔之年；"楚材晋用"出处。</li>
+<li class="">☐ 与卷五·第九章"流亡政治"分工：彼章写"制"，本章写"变"，两章不互抄。</li>
+<li class="">☐ 与卷七互见：伯嚭为吴太宰事，归卷七。</li>
+<li class="">☐ 表 13-1 之"四类"，须以金文、简帛材料再证。</li>
+<li class="">☐ 前 522、前 655 专年长编待补。</li>
+</ul><div class="pager"><a href="#ch12">← 上一章</a><a href="#ch14">下一章 →</a></div></article><article class="chapter" id="ch14"><h1>第 14 章 吴的崛起与柏举之战</h1>
+<h2>导言</h2>
+<p>春秋之末，列国之"边缘"忽成"重心"：吴起于东南，越起于吴之南，皆非周之宗盟，而皆能以"一战"倾人之国。<strong>边缘国家的动员能力，是编五之问</strong>◇。</p>
+<p>柏举之战（前 506），吴以五战入郢，楚几亡。其入之速，非楚之不备，而是吴之"动"；其去之速，亦非吴之不能战，而是吴之"不能守"。<strong>"入"与"守"之别，是本章之骨</strong>◇。</p>
+<h2>一 吴的起源与"称王"：太伯之后与寿梦</h2>
+<p>吴之先，曰太伯、仲雍，周之奔者，"文身断发"，以让季历（《史记·吴太伯世家》）<sup class="fn"><a href="#fn-14-1">1</a></sup>。<strong>此一故事，是"周—吴"同源的追认，未必实录</strong>◇；然吴之自认"周后"，正其争"中国"之资。</p>
+<p>吴之称"王"，始寿梦（前 585 年，"寿梦立而吴益大，称王"）<sup class="fn"><a href="#fn-14-2">2</a></sup>。<strong>"称王"者，非僭周，而是"自为一极"</strong>◇：楚已称王，吴亦王；王号之下，是"不与周同制"的自觉。</p>
+<p>寿梦之世，吴始"通于中国"：巫臣自晋使吴，教之"乘车、射御、战阵"，吴始"用兵于上国"（《左传》成七，前 584）<sup class="fn"><a href="#fn-14-3">3</a></sup>。<strong>吴之军事化，是"技术输入"的结果</strong>◇：车战、阵法、射御，皆自中原输入；输入之人，是楚之亡臣。</p>
+<h2>二 晋吴通使：申公巫臣与"楚材晋用"的延长线</h2>
+<p>巫臣之使吴，是晋"联吴制楚"之策的一环。<strong>晋之策：北制齐、西制秦、南制楚，而以吴为楚之"东患"</strong>◇。巫臣之使，非一人之谋，而是晋国之策。</p>
+<p>其效有三。<strong>其一，吴得"车战"</strong>：吴本"水行而山处"，以舟师为主；得车战之术，则可与楚争于江淮之北。<strong>其二，吴得"阵法"</strong>：中原之"阵"，以"偏""两"为单位；吴用之，则"五战及郢"（§四）。<strong>其三，吴得"通使"</strong>：吴始与中原会盟（前 584 后，吴与晋、鲁通）。</p>
+<p><strong>"楚材晋用"之延长线，是"晋材吴用"</strong>◇：巫臣、伍员、孙武，皆自北而南，以"术"易"位"。<strong>边缘国家之兴，多赖"输入"</strong>◇：其"输入"者，非独器物，而是"制度"与"技术"。</p>
+<h2>三 阖庐之立与孙武、伍员</h2>
+<p>前 515 年，公子光刺吴王僚而自立，是为阖庐（《左传》昭二十七）<sup class="fn"><a href="#fn-14-4">4</a></sup>。<strong>阖庐之立，是"公子"对"王"的胜利</strong>◇：其立也，赖专诸之刺、伍员之谋。</p>
+<p>阖庐之用，二人：伍员（楚亡臣）、孙武（齐人）。<strong>伍员主"谋"，孙武主"法"</strong>◇：伍员之谋，在"疲楚""误楚"（三师肄楚）；孙武之法，在"兵法"十三篇。《史记》载孙武以兵法见阖庐，"卒以为将，西破强楚，入郢"（《孙子吴起列传》）<sup class="fn"><a href="#fn-14-5">5</a></sup>。</p>
+<p><strong>孙武其人，是春秋史的一大疑案</strong>◇：《左传》不载孙武之名，而《史记》详之；或以"孙武"即"伍员"之化名，或以《孙子》为战国之书。<strong>本章取"有其人、有其书，其书或经战国人增饰"之说</strong>◇，详见 KY-0506-01。</p>
+<h2>四 柏举之战（前 506）：五战入郢</h2>
+<p>定公四年（前 506），吴、蔡、唐伐楚。其衅：楚令尹子常（囊瓦）贪，索蔡、唐之贿，二国叛楚而即吴（《左传》定三、定四）<sup class="fn"><a href="#fn-14-6">6</a></sup>。</p>
+<p>其战：吴师"五战及郢"。<strong>"五战"者，非五役，而是"五战皆胜"</strong>◇：自淮汭（ruì）舍舟，逾大隧、直辕、冥阨（è）三关，战于柏举，楚师溃；再战于清发，三战于雍澨（shì），五战及郢。楚昭王奔随，吴入郢（定四）<sup class="fn"><a href="#fn-14-7">7</a></sup>。</p>
+<p>其胜之由，有三。<strong>其一，楚之失政</strong>：子常贪而专，楚师"莫有斗心"。<strong>其二，吴之"合纵"</strong>：蔡、唐为"向导"，吴得"避实击虚"。<strong>其三，吴之"速"</strong>：舍舟登陆，弃辎重而趋，十日及郢。<strong>"速"者，是边缘国家之"动"；"贪"者，是中原国家之"滞"</strong>◇。</p>
+<h2>五 入郢之后：吴的"不能守"</h2>
+<p>吴入郢，而楚不亡。其故有四。</p>
+<p><strong>其一，秦之救</strong>：申包胥如秦乞师，"立依于庭墙而哭，日夜不绝声，勺饮不入口七日"，秦哀公为之赋《无衣》而出师（定四）<sup class="fn"><a href="#fn-14-8">8</a></sup>。<strong>一哭而救一国，是"礼"与"义"的最后力量</strong>◇。</p>
+<p><strong>其二，吴之内乱</strong>：夫概王（阖庐之弟）归而自立（定五）；<strong>"入人之国，而内自争"</strong>◇，是"边缘"之国的通病：其"制"未定，故"功"成而"争"起。</p>
+<p><strong>其三，越之袭</strong>：越乘吴之在楚，入吴（定五）<sup class="fn"><a href="#fn-14-9">9</a></sup>。<strong>吴之"后顾"，是其"不能久"的根因</strong>◇：其国在越之北，一动则越乘其后。</p>
+<p><strong>其四，楚之"不服"</strong>：楚虽失郢，而"县"未失、"族"未散；昭王入随、入郧，终能复国（定五、定六）。<strong>楚之"根"在县，吴之"根"在军</strong>◇：军入而根不随，故不能守。</p>
+<h2>六 槜李与夫椒：吴越的攻守易势</h2>
+<p>前 496 年，吴伐越，战于槜李，阖庐伤指而卒（定十四）<sup class="fn"><a href="#fn-14-11">11</a></sup>。<strong>阖庐之死，是吴"极盛而衰"之始</strong>◇。</p>
+<p>夫差立，前 494 年败越于夫椒，越王勾践栖于会稽，行成（哀元）<sup class="fn"><a href="#fn-14-10">10</a></sup>。<strong>夫椒之胜，是吴之"最后之胜"</strong>◇：其胜也，恃"军"而不恃"制"；其"赦越"，是为"北上"而留后患。</p>
+<p>前 482 年，吴会晋于黄池，争长（哀十三）；越乘虚入吴，虏太子友。<strong>"黄池"与"入郢"同一逻辑</strong>◇：吴之"动"，利于"外线"；其"守"，则空其"内线"。<strong>边缘国家的"动员"，是"一次性"的</strong>◇：其国小，其兵精，其胜速，其败亦速。</p>
+<h2>七 附论一："吴"与"句吴"——国名与族属</h2>
+<p>吴之自称，与中原所记不同。铜器铭文见"工䱷""攻吴""句吴"诸形，中原文献一律作"吴"。<strong>一字之异，背后是"谁在命名谁"</strong>◇。</p>
+<p>《史记·吴太伯世家》说太伯、仲雍奔荆蛮，文身断发，以让季历——这是"吴为周后"的叙事。但"文身断发"与周之礼俗相反，此说更像春秋晚期吴人"攀附华夏"的政治叙事，而非史实。寿梦称王（前 585）、通使中原，正是这一叙事的成型期<sup class="fn"><a href="#fn-14-12">12</a></sup>。</p>
+<p>考古所见，吴地土墩墓、印纹硬陶与中原形制有别；而青铜器铭文又用中原文字。<strong>"吴"是文化边界上的国家：器物本地，文字中原，叙事华夏</strong>◇。族属之争（荆蛮说、周后说、东夷说）之所以难定，正因为"族"在春秋是流动的认同。</p>
+<p>这一层对读柏举之战有意义：吴能"五战入郢"，靠的不是"华夏"身份，而是边缘国家的动员能力与楚的疏漏（本章第八节）。</p>
+<h2>八 附论二：舟师——吴的"地理红利"</h2>
+<p>吴之强，有一半在舟师。</p>
+<p>柏举之战，吴师沿淮西上，至淮汭"舍舟于淮汭"，然后转陆路南下，五战入郢<sup class="fn"><a href="#fn-14-13">13</a></sup>。<strong>水运使千里奔袭成为可能</strong>◇：兵员、粮秣、器械都可顺流而下，行军速度与补给半径远非纯陆路可比。楚亦有舟师（襄公二十四年"楚子为舟师以伐吴"），但江淮水道的控制权在吴。</p>
+<p>舟师也带来限制：<strong>退路依赖水道</strong>◇。吴入郢而不能守，除政治上的"分楚"失策外，补给线过长、水陆转换的脆弱也是原因。边缘国家的动员能力，与其说是"制度优势"，不如说是"地理红利"加"组织效率"；一旦离开水道，吴的劣势即显——槜李、夫椒的反复，皆与此有关。</p>
+<p>这一点对理解"边缘崛起"很重要：<strong>吴、越的强，首先是水路的强</strong>◇。中原诸国所以不能复制，不在兵制，在地理。</p>
+<h2>九 吴器与"工"：一个被低估的变量</h2>
+<p>中原史书记吴之"战"，而不记吴之"工"。考古所见的吴器，补上了这一面。</p>
+<p>吴王光剑（辉县出土）、夫差剑之属，剑身锡含量高于中原常器，硬度大、刃口利；表面又有暗纹与防锈处理之迹<sup class="fn"><a href="#fn-14-14">14</a></sup>。<strong>吴越之剑，是春秋晚期青铜工艺的一个高点</strong>◇：《考工记》"吴粤之剑"一语，不是夸辞。</p>
+<p><strong>"工"是国力的一部分，而且是最容易被史书略去的一部分</strong>◇。柏举之胜，固然有伍员、孙武之谋，有"三师肄楚"之疲敌，也有舟师、兵器、冶铸的支撑；反之，吴之亡，也不因其"工"不精，而因其不能消化中原的盟约体系（§六、§七）。</p>
+<p>此点可与第十二章的"礼器下移"对看：<strong>同一批考古材料，一面见"礼"的崩，一面见"工"的进</strong>◇。礼崩不等于技术退，恰恰相反，春秋晚期是青铜工艺与铁器初兴并行的时代。<strong>把"礼崩乐坏"读成"全面衰败"，是后世儒者的滤镜</strong>◇。</p>
+<h2>十 结论：边缘国家的动员能力</h2>
+<p>吴之兴，有三端。<strong>其一，技术输入</strong>：车战、阵法、舟师，皆自外入。<strong>其二，人才输入</strong>：巫臣、伍员、孙武，皆"亡人"而为"客"。<strong>其三，制度"轻"</strong>：吴无"世卿"之重，故君权较专；无"县"之实，故动员较速。</p>
+<p><strong>"轻"是其利，亦是其弊</strong>◇：无世卿，则无"内争"之根，而有"公子"之争（夫概）；无县制，则"入"而不能"守"（郢）。<strong>吴之"强"，是"军"之强；其"弱"，是"国"之弱</strong>◇。</p>
+<p><strong>柏举之战的意义，不在"吴胜楚败"，而在"边缘"对"中心"的第一次"破门"</strong>◇：楚为南方之"中心"，吴为东南之"边缘"；边缘破门而入，则"中心"之不可犯，已成虚话。<strong>春秋之"秩序"，自此不可复</strong>◇。此后越灭吴（第十五章），秦灭六国，皆此"边缘破门"之延长。</p>
+<h2>表 14-1 吴君世系（寿梦以下）</h2>
+<div class="tw"><table><thead><tr>
+<th>君</th><th>在位（约）</th><th>事</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>寿梦</td><td>前 585—前 561</td><td>称王，通中原</td></tr>
+<tr><td>诸樊</td><td>前 560—前 548</td><td>迁都？</td></tr>
+<tr><td>余祭</td><td>前 547—前 531</td><td>楚伐吴</td></tr>
+<tr><td>余眜</td><td>前 530—前 527</td><td>—</td></tr>
+<tr><td>僚</td><td>前 526—前 515</td><td>被刺</td></tr>
+<tr><td>阖庐</td><td>前 514—前 496</td><td>柏举入郢</td></tr>
+<tr><td>夫差</td><td>前 495—前 473</td><td>夫椒、黄池、亡国</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》成七至哀二十、《史记·吴太伯世家》。按：吴君年代，旧说不一，本表取"大较"；诸樊至余眜之兄弟相传，见《公羊传》襄二十九。</p>
+<h2>表 14-2 柏举之战行军与兵力</h2>
+<div class="tw"><table><thead><tr>
+<th>阶段</th><th>地</th><th>事</th><th>材料</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>出师</td><td>淮汭</td><td>舍舟登陆</td><td>定四</td></tr>
+<tr><td>逾关</td><td>大隧、直辕、冥阨</td><td>三关</td><td>定四</td></tr>
+<tr><td>决战</td><td>柏举</td><td>楚师溃</td><td>定四</td></tr>
+<tr><td>追击</td><td>清发、雍澨</td><td>五战</td><td>定四</td></tr>
+<tr><td>入郢</td><td>郢</td><td>昭王奔随</td><td>定四</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》定四年。按：兵力数字，传无明文；《吕氏春秋》等所记，不可尽信，故本表不列兵数。</p>
+<h2>图 14-1 柏举之战行军路线示意</h2>
+<ul class="items"><li>成图：<code>图/图14-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：淮水—汉水—长江之间，楚、蔡、唐、吴方位。</li><li>要素：淮汭（舍舟）、三关（大隧、直辕、冥阨）、柏举、清发、雍澨、郢；蔡、唐之师。</li><li>图例：实线示吴军主路，虚线示蔡唐之师；关隘以▲。</li><li>图说：不超过一五〇字。须说明：路线据《左传》定四，里距为推定；三关地望，旧说不一。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0506-01</td><td>孙武其人其书</td><td>§三</td></tr>
+<tr><td>KY-0506-02</td><td>柏举行军路线与三关地望</td><td>§四</td></tr>
+<tr><td>待立 KY</td><td>吴"称王"之年</td><td>§一</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以《左传》定三、定四、定五、定十四、哀元、哀十三为骨；《史记·吴太伯世家》《孙子吴起列传》所增，取其"事"而辨其"饰"。</p>
+<p>二，<strong>术语</strong>。"边缘国家"指非周之宗盟、地处中原之外的诸侯；"动员能力"指一国征发兵员、物资与远程投送的能力，本章不作量化。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，孙武其人其书，聚讼未定。其二，柏举三关之地望，有异说。其三，吴之"县"制有无，文献不足。</p>
+<h2>注</h2>
+<p class="note" id="fn-14-1"><span class="nnum">1</span> 《史记·吴太伯世家》。中华书局 2014 点校本。</p>
+<p class="note" id="fn-14-2"><span class="nnum">2</span> 同 <sup class="fn"><a href="#fn-14-1">1</a></sup>。</p>
+<p class="note" id="fn-14-3"><span class="nnum">3</span> 《左传》成公七年。杨伯峻《春秋左传注》（修订本），中华书局 2018。</p>
+<p class="note" id="fn-14-4"><span class="nnum">4</span> 《左传》昭公二十七年。同 <sup class="fn"><a href="#fn-14-3">3</a></sup>。</p>
+<p class="note" id="fn-14-5"><span class="nnum">5</span> 《史记·孙子吴起列传》。同 <sup class="fn"><a href="#fn-14-1">1</a></sup>。</p>
+<p class="note" id="fn-14-6"><span class="nnum">6</span> 《左传》定公三年、定公四年。同 <sup class="fn"><a href="#fn-14-3">3</a></sup>。长编见 EV-0506-001。</p>
+<p class="note" id="fn-14-7"><span class="nnum">7</span> 《左传》定公四年。同 <sup class="fn"><a href="#fn-14-3">3</a></sup>。</p>
+<p class="note" id="fn-14-8"><span class="nnum">8</span> 同 <sup class="fn"><a href="#fn-14-7">7</a></sup>。</p>
+<p class="note" id="fn-14-9"><span class="nnum">9</span> 《左传》定公五年、定公十四年。同 <sup class="fn"><a href="#fn-14-3">3</a></sup>。</p>
+<p class="note" id="fn-14-10"><span class="nnum">10</span> 《左传》哀公元年。同 <sup class="fn"><a href="#fn-14-3">3</a></sup>。</p>
+<p class="note" id="fn-14-11"><span class="nnum">11</span> 《左传》定公十四年。同 <sup class="fn"><a href="#fn-14-3">3</a></sup>。</p>
+<p class="note" id="fn-14-12"><span class="nnum">12</span> 《史记》卷三十一《吴太伯世家》。寿梦称王与通中原，见《左传》成公七年。按：吴国名诸形，参吴镇烽《商周青铜器铭文暨图像集成》相关器。</p>
+<p class="note" id="fn-14-13"><span class="nnum">13</span> 《左传》定公四年："吴子……舍舟于淮汭，自豫章与楚夹汉。"同 <sup class="fn"><a href="#fn-14-1">1</a></sup>。</p>
+<p class="note" id="fn-14-14"><span class="nnum">14</span> 吴王光剑、夫差剑之合金成分与表面处理，参《中国青铜器全集》相关著录及吴越青铜兵器研究综述。按：剑之锡含量诸家所测不一，"高于中原常器"为大体趋势，非绝对之论；本章只取其"工艺高度"一点，不作定量比较。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 14-1 绘制；须先定三关地望。</li>
+<li class="">☐ KY-0506-02 柏举路线与三关，待考。</li>
+<li class="">☐ 表 14-1 吴君年代，须以《史记》与《左传》互校。</li>
+<li class="">☐ 与卷七"吴越"章分工：本章止于柏举与槜李，夫椒以后归卷七。</li>
+<li class="">☐ 前 506、前 496 专年长编待补。</li>
+</ul><div class="pager"><a href="#ch13">← 上一章</a><a href="#ch15">下一章 →</a></div></article><article class="chapter" id="ch15"><h1>第 15 章 越灭吴与春秋之终</h1>
+<h2>导言</h2>
+<p>本卷起于前 626 商臣弑楚成王，止于前 453 三家灭智。<strong>"止于前 453"，是本卷的断限，也是全书的断限</strong>◇：春秋之"终"，不在获麟（前 481），不在《左传》绝笔（前 468 前后），而在晋之"实分"——三家灭智，晋君仅余绛、曲沃，周礼之"宗盟"于是无可复。</p>
+<p>本章写二事：其一，越之灭吴（前 473）；其二，断限之理由（§七）。<strong>越之兴，是"边缘破门"的第二例；春秋之终，是"秩序之终"，而非"年代之终"</strong>◇。</p>
+<h2>一 越之先世与勾践之立</h2>
+<p>越之先，曰"无余"，禹之苗裔（《史记·越王勾践世家》）<sup class="fn"><a href="#fn-15-1">1</a></sup>。<strong>此一谱系，与吴之"太伯之后"同，皆"追认"</strong>◇：边缘之国，欲争"中国"，必先"造谱"。</p>
+<p>越之称"王"，始允常（前 6 世纪末）；允常与吴王阖庐相怨，吴越之衅自此始。允常卒，勾践立（前 496）<sup class="fn"><a href="#fn-15-2">2</a></sup>。<strong>越之"国"，其制近于"部族"</strong>◇：无"世卿"，无"县"，君权专而"族"散；其"动"也速，其"守"也难——与吴同病。</p>
+<h2>二 槜李与夫椒：吴越的攻守</h2>
+<p>前 496 年，吴伐越，战于槜李，阖庐伤指而卒（定十四）<sup class="fn"><a href="#fn-15-3">3</a></sup>。<strong>槜李之胜，是越之"以死士"取胜</strong>◇：勾践使死士"三行，属剑于颈"而自刭，吴师属目，越因伐之（《左传》定十四）。</p>
+<p>前 494 年，夫差败越于夫椒，勾践以甲楯（dùn）五千栖于会稽，使大夫种行成于吴（哀元）<sup class="fn"><a href="#fn-15-4">4</a></sup>。<strong>夫椒之败，是越之"几亡"</strong>◇：其不亡者，赖"行成"之赂与"吴之欲北"。</p>
+<p><strong>"行成"之礼，是春秋"存亡继绝"之遗</strong>◇：不灭其国，而臣之；不废其祀，而质之。<strong>吴之不灭越，非"仁"，而是"欲北上"</strong>◇：其"赦越"，是"外线"之需，非"内政"之谋。</p>
+<h2>三 会稽之耻与"十年生聚"</h2>
+<p>勾践归国，"苦身焦思，置胆于坐，坐卧即仰胆，饮食亦尝胆"（《史记·越王勾践世家》）<sup class="fn"><a href="#fn-15-5">5</a></sup>。<strong>"尝胆"之事，先秦文献无征，为汉人所增</strong>◇；然其"十年生聚、十年教训"之策，见于《左传》哀元年："越十年生聚，而十年教训，二十年之外，吴其为沼乎！"<sup class="fn"><a href="#fn-15-6">6</a></sup></p>
+<p>其策有三。<strong>其一，生聚</strong>：奖励生育，"令壮者无取老妇，老者无取壮妻；女子十七不嫁，其父母有罪"（《国语·越语》）<sup class="fn"><a href="#fn-15-7">7</a></sup>。<strong>其二，教训</strong>：教士、教战，"十年教训"。<strong>其三，事吴</strong>：贡纳、赂遗、佞臣（伯嚭），以"骄"吴而"疲"吴。</p>
+<p><strong>"生聚教训"是"总体战"的雏形</strong>◇：其动员，不止于"军"，而及于"家"；其目标，不止于"胜"，而在于"二十年之外"。<strong>越之强，是"时间"之强</strong>◇：吴以"速"胜，越以"久"胜。</p>
+<h2>四 黄池与笠泽：越的反攻</h2>
+<p>前 482 年，吴会晋于黄池，争长；越乘虚入吴，虏太子友（哀十三）<sup class="fn"><a href="#fn-15-8">8</a></sup>。<strong>黄池之会，是吴之"极盛"，亦是其"空国"</strong>◇。</p>
+<p>前 478 年，越败吴于笠泽（哀十七）<sup class="fn"><a href="#fn-15-9">9</a></sup>；前 475 年，越围吴；前 473 年，越灭吴，夫差自杀（哀二十二）<sup class="fn"><a href="#fn-15-10">10</a></sup>。<strong>自夫椒（前 494）至灭吴（前 473），凡二十一年</strong>◇，正合"二十年之外"之期。</p>
+<p><strong>越之胜，不在"一战"，而在"二十年"</strong>◇：其"生聚"者，人；其"教训"者，兵；其"事吴"者，时间。<strong>吴之败，不在"笠泽"，而在"黄池"</strong>◇：其"空国"以往，则"内线"尽失。</p>
+<h2>五 前 473：越灭吴</h2>
+<p>哀公二十二年十一月丁卯，越灭吴，"吴子三战，三败，遂自杀"（《左传》哀二十二）<sup class="fn"><a href="#fn-15-11">11</a></sup>。<strong>"三战三败"者，是吴之"军"已尽</strong>◇。</p>
+<p>越灭吴之后，"越兵横行于江、淮东，诸侯毕贺，号称霸王"（《史记·越王勾践世家》）<sup class="fn"><a href="#fn-15-12">12</a></sup>。<strong>越之称"霸"，是春秋"霸政"的最后一次</strong>◇：其"霸"，不于"中国"之会，而于"江淮"之间；其"号"，非周所命，而诸侯所贺。</p>
+<p><strong>越之"霸"，是"边缘"之霸</strong>◇：其不能"合诸侯"以"尊周"，只能"以力"而"号"。<strong>春秋之"霸"，至越而"变"</strong>◇：由"尊王攘夷"之霸，变为"力征"之霸；此一变，即战国之"合纵连横"之先。</p>
+<h2>六 附论一："十年生聚"的史料层累</h2>
+<p>越之复国，后世传为"十年生聚，十年教训"<sup class="fn"><a href="#fn-15-16">16</a></sup>。此语出《左传》哀公元年伍员谏夫差之口，是对越国长期准备的概括，而非越国的施政记录。</p>
+<p>层累的痕迹很清楚：年代最早的《左传》，只有"生聚教训"四字与灭吴的结果；《国语·越语》增出"卑事夫差""宦士三百人于吴"等情节；《史记·越王勾践世家》再增"苦身焦思，置胆于坐，坐卧即仰胆，饮食亦尝胆"；至于"卧薪"，则晚出。<strong>"卧薪尝胆"是层层叠加的励志叙事，不是一份史料</strong>◇。</p>
+<p>真正可考的，是几条硬事实：前 493 年会稽之围、前 482 年黄池之会时越袭吴、前 473 年灭吴。其间二十年，越国内政的细节几乎空白。<strong>史料越少，叙事越完整——这是读早期越史最须警惕的地方</strong>◇。</p>
+<p>本书处理越史，一律分"可考年代"与"后世叙事"两层：前者入正文，后者入考异。这既是方法，也是本卷对"春秋之终"的态度：结论可以概括，证据必须分层。</p>
+<h2>七 断限三说：前 481、前 476、前 453</h2>
+<p>春秋之终，旧有三说。</p>
+<p><strong>甲说：前 481（鲁哀公十四年，西狩获麟）</strong>。《春秋》绝笔于"西狩获麟"，《公羊》《穀梁》以为"麟者，仁兽，圣人之所系"；《史记·孔子世家》亦以"获麟"为《春秋》之终<sup class="fn"><a href="#fn-15-13">13</a></sup>。<strong>此说以"书"为断</strong>◇。</p>
+<p><strong>乙说：前 476（周敬王四十四年）</strong>。《史记·六国年表》起于"周元王元年"（前 475），《十二诸侯年表》止于"周敬王四十三年"（前 477）<sup class="fn"><a href="#fn-15-14">14</a></sup>。<strong>此说以"王"为断</strong>◇：敬王之终，元王之始，为"春秋"与"战国"之分。</p>
+<p><strong>丙说：前 453（晋三家灭智）</strong>。晋之三家灭智伯，分其地，晋君仅余绛、曲沃；<strong>"晋"之名存，"晋"之实亡</strong>◇。<strong>此说以"实"为断</strong>◇：宗盟之"实"既亡，则"春秋"之"秩序"终。</p>
+<p>本书取<strong>丙说</strong>。其理由有三。<strong>其一，春秋之"秩序"，在"宗盟"与"霸政"</strong>；三家灭智，则"宗盟"之最后一点"名"亦亡。<strong>其二，《左传》之终，已"预言"此变</strong>：传终悼公四年（前 464 前后），而记赵襄子"三年之丧"，预为"智伯之亡"张本<sup class="fn"><a href="#fn-15-15">15</a></sup>。<strong>其三，"断限"须在"事"上可考</strong>：前 481 获麟，为"书"之事；前 476 敬王卒，为"王"之事；前 453 灭智，为"政"之事。<strong>史之分期，当以"政"为断</strong>◇。</p>
+<p>然"前 453"亦非绝对。<strong>"春秋"是一个过程，不是一个年份</strong>◇：其"始"在前 770 平王东迁，其"终"在前 453 至前 403 之间；以"一年"为断，是"史家之便"，非"史实之界"。<strong>本卷以"前 453"为"下限"，而不以之为"断点"</strong>◇。</p>
+<h2>八 附论二：印山越王陵与越都</h2>
+<p>越的上层，有一批中原式的东西，也有一批极不相同的东西。绍兴印山越王陵，是这种"并存"最完整的一处。</p>
+<p>印山在绍兴兰亭镇，1996—1998 年发掘，是一座"甲"字形竖穴木椁墓：墓坑总长逾 40 米，木椁长逾 30 米，椁室以巨大的枋木垒成，外用木炭与树皮层层填封以防潮<sup class="fn"><a href="#fn-15-17">17</a></sup>。墓主一说为允常（勾践之父），一说为勾践，年代约在前 5 世纪中。墓外有隍壕环绕，是越王陵的通行形制。</p>
+<p>值得比较的是：<strong>葬制的中原化与"不中原化"同时存在</strong>◇。甲字形墓道、青铜礼器与玉器，是中原式的；深穴巨椁、炭椁防潮、隍壕环绕，则是本地传统。这与文献中越"文身断发"而用中原礼器的记载，恰好互证。</p>
+<p>印山在会稽山北麓，与文献所记越都会稽（今绍兴）的地望相合；越都"小城""大城"之说（《越绝书》），也与印山周边的聚落分布一致。<strong>越的"华夏化"，是从墓葬、器物这些最日常的层面开始的</strong>◇；等到它出现在黄池的盟坛上，其实已经"化"了很久。</p>
+<h2>九 越之"霸"与其后的空白</h2>
+<p>前 473 年灭吴之后，勾践北渡淮，"与齐、晋诸侯会于徐州，致贡于周"，周元王使人赐胙，命为伯<sup class="fn"><a href="#fn-15-18">18</a></sup>。越遂为春秋最后一霸。</p>
+<p>此霸有三事可注意。</p>
+<p><strong>其一，霸的形式已空</strong>◇：会盟、致贡、受胙，一套仪式仍在，而其后的"干涉能力"已大不如晋楚。越之兵锋止于江淮，不能逾河而争中原；其"霸"是仪式性的，不是结构性的。</p>
+<p><strong>其二，越都的去向不明</strong>◇：旧说勾践徙都琅琊（今山东胶南），《越绝书》《吴越春秋》言之，而考古无确证；或谓仍都会稽，琅琊为别都。<strong>一国之都尚不能定，其史可知</strong>◇。</p>
+<p><strong>其三，越在战国史中几乎消失</strong>◇：勾践之后，世系不清；楚灭越之年，有前 306、前 333 诸说<sup class="fn"><a href="#fn-15-18">18</a></sup>。越之史料空白，一半因越无自述之文，一半因中原史家"重晋楚、轻吴越"。</p>
+<p><strong>越之霸，是春秋的尾声，也是战国的序幕</strong>◇：它证明边缘国家可以凭军事与动员登上霸主之位，也证明"霸"若只剩仪式，则不能久。<strong>吴、越、楚的兴亡，给战国的答案是：能者不在"会盟"，在"变法"</strong>◇——此语，可作全卷之结，亦可作卷七之引。</p>
+<h2>十 结论：春秋之"终"是一个过程</h2>
+<p>春秋之终，有三层。</p>
+<p><strong>其一，霸政之终</strong>：齐桓、晋文之"尊王攘夷"，至弭（mǐ）兵而"共霸"，至越而"力霸"；<strong>"霸"之义，一变再变，终至"无义"</strong>◇。<strong>其二，宗盟之终</strong>：三家灭智，晋分为三；<strong>"宗"之"名"存，"盟"之"实"亡</strong>◇。<strong>其三，礼制之终</strong>：礼下移而为"士"之礼，再下移而为"法"之礼（卷七以后）；<strong>"礼"之"崩"，终成"法"之"立"</strong>◇。</p>
+<p><strong>此三层，合而观之，是"封建"之终与"官僚"之始</strong>◇：世卿变为"将相"，采邑变为"郡县"，宗盟变为"法令"。<strong>春秋之"终"，是"制度"之终，不是"文明"之终</strong>◇。</p>
+<p><strong>本卷之末，即下卷之首</strong>◇：卷七写战国，其"起点"不在前 453，而在"三家灭智"之后——<strong>"分"已成，"争"方始</strong>◇。</p>
+<h2>表 15-1 吴越大事</h2>
+<div class="tw"><table><thead><tr>
+<th>年</th><th>事</th><th>说明</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>前 496</td><td>槜李之战</td><td>阖庐伤指而卒</td></tr>
+<tr><td>前 494</td><td>夫椒之战</td><td>勾践栖会稽，行成</td></tr>
+<tr><td>前 482</td><td>黄池之会</td><td>吴争长，越入吴</td></tr>
+<tr><td>前 478</td><td>笠泽之战</td><td>越败吴</td></tr>
+<tr><td>前 475</td><td>越围吴</td><td>—</td></tr>
+<tr><td>前 473</td><td>越灭吴</td><td>夫差自杀</td></tr>
+</tbody></table></div>
+<p>来源：据《左传》定十四、哀元、哀十三、哀十七、哀二十二；《史记·吴太伯世家》《越王勾践世家》。</p>
+<h2>表 15-2 春秋断限诸说</h2>
+<div class="tw"><table><thead><tr>
+<th>说</th><th>年</th><th>依据</th><th>长短</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>甲</td><td>前 481</td><td>获麟、《春秋》绝笔</td><td>以"书"断</td></tr>
+<tr><td>乙</td><td>前 476/475</td><td>敬王卒、元王立</td><td>以"王"断</td></tr>
+<tr><td>丙</td><td>前 453</td><td>三家灭智</td><td>以"政"断（本书取）</td></tr>
+<tr><td>丁</td><td>前 403</td><td>三家为诸侯</td><td>以"命"断</td></tr>
+</tbody></table></div>
+<p>来源：据《春秋》《左传》《史记·六国年表》，参以《资治通鉴》卷一（取前 403 为战国之始）。按：四说并行，本书取丙，而以前 403 为"名"之终。</p>
+<h2>图 15-1 吴越争霸与春秋断限示意</h2>
+<ul class="items"><li>成图：<code>图/图15-1.svg</code>（SVG 初稿）。</li></ul>
+<ul class="items"><li>底图：长江下游、太湖、会稽、姑苏、黄池。</li><li>要素：槜李、夫椒、笠泽、姑苏（吴都）、会稽（越都）；越灭吴之进军路线。</li><li>图例：实线示越军主路，虚线示吴军；都城以□。</li><li>图说：不超过一五〇字。须说明：地望多据《左传》与今地对照，里距为推定。</li></ul>
+<h2>本章考异指引</h2>
+<div class="tw"><table><thead><tr>
+<th>卡号</th><th>事</th><th>正文落点</th>
+</tr></thead><tbody>
+<tr><td>---</td><td>---</td><td>---</td></tr>
+<tr><td>KY-0453-01</td><td>春秋断限诸说</td><td>§七</td></tr>
+<tr><td>待立 KY</td><td>越之先世谱系</td><td>§一</td></tr>
+<tr><td>待立 KY</td><td>"尝胆"事之由来</td><td>§三</td></tr>
+</tbody></table></div>
+<h2>编纂说明</h2>
+<p>一，<strong>材料与限度</strong>。本章以《左传》定十四、哀元、哀十三、哀十七、哀二十二为骨；《国语·越语》《史记·越王勾践世家》所增（尝胆、西施等），标为"汉人所增"，不入正文为实。</p>
+<p>二，<strong>术语</strong>。"断限"指史书分期的下限；"霸"指以力合诸侯、以号令天下之政，本章分"尊王攘夷之霸""共霸""力霸"三型。</p>
+<p>三，<strong>本章未解决的问题</strong>。其一，越之先世谱系，多为追认。其二，"尝胆"之事，先秦无征。其三，前 453 与前 403 之间，何者为"战国之始"，学界尚有异说。</p>
+<h2>注</h2>
+<p class="note" id="fn-15-1"><span class="nnum">1</span> 《史记·越王勾践世家》。中华书局 2014 点校本。</p>
+<p class="note" id="fn-15-2"><span class="nnum">2</span> 同 <sup class="fn"><a href="#fn-15-1">1</a></sup>。</p>
+<p class="note" id="fn-15-3"><span class="nnum">3</span> 《左传》定公十四年。杨伯峻《春秋左传注》（修订本），中华书局 2018。</p>
+<p class="note" id="fn-15-4"><span class="nnum">4</span> 《左传》哀公元年。同 <sup class="fn"><a href="#fn-15-3">3</a></sup>。</p>
+<p class="note" id="fn-15-5"><span class="nnum">5</span> 《史记·越王勾践世家》。同 <sup class="fn"><a href="#fn-15-1">1</a></sup>。</p>
+<p class="note" id="fn-15-6"><span class="nnum">6</span> 《左传》哀公元年。同 <sup class="fn"><a href="#fn-15-3">3</a></sup>。</p>
+<p class="note" id="fn-15-7"><span class="nnum">7</span> 《国语·越语上》。上海古籍出版社校本。</p>
+<p class="note" id="fn-15-8"><span class="nnum">8</span> 《左传》哀公十三年。同 <sup class="fn"><a href="#fn-15-3">3</a></sup>。</p>
+<p class="note" id="fn-15-9"><span class="nnum">9</span> 《左传》哀公十七年。同 <sup class="fn"><a href="#fn-15-3">3</a></sup>。</p>
+<p class="note" id="fn-15-10"><span class="nnum">10</span> 《左传》哀公二十二年。同 <sup class="fn"><a href="#fn-15-3">3</a></sup>。</p>
+<p class="note" id="fn-15-11"><span class="nnum">11</span> 同 <sup class="fn"><a href="#fn-15-10">10</a></sup>。</p>
+<p class="note" id="fn-15-12"><span class="nnum">12</span> 《史记·越王勾践世家》。同 <sup class="fn"><a href="#fn-15-1">1</a></sup>。</p>
+<p class="note" id="fn-15-13"><span class="nnum">13</span> 《春秋》哀公十四年；《公羊传》《穀梁传》同年；《史记·孔子世家》。按：三书之说，微有异同。</p>
+<p class="note" id="fn-15-14"><span class="nnum">14</span> 《史记·六国年表》《十二诸侯年表》。同 <sup class="fn"><a href="#fn-15-1">1</a></sup>。</p>
+<p class="note" id="fn-15-15"><span class="nnum">15</span> 《左传》哀公二十七年。同 <sup class="fn"><a href="#fn-15-3">3</a></sup>。按：传终悼公四年，记赵襄子事，为后人附益。</p>
+<p class="note" id="fn-15-16"><span class="nnum">16</span> 《左传》哀公元年："越十年生聚，而十年教训，二十年之外，吴其为沼乎！"同 <sup class="fn"><a href="#fn-15-1">1</a></sup>。层累之说，参《国语·越语下》与《史记》卷四十一《越王勾践世家》之对读。</p>
+<p class="note" id="fn-15-17"><span class="nnum">17</span> 印山越王陵材料参浙江省文物考古研究所《印山越王陵》（文物出版社，2002）。墓主、年代与隍壕形制，皆据发掘报告；墓主为允常或勾践，学界尚有异说。</p>
+<p class="note" id="fn-15-18"><span class="nnum">18</span> 《史记·越王勾践世家》徐州之会、周元王赐胙；楚灭越之年，有前 306、前 333 等说（《史记》与《越绝书》互异）。按：徙都琅琊之说，出于《越绝书》《吴越春秋》，考古尚未证实，本章存疑。</p>
+<h2>编辑待办</h2>
+<ul class="todo">
+<li class="">☐ 图 15-1 绘制；须先定姑苏、会稽之今地。</li>
+<li class="">☐ KY-0453-01 断限诸说，已成卡；待补"前 403"说之详。</li>
+<li class="">☐ 待立 KY：越之先世谱系；"尝胆"由来。</li>
+<li class="">☐ 与卷七·第一章分工：本章只写"断限"，战国之政归卷七。</li>
+<li class="">☐ 前 473、前 453 专年长编待补。</li>
+</ul><div class="pager"><a href="#ch14">← 上一章</a><a href="#ch15">下一章 →</a></div></article></main>
+</div>
+<script>
+const links=[...document.querySelectorAll('#nav a')];
+const arts=[...document.querySelectorAll('.chapter')];
+const titles=[...document.querySelectorAll('#nav a')].map(a=>a.dataset.t);
+function show(n){
+  arts.forEach(a=>a.classList.toggle('on',a.id==='ch'+n));
+  links.forEach(a=>a.classList.toggle('on',a.dataset.n===n));
+  document.title=titles[n-1]+' · 卷六-春秋下';
+  const p=document.querySelectorAll('.pager a');
+  p.forEach(x=>x.classList.remove('dis'));
+  if(+n<=1)p[0].classList.add('dis');
+  if(+n>=arts.length)p[1].classList.add('dis');
+  document.getElementById('cur').textContent=n+' / '+arts.length;
+  window.scrollTo({top:0});
+  document.body.classList.remove('drawer-open');
+}
+function route(){
+  const m=location.hash.match(/^#ch(\d+)$/);
+  show(m?m[1]:'1');
+}
+links.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();location.hash='#ch'+a.dataset.n;route();}));
+document.querySelectorAll('.pager a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();location.hash=a.getAttribute('href');route();}));
+window.addEventListener('hashchange',route);
+document.querySelectorAll('sup.fn a').forEach(a=>a.addEventListener('click',e=>{
+  e.preventDefault();
+  const t=document.querySelector(a.getAttribute('href'));
+  if(!t)return;
+  t.scrollIntoView({behavior:'smooth',block:'center'});
+  t.classList.add('hl');setTimeout(()=>t.classList.remove('hl'),1600);
+}));
+document.getElementById('q').addEventListener('input',e=>{
+  const k=e.target.value.trim();
+  links.forEach(a=>a.style.display=!k||a.textContent.includes(k)?'flex':'none');
+});
+document.getElementById('menu').addEventListener('click',()=>document.body.classList.toggle('drawer-open'));
+document.getElementById('main').addEventListener('click',e=>{if(e.target===document.getElementById('main'))document.body.classList.remove('drawer-open');});
+route();
+</script></body></html>
