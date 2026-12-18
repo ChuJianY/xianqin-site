@@ -13,9 +13,9 @@
 | [卷二 商](https://chujiany.github.io/xianqin-site/卷二-商.html) | 15 | 46 千字 |
 | [卷三 西周](https://chujiany.github.io/xianqin-site/卷三-西周上.html) | 15 | 45 千字 |
 | [卷四 西周](https://chujiany.github.io/xianqin-site/卷四-西周下.html) | 13 | 32 千字 |
-| [卷五 春秋](https://chujiany.github.io/xianqin-site/卷五-春秋上.html) | 17 | 69 千字 |
+| [卷五 春秋](https://chujiany.github.io/xianqin-site/卷五-春秋上.html) | 17 | 72 千字 |
 | [卷六 春秋](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) | 15 | 57 千字 |
-| 卷七 战国 | — | 待写 |
+| [卷七 战国](https://chujiany.github.io/xianqin-site/卷七-战国上.html) | 4 | 18 千字 |
 | 卷八 战国 | — | 待写 |
 | 卷九 战国 | — | 待写 |
 | [卷十 志](https://chujiany.github.io/xianqin-site/卷十-志上.html) | 1 | 2 千字 |
@@ -149,12 +149,12 @@
 14. [吴的崛起与柏举之战](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch14)
 15. [越灭吴与春秋之终](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch15)
 
-### 卷七 战国（待写）
+### 卷七 战国（4 章已上线）
 **编一 分晋代齐**
-1. 三家分晋的进程
-2. 田氏代齐
-3. 新兴国家的合法性建构
-4. 战国初期的国际格局
+1. [三家分晋的进程](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch1)
+2. [田氏代齐](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch2)
+3. [新兴国家的合法性建构](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch3)
+4. [战国初期的国际格局](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch4)
 **编二 变法**
 5. 魏文侯与李悝
 6. 楚悼王与吴起
