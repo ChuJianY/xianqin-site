@@ -12,7 +12,7 @@
 | [卷一 传说与考古](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html) | 14 | 71 千字 |
 | [卷二 商](https://chujiany.github.io/xianqin-site/卷二-商.html) | 15 | 46 千字 |
 | [卷三 西周](https://chujiany.github.io/xianqin-site/卷三-西周上.html) | 15 | 45 千字 |
-| 卷四 西周 | — | 待写 |
+| [卷四 西周](https://chujiany.github.io/xianqin-site/卷四-西周下.html) | 7 | 21 千字 |
 | [卷五 春秋](https://chujiany.github.io/xianqin-site/卷五-春秋上.html) | 10 | 42 千字 |
 | [卷六 春秋](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) | 15 | 57 千字 |
 | 卷七 战国 | — | 待写 |
@@ -86,16 +86,16 @@
 14. [巡狩、朝觐与王畿](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch14)
 15. [西周国家的"边界"](https://chujiany.github.io/xianqin-site/卷三-西周上.html#ch15)
 
-### 卷四 西周（待写）
+### 卷四 西周（7 章已上线）
 **编一 中期衰变**
-1. 昭王南征与"王道微缺"
-2. 穆王的远行与《穆天子传》的性质
-3. 共懿孝夷：金文所见王权下移
+1. [昭王南征与"王道微缺"](https://chujiany.github.io/xianqin-site/卷四-西周下.html#ch1)
+2. [穆王的远行与《穆天子传》的性质](https://chujiany.github.io/xianqin-site/卷四-西周下.html#ch2)
+3. [共懿孝夷：金文所见王权下移](https://chujiany.github.io/xianqin-site/卷四-西周下.html#ch3)
 **编二 共和与中兴**
-4. 国人暴动与"共和行政"两说
-5. 宣王中兴：伐猃狁、淮夷与"料民"
-6. 宣王晚期的失利
-7. 幽王与褒姒
+4. [国人暴动与"共和行政"两说](https://chujiany.github.io/xianqin-site/卷四-西周下.html#ch4)
+5. [宣王中兴：伐猃狁、淮夷与"料民"](https://chujiany.github.io/xianqin-site/卷四-西周下.html#ch5)
+6. [宣王晚期的失利](https://chujiany.github.io/xianqin-site/卷四-西周下.html#ch6)
+7. [幽王与褒姒](https://chujiany.github.io/xianqin-site/卷四-西周下.html#ch7)
 **编三 东迁**
 8. 犬戎之祸与平王东迁
 9. 携王与"二王并立"
