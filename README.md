@@ -11,7 +11,7 @@
 |---|---|---|
 | [卷一 传说与考古](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html) | 14 | 71 千字 |
 | [卷二 商](https://chujiany.github.io/xianqin-site/卷二-商.html) | 15 | 46 千字 |
-| [卷三 西周](https://chujiany.github.io/xianqin-site/卷三-西周上.html) | 15 | 45 千字 |
+| [卷三 西周](https://chujiany.github.io/xianqin-site/卷三-西周上.html) | 15 | 196 千字 |
 | [卷四 西周](https://chujiany.github.io/xianqin-site/卷四-西周下.html) | 13 | 32 千字 |
 | [卷五 春秋](https://chujiany.github.io/xianqin-site/卷五-春秋上.html) | 17 | 72 千字 |
 | [卷六 春秋](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) | 15 | 57 千字 |
