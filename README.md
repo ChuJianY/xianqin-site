@@ -12,10 +12,10 @@
 | [卷一 传说与考古](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html) | 14 | 71 千字 |
 | [卷二 商](https://chujiany.github.io/xianqin-site/卷二-商.html) | 15 | 46 千字 |
 | [卷三 西周](https://chujiany.github.io/xianqin-site/卷三-西周上.html) | 15 | 196 千字 |
-| [卷四 西周](https://chujiany.github.io/xianqin-site/卷四-西周下.html) | 13 | 32 千字 |
+| [卷四 西周](https://chujiany.github.io/xianqin-site/卷四-西周下.html) | 13 | 131 千字 |
 | [卷五 春秋](https://chujiany.github.io/xianqin-site/卷五-春秋上.html) | 17 | 72 千字 |
 | [卷六 春秋](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) | 15 | 57 千字 |
-| [卷七 战国](https://chujiany.github.io/xianqin-site/卷七-战国上.html) | 11 | 41 千字 |
+| [卷七 战国](https://chujiany.github.io/xianqin-site/卷七-战国上.html) | 14 | 48 千字 |
 | 卷八 战国 | — | 待写 |
 | 卷九 战国 | — | 待写 |
 | [卷十 志](https://chujiany.github.io/xianqin-site/卷十-志上.html) | 1 | 2 千字 |
@@ -149,7 +149,7 @@
 14. [吴的崛起与柏举之战](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch14)
 15. [越灭吴与春秋之终](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch15)
 
-### 卷七 战国（11 章已上线）
+### 卷七 战国（14 章已上线）
 **编一 分晋代齐**
 1. [三家分晋的进程](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch1)
 2. [田氏代齐](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch2)
@@ -165,9 +165,9 @@
 10. [齐威宣之世](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch10)
 11. [徐州相王与"王"的普及](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch11)
 **编四 制度**
-12. 郡县与封君
-13. 官僚制：玺、符、节
-14. 军功爵与授田
+12. [郡县与封君](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch12)
+13. [官僚制：玺、符、节](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch13)
+14. [军功爵与授田](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch14)
 
 ### 卷八 战国（待写）
 **编一 合纵连横**
