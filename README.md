@@ -15,7 +15,7 @@
 | [卷四 西周](https://chujiany.github.io/xianqin-site/卷四-西周下.html) | 13 | 32 千字 |
 | [卷五 春秋](https://chujiany.github.io/xianqin-site/卷五-春秋上.html) | 17 | 72 千字 |
 | [卷六 春秋](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) | 15 | 57 千字 |
-| [卷七 战国](https://chujiany.github.io/xianqin-site/卷七-战国上.html) | 8 | 30 千字 |
+| [卷七 战国](https://chujiany.github.io/xianqin-site/卷七-战国上.html) | 11 | 41 千字 |
 | 卷八 战国 | — | 待写 |
 | 卷九 战国 | — | 待写 |
 | [卷十 志](https://chujiany.github.io/xianqin-site/卷十-志上.html) | 1 | 2 千字 |
@@ -149,7 +149,7 @@
 14. [吴的崛起与柏举之战](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch14)
 15. [越灭吴与春秋之终](https://chujiany.github.io/xianqin-site/卷六-春秋下.html#ch15)
 
-### 卷七 战国（8 章已上线）
+### 卷七 战国（11 章已上线）
 **编一 分晋代齐**
 1. [三家分晋的进程](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch1)
 2. [田氏代齐](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch2)
@@ -161,9 +161,9 @@
 7. [秦孝公与商鞅](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch7)
 8. [变法比较：法与吏](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch8)
 **编三 魏齐争雄**
-9. 魏的霸权与桂陵、马陵
-10. 齐威宣之世
-11. 徐州相王与"王"的普及
+9. [魏的霸权与桂陵、马陵](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch9)
+10. [齐威宣之世](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch10)
+11. [徐州相王与"王"的普及](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch11)
 **编四 制度**
 12. 郡县与封君
 13. 官僚制：玺、符、节
