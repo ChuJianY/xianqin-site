@@ -16,7 +16,7 @@
 | [卷五 春秋](https://chujiany.github.io/xianqin-site/卷五-春秋上.html) | 17 | 72 千字 |
 | [卷六 春秋](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) | 15 | 57 千字 |
 | [卷七 战国](https://chujiany.github.io/xianqin-site/卷七-战国上.html) | 14 | 48 千字 |
-| [卷八 战国](https://chujiany.github.io/xianqin-site/卷八-战国中.html) | 13 | 40 千字 |
+| [卷八 战国](https://chujiany.github.io/xianqin-site/卷八-战国中.html) | 13 | 41 千字 |
 | 卷九 战国 | — | 待写 |
 | [卷十 志](https://chujiany.github.io/xianqin-site/卷十-志上.html) | 1 | 2 千字 |
 | 卷十一 志 | — | 待写 |
