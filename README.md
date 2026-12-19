@@ -16,7 +16,7 @@
 | [卷五 春秋](https://chujiany.github.io/xianqin-site/卷五-春秋上.html) | 17 | 72 千字 |
 | [卷六 春秋](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) | 15 | 57 千字 |
 | [卷七 战国](https://chujiany.github.io/xianqin-site/卷七-战国上.html) | 14 | 48 千字 |
-| [卷八 战国](https://chujiany.github.io/xianqin-site/卷八-战国中.html) | 10 | 30 千字 |
+| [卷八 战国](https://chujiany.github.io/xianqin-site/卷八-战国中.html) | 13 | 39 千字 |
 | 卷九 战国 | — | 待写 |
 | [卷十 志](https://chujiany.github.io/xianqin-site/卷十-志上.html) | 1 | 2 千字 |
 | 卷十一 志 | — | 待写 |
@@ -169,7 +169,7 @@
 13. [官僚制：玺、符、节](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch13)
 14. [军功爵与授田](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch14)
 
-### 卷八 战国（10 章已上线）
+### 卷八 战国（13 章已上线）
 **编一 合纵连横**
 1. [秦的东进与河西](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch1)
 2. [合纵：从公孙衍到苏秦](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch2)
@@ -184,9 +184,9 @@
 9. [赵的扩张与"沙丘之乱"](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch9)
 10. [北方族群与长城之前](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch10)
 **编四 战争形态**
-11. 从车战到步骑
-12. 长平之战：规模与后勤
-13. 兵器、城防与工程
+11. [从车战到步骑](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch11)
+12. [长平之战：规模与后勤](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch12)
+13. [兵器、城防与工程](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch13)
 
 ### 卷九 战国（待写）
 **编一 人传**
