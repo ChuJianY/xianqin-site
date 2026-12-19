@@ -16,7 +16,7 @@
 | [卷五 春秋](https://chujiany.github.io/xianqin-site/卷五-春秋上.html) | 17 | 72 千字 |
 | [卷六 春秋](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) | 15 | 57 千字 |
 | [卷七 战国](https://chujiany.github.io/xianqin-site/卷七-战国上.html) | 14 | 48 千字 |
-| 卷八 战国 | — | 待写 |
+| [卷八 战国](https://chujiany.github.io/xianqin-site/卷八-战国中.html) | 7 | 22 千字 |
 | 卷九 战国 | — | 待写 |
 | [卷十 志](https://chujiany.github.io/xianqin-site/卷十-志上.html) | 1 | 2 千字 |
 | 卷十一 志 | — | 待写 |
@@ -169,16 +169,16 @@
 13. [官僚制：玺、符、节](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch13)
 14. [军功爵与授田](https://chujiany.github.io/xianqin-site/卷七-战国上.html#ch14)
 
-### 卷八 战国（待写）
+### 卷八 战国（7 章已上线）
 **编一 合纵连横**
-1. 秦的东进与河西
-2. 合纵：从公孙衍到苏秦
-3. 连横与"横成则秦帝"
-4. 纵横家的史料问题
+1. [秦的东进与河西](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch1)
+2. [合纵：从公孙衍到苏秦](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch2)
+3. [连横与"横成则秦帝"](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch3)
+4. [纵横家的史料问题](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch4)
 **编二 秦并巴蜀与楚**
-5. 灭巴蜀与"得蜀则得楚"
-6. 楚的衰弱：怀王、顷襄
-7. 鄢郢之路
+5. [灭巴蜀与"得蜀则得楚"](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch5)
+6. [楚的衰弱：怀王、顷襄](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch6)
+7. [鄢郢之路](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch7)
 **编三 赵武灵王与北方**
 8. 胡服骑射
 9. 赵的扩张与"沙丘之乱"
