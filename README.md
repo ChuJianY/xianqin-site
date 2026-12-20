@@ -10,11 +10,11 @@
 | 卷 | 章数 | 字数 |
 |---|---|---|
 | [卷一 传说与考古](https://chujiany.github.io/xianqin-site/卷一-传说与考古.html) | 14 | 71 千字 |
-| [卷二 商](https://chujiany.github.io/xianqin-site/卷二-商.html) | 15 | 46 千字 |
-| [卷三 西周](https://chujiany.github.io/xianqin-site/卷三-西周上.html) | 15 | 196 千字 |
-| [卷四 西周](https://chujiany.github.io/xianqin-site/卷四-西周下.html) | 13 | 131 千字 |
+| [卷二 商](https://chujiany.github.io/xianqin-site/卷二-商.html) | 15 | 45 千字 |
+| [卷三 西周](https://chujiany.github.io/xianqin-site/卷三-西周上.html) | 15 | 195 千字 |
+| [卷四 西周](https://chujiany.github.io/xianqin-site/卷四-西周下.html) | 13 | 130 千字 |
 | [卷五 春秋](https://chujiany.github.io/xianqin-site/卷五-春秋上.html) | 17 | 72 千字 |
-| [卷六 春秋](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) | 15 | 57 千字 |
+| [卷六 春秋](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) | 15 | 56 千字 |
 | [卷七 战国](https://chujiany.github.io/xianqin-site/卷七-战国上.html) | 14 | 48 千字 |
 | [卷八 战国](https://chujiany.github.io/xianqin-site/卷八-战国中.html) | 13 | 41 千字 |
 | [卷九 战国](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html) | 22 | 74 千字 |
