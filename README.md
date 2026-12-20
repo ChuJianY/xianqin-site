@@ -17,9 +17,9 @@
 | [卷六 春秋](https://chujiany.github.io/xianqin-site/卷六-春秋下.html) | 15 | 57 千字 |
 | [卷七 战国](https://chujiany.github.io/xianqin-site/卷七-战国上.html) | 14 | 48 千字 |
 | [卷八 战国](https://chujiany.github.io/xianqin-site/卷八-战国中.html) | 13 | 41 千字 |
-| 卷九 战国 | — | 待写 |
-| [卷十 志](https://chujiany.github.io/xianqin-site/卷十-志上.html) | 1 | 2 千字 |
-| 卷十一 志 | — | 待写 |
+| [卷九 战国](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html) | 22 | 74 千字 |
+| [卷十 志](https://chujiany.github.io/xianqin-site/卷十-志上.html) | 24 | 75 千字 |
+| [卷十一 志](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html) | 6 | 21 千字 |
 | 卷十二 考异与索引 | — | 待写 |
 
 ## 全书目录
@@ -188,66 +188,66 @@
 12. [长平之战：规模与后勤](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch12)
 13. [兵器、城防与工程](https://chujiany.github.io/xianqin-site/卷八-战国中.html#ch13)
 
-### 卷九 战国（待写）
+### 卷九 战国（22 章已上线）
 **编一 人传**
-1. 孔子
-2. 墨子与墨家团体
-3. 老子与《老子》
-4. 孟子
-5. 庄子
-6. 荀子
-7. 韩非与法家
-8. 孙子与兵家
-9. 邹衍与阴阳家
-10. 吕不韦与《吕氏春秋》
+1. [孔子](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch1)
+2. [墨子与墨家团体](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch2)
+3. [老子与《老子》](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch3)
+4. [孟子](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch4)
+5. [庄子](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch5)
+6. [荀子](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch6)
+7. [韩非与法家](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch7)
+8. [孙子与兵家](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch8)
+9. [邹衍与阴阳家](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch9)
+10. [吕不韦与《吕氏春秋》](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch10)
 **编二 书传**
-11. 《论语》
-12. 《墨子》
-13. 《老子》
-14. 《孟子》
-15. 《庄子》
-16. 《荀子》
-17. 《韩非子》
-18. 《孙子兵法》
+11. [《论语》](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch11)
+12. [《墨子》](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch12)
+13. [《老子》](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch13)
+14. [《孟子》](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch14)
+15. [《庄子》](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch15)
+16. [《荀子》](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch16)
+17. [《韩非子》](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch17)
+18. [《孙子兵法》](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch18)
 **编三 学派与制度**
-19. 稷下学宫
-20. 士的流动与游说
-21. 学派与国策的互动
-22. 诸子文献的成书与辨伪（方法论章）
+19. [稷下学宫](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch19)
+20. [士的流动与游说](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch20)
+21. [学派与国策的互动](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch21)
+22. [诸子文献的成书与辨伪（方法论章）](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html#ch22)
 
-### 卷十 志（1 章已上线）
+### 卷十 志（24 章已上线）
 1. [观象与历法](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch1)
-2. 星占与天官
-3. 五行与时间秩序
-4. 出土日书与历谱
-5. 九州与天下观
-6. 道路、津渡与传舍
-7. 山川祭祀
-8. 地图与测量
-9. 戎狄夷蛮的分类问题
-10. 北方族群
-11. 西方与西南
-12. 东南与百越
-13. 王权与君权
-14. 官僚与文书
-15. 封君与郡县
-16. 爵制与身份
-17. 兵种与编制
-18. 兵器与装备
-19. 城防与工程
-20. 战争后勤
-21. 刑书与成文法
-22. 诉讼与司法
-23. 刑罚体系
-24. 契约与民事
+2. [星占与天官](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch2)
+3. [五行与时间秩序](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch3)
+4. [出土日书与历谱](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch4)
+5. [九州与天下观](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch5)
+6. [道路、津渡与传舍](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch6)
+7. [山川祭祀](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch7)
+8. [地图与测量](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch8)
+9. [戎狄夷蛮的分类问题](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch9)
+10. [北方族群](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch10)
+11. [西方与西南](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch11)
+12. [东南与百越](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch12)
+13. [王权与君权](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch13)
+14. [官僚与文书](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch14)
+15. [封君与郡县](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch15)
+16. [爵制与身份](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch16)
+17. [兵种与编制](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch17)
+18. [兵器与装备](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch18)
+19. [城防与工程](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch19)
+20. [战争后勤](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch20)
+21. [刑书与成文法](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch21)
+22. [诉讼与司法](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch22)
+23. [刑罚体系](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch23)
+24. [契约与民事](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch24)
 
-### 卷十一 志（待写）
-1. 农业与技术
-2. 赋税与力役
-3. 商业与货币
-4. 青铜
-5. 铁器与冶铸
-6. 纺织、漆器、陶瓷
+### 卷十一 志（6 章已上线）
+1. [农业与技术](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch1)
+2. [赋税与力役](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch2)
+3. [商业与货币](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch3)
+4. [青铜](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch4)
+5. [铁器与冶铸](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch5)
+6. [纺织、漆器、陶瓷](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch6)
 7. 祭祀
 8. 丧葬
 9. 朝聘燕飨
