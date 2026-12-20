@@ -20,7 +20,7 @@
 | [卷九 战国](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html) | 22 | 74 千字 |
 | [卷十 志](https://chujiany.github.io/xianqin-site/卷十-志上.html) | 24 | 75 千字 |
 | [卷十一 志](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html) | 30 | 76 千字 |
-| 卷十二 考异与索引 | — | 待写 |
+| [卷十二 考异与索引](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html) | 22 | 69 千字 |
 
 ## 全书目录
 
@@ -273,13 +273,31 @@
 29. [动植物与资源](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch29)
 30. [前 221 年前的"外部世界"](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch30)
 
-### 卷十二 考异与索引（待写）
-1. 年代考
-2. 地理考
-3. 辨伪考
-4. 异文考
-5. 未决问题清单
-6. 索引
+### 卷十二 考异与索引（22 章已上线）
+1. [年代考](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch1)
+2. [地理考](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch2)
+3. [辨伪考](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch3)
+4. [异文考](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch4)
+5. [未决问题清单](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch5)
+6. [索引](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch6)
+**编一 年代考（5 章）**
+1. [年代学的证据结构](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch1)
+2. [四个锚点](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch2)
+3. [共和以前的王年表校订](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch3)
+4. [诸说对照与误差预算](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch4)
+5. [结论与使用规则](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch5)
+**编四 异文考（3 章）**
+1. [异文的基本类型与判定](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch1)
+2. [简帛与传世本的对勘](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch2)
+3. [异文的使用规则与结论](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch3)
+**编五 未决问题清单（3 章）**
+1. [未决问题的分类与编法](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch1)
+2. [全书未决问题清单](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch2)
+3. [清单的使用、更新与结项](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch3)
+**编六 索引与附录（3 章）**
+1. [索引的编排规范](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch1)
+2. [人名与地名索引](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch2)
+3. [书名、事件、概念索引与附录](https://chujiany.github.io/xianqin-site/卷十二-考异与索引.html#ch3)
 
 ## 读法
 
