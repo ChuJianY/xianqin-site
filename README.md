@@ -19,7 +19,7 @@
 | [卷八 战国](https://chujiany.github.io/xianqin-site/卷八-战国中.html) | 13 | 41 千字 |
 | [卷九 战国](https://chujiany.github.io/xianqin-site/卷九-战国下·诸子列传.html) | 22 | 74 千字 |
 | [卷十 志](https://chujiany.github.io/xianqin-site/卷十-志上.html) | 24 | 75 千字 |
-| [卷十一 志](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html) | 25 | 68 千字 |
+| [卷十一 志](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html) | 27 | 72 千字 |
 | 卷十二 考异与索引 | — | 待写 |
 
 ## 全书目录
@@ -241,7 +241,7 @@
 23. [刑罚体系](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch23)
 24. [契约与民事](https://chujiany.github.io/xianqin-site/卷十-志上.html#ch24)
 
-### 卷十一 志（25 章已上线）
+### 卷十一 志（27 章已上线）
 1. [农业与技术](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch1)
 2. [赋税与力役](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch2)
 3. [商业与货币](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch3)
@@ -267,8 +267,8 @@
 23. [诗与乐](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch23)
 24. [绘画与工艺](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch24)
 25. [建筑](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch25)
-26. 医
-27. 数术
+26. [医](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch26)
+27. [数术](https://chujiany.github.io/xianqin-site/卷十一-志下·表.html#ch27)
 28. 气候
 29. 动植物与资源
 30. 前 221 年前的"外部世界"
